@@ -5,7 +5,7 @@
 2. 
    [2.a Analyse des besoins](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins)
    - [Description du client](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins#Description-du-client)
-   - [Description du projet](https://github.com/EphecLLN/Dev-Web-2202423/wiki/Analyse-des-besoins#Description-du-projet)
+   - [Description du projet](https://github.com/EphecLLN/Dev-Web-22024/wiki/Analyse-des-besoins#Description-du-projet)
 
    [2.b Backlog (Utilisateurs, Epics, US)](https://github.com/EphecLLN/Dev-Web-2024/wiki/Epic-Us-Backlog)
 
