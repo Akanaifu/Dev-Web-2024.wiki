@@ -18,7 +18,9 @@
 5. 
    [5.a API](https://github.com/EphecLLN/Dev-Web-2024/wiki/API)
 
-    [5.b US persos détaillées](https://github.com/EphecLLN/Dev-Web-2024/wiki/Us-personelles)
+   [5.b US persos détaillées](https://github.com/EphecLLN/Dev-Web-2024/wiki/Us-personelles)
+
+   [5.c Utilisation Firebase](https://github.com/EphecLLN/Dev-Web-2024/wiki/Firebase)
 
 6. 
     [6.a Déploiement](https://github.com/EphecLLN/Dev-Web-2024/wiki/deploiement)
