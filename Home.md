@@ -1,14 +1,14 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 6 - Projet [nom_projet]
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
-
+Lemaire | Akanaifu | [Lien US] | [Lien US] 
+Demarcq | Saint-Patic | [Lien US] | [Lien US] 
+Gavage | Arthur-citizen | [Lien US] | [Lien US] 
+Arens | Toruke | [Lien US] | [Lien US] 
+Brazier | FrB-Toinou | [Lien US] | [Lien US]
 
 ## Description du projet
 
@@ -16,7 +16,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Technologies choisies
 
-* Backend : 
+* Backend : Angular
 * Frontend : 
 * ... 
 
