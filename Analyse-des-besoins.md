@@ -38,6 +38,8 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 # 2. Description du Projet
 
+Il s'agit d'un site où les utilisateurs pourront donner leur avis sur des jeux, ajouter un jeu de leur choix s'il n'est pas encore présent sur le site. Chaque utilisateur aura un compte qu'il devra créer pour pouvoir donner son avis, il pourra aussi augmenter en grade en fonction de son taux de participation sur le site.
+
 ## 2.1 Contexte
 
 ## 2.2. Description du besoin 
