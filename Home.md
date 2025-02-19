@@ -1,4 +1,4 @@
-# Dev Web - Groupe 6 - Projet [nom_projet]
+# Dev Web - Groupe 6 - Projet GameNotice
 
 ## Membres du groupe
 
@@ -12,7 +12,7 @@ Brazier | FrB-Toinou | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Il s'agit d'un site où les utilisateurs pourront donner leur avis sur des jeux, ajouter un jeu de leur choix s'il n'est pas encore présent sur le site. Chaque utilisateur aura un compte qu'il devra créer pour pouvoir donner son avis, il pourra aussi augmenter en grade en fonction de son taux de participation sur le site.
 
 ## Technologies choisies
 
