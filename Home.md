@@ -12,7 +12,7 @@
 
 ## Description du projet
 
-Il s'agit d'un site où les utilisateurs pourront donner leur avis sur des jeux, ajouter un jeu de leur choix s'il n'est pas encore présent sur le site. Chaque utilisateur aura un compte qu'il devra créer pour pouvoir donner son avis, il pourra aussi augmenter en grade en fonction de son taux de participation sur le site.
+Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme blackjack, roulette, etc. Ils pourront jouer soit contre des bots ou entre eux mais sur le même ordinateur.
 
 ## Technologies choisies
 
