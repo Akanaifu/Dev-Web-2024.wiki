@@ -1,4 +1,4 @@
-# Dev Web - Groupe 6 - Projet GameNotice
+# Dev Web - Groupe 6 - Projet 888
 
 ## Membres du groupe
 
