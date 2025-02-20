@@ -16,8 +16,8 @@ Il s'agit d'un site où les utilisateurs pourront donner leur avis sur des jeux,
 
 ## Technologies choisies
 
-* Backend : Angular
-* Frontend : 
+* Backend : 
+* Frontend : Angular
 * ... 
 
 ## Site du projet
