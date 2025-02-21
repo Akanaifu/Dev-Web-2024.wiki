@@ -17,9 +17,7 @@
 
 ## 1.1 Présentation du client
 
-Notre client est Monsieur C. Lamand. Il fait partie d'une petite entreprise de jeux vidéos indépendants et aussi un grand joueur. Il souhaiterait une plateforme majoritairement auto-gérée. Autrement dit, ce seraient principalement les utilisateurs qui ajouteraient du nouveau contenu sur le site web.
-
-Concernant son entreprise, le site internet lui permettrait de contacter plus facilement des joueurs afin de tester leurs jeux. Le site web n'aiderait pas que son entreprise mais aussi les créateurs.
+Notre client est Monsieur C. Lamand, il voudrait créer un site de casino en ligne.
 
 ## 1.2 Contacts avec le client
 
@@ -33,7 +31,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date | Eléments discutés | Feedback du client |
 | ---- | ----------------- | ------------------ |
-|      |                   |                    |
+|   20/02/2025   |         Types de jeux proposés          |                    |
 |      |                   |                    |
 |      |                   |                    |
 
