@@ -1,4 +1,4 @@
-# Dev Web - Groupe 6 - Projet 888
+# Dev Web - Groupe 6 - Projet casino
 
 ## Membres du groupe
 
@@ -12,11 +12,11 @@
 
 ## Description du projet
 
-Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme blackjack, roulette, etc. Ils pourront jouer soit contre des bots ou entre eux mais sur le même ordinateur.
+Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme le blackjack, la roulette, etc. Ils pourront jouer soit contre des bots ou contre d’autres joueurs
 
 ## Technologies choisies
 
-- Backend :
+- Backend : NodeJS
 - Frontend : Angular
 - ...
 
