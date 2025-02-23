@@ -1,37 +1,35 @@
-# Résumé coaching 2c 
+# Résumé coaching 2c
+
 ```diff
 + Le langage ou le framework choisi pour le backend, puis pour le frontend est décrit. Il s'agit de technologies "intéressantes" dans le cadre du projet.
-+ Les spécificités de la technologie choisie sont mises en avant : avantages / inconvénients et comparaison avec minimum deux technologies concurrentes.  
++ Les spécificités de la technologie choisie sont mises en avant : avantages / inconvénients et comparaison avec minimum deux technologies concurrentes.
 ```
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
+**NodeJs**
 
-## 1.1 Justification du choix 
+## 1.1 Justification du choix
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
-
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
-
-Angular permet une bonne sécurisation intégrée
+- très bon pour tout ce qui est en temps réel
+- architecture scalable
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+**MongoDB**
 
-## 2.1 Justification du choix 
+## 2.1 Justification du choix
+
+Avec MongoDB, la base de données est sécurisée par défaut à l'aide de fonctionnalités de sécurité préconfigurées intégrées. Grâce à cette base de données, nos données seront dès le début sécurisées.
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+**Angular**
 
-## 3.1 Justification du choix 
+## 3.1 Justification du choix
 
+Angular permet une bonne sécurisation intégrée. Il s'agit aussi d'un langage avec une bonne structure, ce qui facilitera la gestion du projet à plusieurs.
 
 # 4. Autres choix
 
+FireBase: cette base de donnée sera utilisée pour la partie en lien avec le projet d'électronique digitale.

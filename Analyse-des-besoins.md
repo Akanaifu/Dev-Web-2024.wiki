@@ -17,7 +17,7 @@
 
 ## 1.1 Présentation du client
 
-Notre client est Monsieur C. Lamand, il voudrait créer un site de casino en ligne.
+Notre client est Monsieur C. Lamand, il voudrait créer un site de casino en ligne. Actuellement, il n'est pas satisfait des sites, c'est pourquoi, il vient requérir nos besoins.
 
 ## 1.2 Contacts avec le client
 
@@ -29,11 +29,11 @@ Une réunion sera planifiée chaque semaine afin de s'assurer de l'évolution du
 
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
-| Date | Eléments discutés | Feedback du client |
-| ---- | ----------------- | ------------------ |
-|20/02/2025|Types de jeux proposés|                    |
-|23/02/2025|Esthétique du site|                    |
-|      |                   |                    |
+| Date       | Eléments discutés      | Feedback du client |
+| ---------- | ---------------------- | ------------------ |
+| 20/02/2025 | Types de jeux proposés |                    |
+| 23/02/2025 | Esthétique du site     |                    |
+|            |                        |                    |
 
 # 2. Description du Projet
 
@@ -43,22 +43,32 @@ Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux util
 
 ## 2.2. Description du besoin
 
-Notre client en avait marre des autres sites de casino en ligne car ils ne cochaient pas toutes ses attentes. Etant un grand fan des casino en ligne, il voulait faire un site lui-même qui correspondrait exactement à ce qu’il voudrait. 
+Notre client en avait marre des autres sites de casino en ligne car ils ne cochaient pas toutes ses attentes. Etant un grand fan des casino en ligne, il voulait faire un site lui-même qui correspondrait exactement à ce qu’il voudrait.
 
 ## 2.3. Solution imaginée avec le client
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
-Le client voudrait faire un site qui regroupe des passionnés des jeux de casino en ligne et que ce site soit avant tout créer avec sa passion.
+Le client voudrait faire un site qui regroupe des passionnés des jeux de casino en ligne et que le but premier de ce site ne soit pas que lucratif.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client
 
-Nous allons faire en sorte que de suivre ses envies le plus possible, pour que son site soit le plus ressemblant à ce qu’il voudrait. On fera attention aussi à ce que ça soit possible et implémentable.
+Nous allons faire en sorte de suivre ses envies le plus possible, pour que son site soit le plus ressemblant à ce qu’il voudrait. On fera attention aussi à ce que ça soit possible et implémentable.
 
 ## 2.5. Contraintes
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
-???
+Les demandes du client : Certaines de ses demandes sont compliquées à mettre en place dans les délais imposées.
+
+Contraintes de sécuritée: faire en sorte que les sommes déposées ne fuitent pas.
+
+planning: voir le client trop souvent peu ralentir le projet tout comme le faire avancer plus vite.
+
+Budget: être payé en pâtes, merci mais non merci.
+
+Performances: géré un grand flux de connexions
+
+Langue: des utilisateurs du monde entier viendront sur le site
 
 ## 2.6. Alternatives existantes
 
@@ -68,8 +78,13 @@ Ce site sera avant-tout créer et imaginer par un vrai fan des casino en ligne.
 
 ## 2.7. Objectifs long terme de ce projet
 
-???
+- Ajouter d'autres jeux
+- améliorer le site pour qu'il soit utilisé sur un plan international
+- importer le site en application gsm
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
 _[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_
+
+- Menu home proposant les différents jeux disponibles
+- une icône de gestion de profil + depôt/retrait d'argents
