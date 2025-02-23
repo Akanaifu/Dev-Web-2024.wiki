@@ -18,6 +18,8 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que nous avions envie d'apprendre cette technologique "
 - "parce que c'est une technologie très utilisée sur Internet ]
 
+Angular permet une bonne sécurisation intégrée
+
 # 2. Backend : base de données
 
 **[Technologies choisies avec justification]**
