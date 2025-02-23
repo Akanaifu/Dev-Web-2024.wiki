@@ -37,37 +37,38 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 # 2. Description du Projet
 
-
-
 ## 2.1 Contexte
+
+Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme le blackjack, la roulette, etc. Ils pourront jouer soit contre des bots ou contre d’autres joueurs
 
 ## 2.2. Description du besoin
 
-Notre client rencontre des difficultés à trouver des jeux peus connus mais qui restent très bons. De plus, avec son entreprise, trouver plus facilement des beta-testeurs aideraient à améliorer plus facilement le jeu pour sa sortie officielle.
+Notre client en avait marre des autres sites de casino en ligne car ils ne cochaient pas toutes ses attentes. Etant un grand fan des casino en ligne, il voulait faire un site lui-même qui correspondrait exactement à ce qu’il voudrait. 
 
 ## 2.3. Solution imaginée avec le client
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
-Grâce à ce site web, les jeux indépendants seront plus mis en valeur afin de soutenir des studios moins connus et permettre aux joueurs de diverser le plaisir.
+Le client voudrait faire un site qui regroupe des passionnés des jeux de casino en ligne et que ce site soit avant tout créer avec sa passion.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client
 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+Nous allons faire en sorte que de suivre ses envies le plus possible, pour que son site soit le plus ressemblant à ce qu’il voudrait. On fera attention aussi à ce que ça soit possible et implémentable.
 
 ## 2.5. Contraintes
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
-Une des contraintes pensée est d'être le plus exhaustif possible.
 
-Une autre est la modération
+???
 
 ## 2.6. Alternatives existantes
 
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
+Ce site sera avant-tout créer et imaginer par un vrai fan des casino en ligne.
+
 ## 2.7. Objectifs long terme de ce projet
 
-Le but à long terme serait que la plateforme soit auto indépendante. Les développeurs n'auront plus qu'à faire des corrections de bugs (mineurs/majeurs)
+???
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
