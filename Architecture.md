@@ -24,8 +24,9 @@
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://github.com/user-attachments/assets/3acd1edc-122b-4425-bf69-e43e84dae393)
+[Texte expliquant le diagramme et justifiant les choix de conception]
+
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
