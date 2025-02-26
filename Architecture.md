@@ -25,7 +25,12 @@
 ## 2.1 Diagrammes liés à la base de données
 
 ![image](https://github.com/user-attachments/assets/3acd1edc-122b-4425-bf69-e43e84dae393)
-[Texte expliquant le diagramme et justifiant les choix de conception]
+
+Pour la table User, un user peut faire 0 ou n paris comme 0 ou n transactions.
+
+Les transactions peuvent être détenus par 0 ou 1 user.
+
+Un pari peut se trouver dans 1
 
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
