@@ -11,16 +11,16 @@
 
 ## 1.1 Justification du choix
 
-- très bon pour tout ce qui est en temps réel
-- architecture scalable
+Grâce à son fonctionnement asynchrone, les performances en temps réel seront plus efficace, ce qui sera utilie pour notre site de casino qui requiert une intéraction rapide entre les joueurs.
+Il sera aussi plus simple de faire évoluer le site web avec NodeJS plus tard dans le futur.
 
 # 2. Backend : base de données
 
-**MongoDB**
+**MySQL**
 
 ## 2.1 Justification du choix
 
-Avec MongoDB, la base de données est sécurisée par défaut à l'aide de fonctionnalités de sécurité préconfigurées intégrées. Grâce à cette base de données, nos données seront dès le début sécurisées.
+Nous avons choisis MySQL pour sa facilité d'utilisation. Au vu du projet, nous avons décidé de prendre une base de donnée rapide à comprendre. De plus, les inconvénients de ce dernier vont peu impacter notre projet car notre base de données sera peu complexe. Un autre point qui nous a fait choisir MySQL est ses bonnes performances malgré un fort trafic.
 
 # 3. Frontend
 
@@ -28,7 +28,8 @@ Avec MongoDB, la base de données est sécurisée par défaut à l'aide de fonct
 
 ## 3.1 Justification du choix
 
-Angular permet une bonne sécurisation intégrée. Il s'agit aussi d'un langage avec une bonne structure, ce qui facilitera la gestion du projet à plusieurs.
+Angular permet une bonne sécurisation intégrée. Il s'agit aussi d'un langage avec une bonne structure, ce qui facilitera la gestion du projet à plusieurs malgré le grand nombre de fichier qui peuvent être "ignorés". Nous avons décidés de se challenger pour la partie frontend contrairement à la base de données.
+De plus, en utilisant angular, il nous sera plus simple de trouver de l'aide sur des forums ou autres endroits pour se renseigner.
 
 # 4. Autres choix
 

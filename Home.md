@@ -12,13 +12,13 @@
 
 ## Description du projet
 
-Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme le blackjack, la roulette, etc. Ils pourront jouer soit contre des bots ou contre d’autres joueurs
+Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme le blackjack, la roulette, etc. Ils pourront jouer soit contre des bots ou contre d’autres joueurs. Dans le cas multijoueurs, les joueurs devront rejoindre une _room_ avant de lancer une partie.
 
 ## Technologies choisies
 
 - Backend : NodeJS
 - Frontend : Angular
-- ...
+- DB : MySQL
 
 ## Site du projet
 
