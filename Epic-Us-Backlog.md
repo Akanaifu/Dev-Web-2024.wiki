@@ -16,11 +16,35 @@
 
 - Utilisateur : personne ayant créé un compte et qui navique sur le site web.
 
-- Anonyme : personne naviguant sur le site web sans être connecté un compte.
+- Anonyme : personne naviguant sur le site web sans être connecté à un compte.
 
 # 2. EPICs
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
+_*Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)*_
+
+- jeux : Création de différents jeux type casino
+
+  - poker
+  - blackjack
+  - machine à sous
+
+- gestion de compte : l'utilsateur doit pouvoir moduler son profil comme il le souhaite. Ex: jouter, supprimer, vérifier des informations
+
+  - Créer un compte
+  - Modifier son compte
+  - Gestion photo de profil
+  - Système de niveau
+
+- Participation à un jeu : Un utilisateur doit pouvoir rejoindre une _room_ pour jouer avec d'autres joueurs ou bien affronter un ordinateur.
+
+  - S'inscrire à jeux
+  - Créer un salon publique
+  - rejoindre un salon
+  - Creer un salon privé
+
+- Identité site web : un logo et un nom permettront de suciter plus l'attention d'un nouveau venu.
+  - Trouver logo
+  - Trouver nom
 
 # 3. User Stories
 
