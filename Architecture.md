@@ -24,7 +24,7 @@
 
 ## 2.1 Diagrammes liés à la base de données
 
-![image](https://github.com/user-attachments/assets/3acd1edc-122b-4425-bf69-e43e84dae393)
+![image](https://github.com/user-attachments/assets/046cef5b-de07-4692-a61d-6a6a29d67c7b)
 
 Pour la table User, un user peut faire 0 ou n paris comme 0 ou n transactions.
 
