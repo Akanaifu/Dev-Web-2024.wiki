@@ -30,7 +30,9 @@ Pour la table User, un user peut faire 0 ou n paris comme 0 ou n transactions.
 
 Les transactions peuvent être détenus par 0 ou 1 user.
 
-Un pari peut se trouver dans 1
+Un pari peut se trouver dans 1 et un seul jeu/partie.
+
+Un jeu/partie peut avoir 0 ou n paris.
 
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
