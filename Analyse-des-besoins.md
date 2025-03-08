@@ -33,7 +33,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 | ---------- | ---------------------- | ------------------ |
 | 20/02/2025 | Types de jeux proposés |                    |
 | 23/02/2025 | Esthétique du site     |                    |
-|            |                        |                    |
+| 06/03/2025 | Conception circuit machine sous|                    |
 
 # 2. Description du Projet
 
