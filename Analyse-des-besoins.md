@@ -17,13 +17,13 @@
 
 ## 1.1 Présentation du client
 
-Notre client est Monsieur C. Lamand, il voudrait créer un site de casino en ligne. Actuellement, il n'est pas satisfait des sites, c'est pourquoi, il vient requérir nos besoins.
+Notre client est Monsieur C. Lamand, il voudrait créer un site de casino en ligne. Actuellement, il n'est pas satisfait des sites déjà existants et voudrait en concevoir un qui soit vraiment comme il le souhaite. Il voudrait même intégrer une mini machine à sous que l'on pourrait avoir chez soi pour plus d'immersion et qui sera connecté directement au site.
 
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
 
-Une réunion sera planifiée chaque semaine afin de s'assurer de l'évolution du projet.
+Une réunion sera planifiée chaque semaine afin de s'assurer de l'évolution du projet. Cela permettra de rester dans les envies du client tout en n'empiétant pas trop sur notre temps de travail.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
 
@@ -39,11 +39,11 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.1 Contexte
 
-Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme le blackjack, la roulette, etc. Ils pourront jouer soit contre des bots ou contre d’autres joueurs.
+Il s'agira d'un site de casino en ligne qui permettra au joueurs de jouer à différent jeu. Le site proposera avant tout des machines à sous et un jeu du menteur (à faire valider par le prof). Pour les machines à sous, les joueurs auront la possibilité d'avoir un prototype d'une mini machine à sous qu'ils pourront avoir chez eux pour plus d'immersion. Elle sera directement connectée au site, ce qui permettra d'avoir des données en retour pour des tests et surtout permettre au joueur de pouvoir jouer aux machines à sous mais depuis chez lui.
 
 ## 2.2. Description du besoin
 
-Notre client en avait marre des autres sites de casino en ligne car ils ne cochaient pas toutes ses attentes. Etant un grand fan des casino en ligne, il voulait faire un site lui-même qui correspondrait exactement à ce qu’il voudrait.
+Notre client se lassait des sites de casino traditionnels et répétés. Il voulait quelque chose d'innovant et d'unique. C'est pourquoi il a eu l'idée de la machine à sous que l'on pourrait avoir chez soi directement. Cela permet une meilleur immersion et il voudrait par la suite étendre cette immersion à d'autre jeu.
 
 ## 2.3. Solution imaginée avec le client
 
