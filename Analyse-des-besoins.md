@@ -48,6 +48,9 @@ Notre client se lassait des sites de casino traditionnels et répétés. Il voul
 ## 2.3. Solution imaginée avec le client
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+
+![IMG_0113](https://github.com/user-attachments/assets/9badd6c9-a31e-4fd4-b8d4-c9e764b2ee7d)
+
 Le client voudrait faire un site qui regroupe des passionnés des jeux de casino en ligne et que le but premier de ce site ne soit pas que lucratif.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client
