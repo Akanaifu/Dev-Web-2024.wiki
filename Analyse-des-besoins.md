@@ -55,7 +55,7 @@ Le client voudrait faire un site qui regroupe des passionnés des jeux de casino
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client
 
-Nous allons faire en sorte de suivre ses envies le plus possible, pour que son site soit le plus ressemblant à ce qu’il voudrait. On fera attention aussi à ce que ça soit possible et implémentable.
+L'idée d'avoir la machine à sous chez soi pourrait être étendu à d'autre jeu.
 
 ## 2.5. Contraintes
 
@@ -63,7 +63,7 @@ _[technologies, demandes du client, performances, budgétaires, langues, documen
 
 Les demandes du client : Certaines de ses demandes sont compliquées à mettre en place dans les délais imposées.
 
-Contraintes de sécuritée: faire en sorte que les sommes déposées ne fuitent pas.
+Contraintes de sécurité: faire en sorte que les sommes déposées ne fuitent pas.
 
 planning: voir le client trop souvent peu ralentir le projet tout comme le faire avancer plus vite.
 
