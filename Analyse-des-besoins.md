@@ -49,45 +49,44 @@ Notre client se lassait des sites de casino traditionnels et répétés. Il voul
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
+Maquette représentant la page de base du site:
 ![IMG_0113](https://github.com/user-attachments/assets/9badd6c9-a31e-4fd4-b8d4-c9e764b2ee7d)
-
-Le client voudrait faire un site qui regroupe des passionnés des jeux de casino en ligne et que le but premier de ce site ne soit pas que lucratif.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client
 
-L'idée d'avoir la machine à sous chez soi pourrait être étendu à d'autre jeu.
+L'idée d'avoir la machine à sous chez soi pourrait être étendu à d'autre jeu. Par la suite, on pourra rendre chaque jeu interactif directement chez soi.
 
 ## 2.5. Contraintes
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
-Les demandes du client : Certaines de ses demandes sont compliquées à mettre en place dans les délais imposées.
+Les demandes du client : Site de casino en ligne + machine à sous portable
 
-Contraintes de sécurité: faire en sorte que les sommes déposées ne fuitent pas.
+Contraintes de sécurité: Bien protégés les données des différents utilisateurs, surtout leur données banquaires
 
-planning: voir le client trop souvent peu ralentir le projet tout comme le faire avancer plus vite.
+planning: voir le client trop souvent peu ralentir le projet tout comme le faire avancer plus vite
 
-Budget: être payé en pâtes, merci mais non merci.
+Budget: 10000€ + 5000€ si la machine à sous
 
-Performances: géré un grand flux de connexions
+Performances: Gérer de grand flux en direct que ce soit pour les jeux et pour les données des utilisateurs
 
-Langue: des utilisateurs du monde entier viendront sur le site
+Langue: Pouvoir changer la langue du site
 
 ## 2.6. Alternatives existantes
 
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
-Ce site sera avant-tout créer et imaginer par un vrai fan des casino en ligne.
+La grande différence avec les autres sites de casino existant est la possibilité d'avoir le jeu à domicile. L'idée d'avoir la machine à sous et de pouvoir y jouer directement depuis son domicile. Cette particularité rend ce projet unique et attirera un grand nombre de joueurs.
 
 ## 2.7. Objectifs long terme de ce projet
 
-- Ajouter d'autres jeux
-- améliorer le site pour qu'il soit utilisé sur un plan international
-- importer le site en application gsm
+- Ajouter d'autres jeux + version physique si possible
+- Améliorer le site pour qu'il soit utilisé sur un plan international
+- Importer le site en application gsm
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
 _[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_
 
 - Menu home proposant les différents jeux disponibles
-- une icône de gestion de profil + depôt/retrait d'argents
+- Gestion de son profil + depôt/retrait d'argents
