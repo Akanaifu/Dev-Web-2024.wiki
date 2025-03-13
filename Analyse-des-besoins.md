@@ -89,4 +89,9 @@ La grande différence avec les autres sites de casino existant est la possibilit
 _[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_
 
 - Menu home proposant les différents jeux disponibles
+![image](https://github.com/user-attachments/assets/2bcaf7c3-e81a-4819-8c8d-2e3085b4debd)
+
+- Page concernant les machines à sous
+![image](https://github.com/user-attachments/assets/704ffba7-49fc-404e-b295-73df5bee8c7b)
+
 - Gestion de son profil + depôt/retrait d'argents
