@@ -66,9 +66,9 @@ Contraintes de sécurité: Bien protégés les données des différents utilisat
 
 planning: voir le client trop souvent peu ralentir le projet tout comme le faire avancer plus vite
 
-Budget: 10000€ + 5000€ si la machine à sous
+Budget: /
 
-Performances: Gérer de grand flux en direct que ce soit pour les jeux et pour les données des utilisateurs
+Performances: Gérer de grand flux en direct, surtout sur les jeux multijoueur en cours
 
 Langue: Pouvoir changer la langue du site
 
