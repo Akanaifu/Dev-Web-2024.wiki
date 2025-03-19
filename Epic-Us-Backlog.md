@@ -83,3 +83,13 @@ Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est a
 - Avoir un compte
 
 ### Maquette
+
+## EPIC-3 - Gestion de compte
+
+### Description
+
+### Objectifs
+
+### Critères d'acceptation
+
+### Maquette
