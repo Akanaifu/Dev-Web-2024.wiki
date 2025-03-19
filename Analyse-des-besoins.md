@@ -40,6 +40,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.1 Contexte
 
+L'idée de faire ce casino vient de notre projet d'électronique. Nous avons décidé de lier les 2 projets afin d'avoir des données à récupérer pour le projet d'électronique. 
 Il s'agira d'un site de casino en ligne qui permettra au joueurs de jouer à différent jeu. Le site proposera avant tout des machines à sous et un jeu du menteur (à faire valider par le prof). Pour les machines à sous, les joueurs auront la possibilité d'avoir un prototype d'une mini machine à sous qu'ils pourront avoir chez eux pour plus d'immersion. Elle sera directement connectée au site, ce qui permettra d'avoir des données en retour pour des tests et surtout permettre au joueur de pouvoir jouer aux machines à sous mais depuis chez lui.
 
 ## 2.2. Description du besoin
