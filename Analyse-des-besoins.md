@@ -56,7 +56,7 @@ Maquette représentant la page de base du site:
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client
 
-L'idée d'avoir la machine à sous chez soi pourrait être étendu à d'autre jeu. Par la suite, on pourra rendre chaque jeu interactif directement chez soi.
+Le but de ce projet est de permettre aux joueurs de jouer à un casino à domicile avec un matériel physique (projet électronique) pour une meilleure immersion qu'être juste dernière un écran  ou pour éviter de long trajet s'il n'y a pas de casino proche. 
 
 ## 2.5. Contraintes
 
@@ -66,13 +66,13 @@ Les demandes du client : Site de casino en ligne + machine à sous portable
 
 Contraintes de sécurité: Bien protégés les données des différents utilisateurs, surtout leur données banquaires
 
-planning: voir le client trop souvent peu ralentir le projet tout comme le faire avancer plus vite
+planning: 1 fois par semaine
 
 Budget: /
 
-Performances: Gérer de grand flux en direct, surtout sur les jeux multijoueur en cours
+Performances: Gérer de grand flux de données en direct, surtout sur les jeux multijoueur en cours afin de ne pas créer de ralentissement et donc, gêner l'expérience de l'utilisateur
 
-Langue: Pouvoir changer la langue du site
+Langue: Français
 
 ## 2.6. Alternatives existantes
 
