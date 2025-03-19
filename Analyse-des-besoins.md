@@ -17,7 +17,8 @@
 
 ## 1.1 Présentation du client
 
-Notre client est Monsieur C. Lamand, il voudrait créer un site de casino en ligne. Actuellement, il n'est pas satisfait des sites déjà existants et voudrait en concevoir un qui soit vraiment comme il le souhaite. Il voudrait même intégrer une mini machine à sous que l'on pourrait avoir chez soi pour plus d'immersion et qui sera connecté directement au site.
+Notre client est Monsieur Cyril Lamand. Il s'agit d'un étudiant à l'Ephec en Technologie de l'informatique. C'est un grand passionné de site de casino. Vu que son projet d'électronique se base sur une machine à sous et que nous sommes dans son groupe, il a demandé qu'on lui crée d'autres fonctionnalités en lien avec le casino. 
+Il voudrait créer un site de casino en ligne. Actuellement, il n'est pas satisfait des sites déjà existants et voudrait en concevoir un qui soit vraiment comme il le souhaite. Il voudrait même intégrer une mini machine à sous que l'on pourrait avoir chez soi pour plus d'immersion et qui sera connecté directement au site.
 
 ## 1.2 Contacts avec le client
 
