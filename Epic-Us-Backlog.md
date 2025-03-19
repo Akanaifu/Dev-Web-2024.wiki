@@ -20,48 +20,66 @@
 
 # 2. EPICs
 
-_*Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)*_
+- EPIC-1 - Menteur : Faire une partie de menteur à 2 ou plus
 
-- jeux : Création de différents jeux type casino
+- EPIC-2 - Machine à sous : Lancer une partie et récupér sa mise \* un multiplicateur dépendant de la combinaison obtenue
 
-  - poker
-  - blackjack
-  - machine à sous
+- EPIC-3 - Gestion de compte : Permet la gestion de compte utilisateur:
 
-- gestion de compte : l'utilsateur doit pouvoir moduler son profil comme il le souhaite. Ex: jouter, supprimer, vérifier des informations
+  - création d'un compte
+  - modification d'un compte
+  - ajouter/modifier une photo de profil
 
-  - Créer un compte
-  - Modifier son compte
-  - Gestion photo de profil
-  - Système de niveau
+- EPIC-4 - Salon/Matchmaking : rejoindre un salon (privé) pour jouer avec d'autres jouers et s'entrainer contre des bots
 
-- Participation à un jeu : Un utilisateur doit pouvoir rejoindre une _room_ pour jouer avec d'autres joueurs ou bien affronter un ordinateur.
+- EPIC-5 - Statistiques de compte: Pouvoir voir combien de partie ont été jouées, l'argent gagné ou perdu
 
-  - S'inscrire à jeux
-  - Créer un salon publique
-  - rejoindre un salon
-  - Creer un salon privé
-
-- Identité site web : un logo et un nom permettront de suciter plus l'attention d'un nouveau venu.
-  - Trouver logo
-  - Trouver nom
+- EPIC-6 - Solde : Ajouter/retirer de l'argent ainsi qu'ajouter une limite pour se restreindre
 
 # 3. User Stories
 
-_Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
-_Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
+## EPIC-1 - Menteur
 
-Pour rappel, une US analysée comporte :
+### Description
 
-- un **nom correct** (Le titre est sous forme "en tant que …, je souhaite… afin de…")
-- un **code unique**, il faut pouvoir les **TRIER PAR ORDRE DE PRIORITE** toutes les US du projet, chacune avec un code, numéro ou nom unique, permettant d'ordonner.
-- la **valeur** pour le client
-- une **description textuelle** claire et complète, accompagnée de maquettes, définissant précisément la US, notamment son début et sa fin.
-- les US sont **bien découpées**. Une US devrait porter sur un ajout fonctionnel utile au client. Idéalement une US devrait pouvoir être implémentée en une journée.
-- la **référence** aux autres US liées, à faire avant ou après, est indiquée pour bien comprendre le contexte
-- les **critères d'acceptation** clairs et complets, sous forme de scénario (voire de checklist), permettant de définir précisément si une US est bien implémentée, complètement (attention aux cas d'erreurs également)
+Avant que la partie commence, chaque joueur mise une somme. Le gagnant récupère sa mise en fonction des niveaux des joueurs du salon. Par exemple, un joueur un bas niveau gagnera plus dans un lobby avec des joueurs de haut niveau qu'inversement.
+Chaque joueur récupère un nombre de carte égal. Le premier joueur pose une carte face visible en déclarant la couleur de cette dernière. Ensuite, chacun à son tour, les joueurs posent une ou deux cartes face cachée en déclarant la couleur de la carte face visible. Si un joueur pense que celui qui le précède ment sur la carte placée, il peut dire "MENTEUR". Le joueur qui s'est trompé doit jouer à une roulette russe afin de savoir s'il est exclu de la partie ou non. Le jeu reprend avec le joueur suivant qui déclare une couleur. Le jeu continue jusqu'à ce qu'un joueur ne possède plus de carte ou s'il n'y en a plus qu'un "_en vie_"
 
-Fournir également avant d'implémenter :
+### Objectifs
 
-- une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées,
-- la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+- Créer des intéractions entre les joueurs
+- Générer un multiplicateur qui s'adapte au gagnant et du niveau du salon
+
+### Critères d'acceptation
+
+- Il faut que la mise soit strictement positive
+- Chaque joueur doit s'être créer un compte
+
+### Maquette
+
+## EPIC-2 - Machine à sous
+
+### Description
+
+Il s'agit d'un jeu solo. Le joueur indique la somme qu'il mise via un joystick puis lance la génération aléatoires des combinaisons via un bouton. Les combinaisons sont les suivantes:
+
+| titre        | combinaison | multiplicateur |
+| ------------ | ----------- | -------------- |
+| Méga jackpot | 777         | 100            |
+| Jackpot      | xxx         | 10             |
+| Suite        | xyz/zyx     | 5              |
+| Sandwich     | xyx         | 2              |
+| (Im)pair     | ace/bdf     | 2              |
+
+Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est affiché. Pour chaque 7, c'est + 0.5 au multiplicateur. Cependant, s'il n'y aucune combinaison mais qu'il y a UN 7, le joueur récupère 50% de sa mise et s'il y a DEUX 7, il récupère sa mise.
+
+### Objectifs
+
+- pouvoir gagner de l'argent sans sociabiliser
+
+### Critères d'acceptation
+
+- Il faut que la mise soit strictement positive et inférieur à son solde maximum
+- Avoir un compte
+
+### Maquette
