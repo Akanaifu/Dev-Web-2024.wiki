@@ -20,21 +20,21 @@
 
 # 2. EPICs
 
-- EPIC-1 - Menteur : Faire une partie de menteur à 2 ou plus
+- **EPIC-1 - Menteur** : Faire une partie de menteur à 2 ou plus
 
-- EPIC-2 - Machine à sous : Lancer une partie et récupér sa mise \* un multiplicateur dépendant de la combinaison obtenue
+- **EPIC-2 - Machine à sous** : Lancer une partie et récupér sa mise \* un multiplicateur dépendant de la combinaison obtenue
 
-- EPIC-3 - Gestion de compte : Permet la gestion de compte utilisateur:
+- **EPIC-3 - Gestion de compte** : Permet la gestion de compte utilisateur:
 
   - création d'un compte
   - modification d'un compte
   - ajouter/modifier une photo de profil
 
-- EPIC-4 - Salon/Matchmaking : rejoindre un salon (privé) pour jouer avec d'autres jouers et s'entrainer contre des bots
+- **EPIC-4 - Salon/Matchmaking** : rejoindre un salon (privé) pour jouer avec d'autres jouers et s'entrainer contre des bots
 
-- EPIC-5 - Statistiques de compte: Pouvoir voir combien de partie ont été jouées, l'argent gagné ou perdu
+- **EPIC-5 - Statistiques de compte** : Pouvoir voir combien de partie ont été jouées, l'argent gagné ou perdu
 
-- EPIC-6 - Solde : Ajouter/retirer de l'argent ainsi qu'ajouter une limite pour se restreindre
+- **EPIC-6 - Solde** : Ajouter/retirer de l'argent ainsi qu'ajouter une limite pour se restreindre
 
 # 3. User Stories
 
@@ -49,6 +49,7 @@ Chaque joueur récupère un nombre de carte égal. Le premier joueur pose une ca
 
 - Créer des intéractions entre les joueurs
 - Générer un multiplicateur qui s'adapte au gagnant et du niveau du salon
+- augementer de niveau en fonction de son classement
 
 ### Critères d'acceptation
 
@@ -75,7 +76,7 @@ Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est a
 
 ### Objectifs
 
-- pouvoir gagner de l'argent sans sociabiliser
+- pouvoir gagner de l'argent
 
 ### Critères d'acceptation
 
@@ -88,7 +89,7 @@ Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est a
 
 ### Description
 
-Cet EPIC regroupe toutes les fonctionnalités liées à la gestion des comptes sur la plateforme. Il permet aux utilisateurs de créer, modifier, personnaliser et supprimer leur compte. Il inclut également l'ajout/modification d'une photo de profil.
+Cet EPIC regroupe toutes les fonctionnalités liées à la gestion des comptes sur la plateforme. Il permet aux utilisateurs de créer, modifier, personnaliser et supprimer leur compte. Il inclut également l'ajout/modification d'une photo de profil. Chaque utilisiteur possède aussi un niveau reflétant son expérience sur l'application
 
 ### Problèmes à résoudre
 
@@ -118,8 +119,135 @@ L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encou
 
 ### Description
 
+Cet EPIC vise à permettre aux utilisateurs de rejoindre des salons pour jouer avec d'autres joueurs ou s'entraîner contre des bots. Les salons peuvent être publics ou privés, offrant ainsi une expérience personnalisée et adaptée aux préférences des joueurs. Cette fonctionnalité est essentielle pour favoriser l'interaction sociale et offrir des options de jeu variées.
+
 ### Objectifs
+
+- **Faciliter les interactions sociales :** Permettre aux joueurs de se regrouper dans des salons pour jouer ensemble et discuter.
+- **Offrir des options de jeu variées :** Les joueurs peuvent choisir de jouer contre d'autres joueurs ou contre des bots pour s'entraîner.
+- **Créer des salons privés :** Les utilisateurs peuvent créer des salons protégés par un mot de passe pour jouer uniquement avec des amis.
+- **Améliorer l'expérience utilisateur :** Offrir une interface intuitive pour rejoindre ou créer des salons rapidement.
 
 ### Critères d'acceptation
 
+- Les utilisateurs doivent être connectés pour rejoindre ou créer un salon.
+- Les salons privés doivent être protégés par un mot de passe défini par le créateur.
+- Les joueurs doivent pouvoir voir la liste des salons disponibles, avec des informations telles que le nombre de joueurs présents et le type de salon (public/privé).
+- Les bots doivent être configurables (niveau de difficulté, nombre, etc.) pour les salons d'entraînement.
+- Les salons doivent permettre une communication en temps réel entre les joueurs.
+- Un salon doit se fermer automatiquement si tous les joueurs le quittent.
+
 ### Maquette
+
+## EPIC-5 - Statistiques de compte
+
+### Description
+
+Cet EPIC vise à fournir aux utilisateurs un aperçu détaillé de leurs performances et de leurs activités sur la plateforme. Les statistiques incluent des informations telles que le nombre de parties jouées, les gains ou pertes d'argent, et d'autres données pertinentes pour suivre leur progression. Cette fonctionnalité permet aux utilisateurs de mieux comprendre leur expérience de jeu et de s'améliorer.
+
+### Objectifs
+
+- **Suivi des performances :** Permettre aux utilisateurs de consulter leurs statistiques personnelles, comme le nombre de parties jouées et les résultats obtenus.
+- **Analyse des gains et pertes :** Fournir un résumé des gains ou pertes financiers pour aider les utilisateurs à gérer leur solde.
+- **Encourager l'engagement :** Motiver les utilisateurs à jouer davantage en leur montrant leur progression et leurs réalisations.
+- **Personnalisation :** Offrir des statistiques adaptées aux différents types de jeux disponibles sur la plateforme.
+
+### Critères d'acceptation
+
+- Les utilisateurs doivent être connectés pour accéder à leurs statistiques.
+- Les statistiques doivent inclure :
+  - Nombre total de parties jouées.
+  - Nombre de victoires et de défaites.
+  - Gains et pertes financiers.
+  - Temps total passé à jouer.
+- Les données doivent être mises à jour en temps réel après chaque partie.
+- Une interface claire et intuitive doit permettre aux utilisateurs de consulter leurs statistiques facilement.
+
+### maquette
+
+## EPIC-6 - Solde
+
+### Description
+
+Cet EPIC vise à permettre aux utilisateurs de gérer leur solde financier sur la plateforme. Les utilisateurs pourront ajouter ou retirer de l'argent de leur compte, ainsi que définir une limite pour se restreindre dans leurs dépenses. Cette fonctionnalité est essentielle pour offrir une gestion financière responsable et transparente, tout en garantissant une expérience utilisateur fluide.
+
+### Objectifs
+
+- **Gestion des fonds :** Permettre aux utilisateurs d'ajouter ou de retirer de l'argent de leur compte en toute simplicité.
+- **Contrôle des dépenses :** Offrir la possibilité de définir une limite de solde pour éviter les excès.
+- **Sécurité :** Assurer que toutes les transactions financières soient sécurisées et traçables.
+- **Transparence :** Fournir un historique clair des transactions effectuées par l'utilisateur.
+
+### Critères d'acceptation
+
+- Les utilisateurs doivent être connectés pour accéder à la gestion de leur solde.
+- Les utilisateurs doivent pouvoir :
+  - Ajouter de l'argent à leur solde via des moyens de paiement sécurisés.
+  - Retirer de l'argent de leur solde, dans la limite des fonds disponibles.
+  - Définir une limite de solde pour restreindre leurs dépenses.
+- Un message d'erreur doit apparaître si :
+  - L'utilisateur tente de retirer plus que son solde disponible.
+  - L'utilisateur tente d'ajouter ou de retirer un montant invalide (par exemple, un montant négatif).
+- Un historique des transactions doit être accessible, incluant :
+  - La date et l'heure de chaque transaction.
+  - Le type de transaction (ajout/retrait).
+  - Le montant de la transaction.
+- Les transactions doivent être confirmées par l'utilisateur avant d'être finalisées.
+
+### Maquette
+
+# 4 User Stories
+
+## EPIC-1 - Menteur
+
+1. **En tant que joueur**, je veux pouvoir miser une somme avant le début de la partie, afin de participer au jeu.
+2. **En tant que joueur**, je veux pouvoir accuser un autre joueur de mentir sur sa carte, afin de rendre le jeu interactif et stratégique.
+3. **En tant que joueur**, je veux que le gagnant récupère les mises en fonction des niveaux des joueurs, afin de récompenser les parties équilibrées.
+4. **En tant que joueur**, je veux pouvoir jouer à une roulette russe si je suis accusé à tort, afin d'ajouter un élément de suspense au jeu.
+
+---
+
+## EPIC-2 - Machine à sous
+
+1. **En tant que joueur**, je veux pouvoir miser une somme via une interface simple, afin de lancer une partie de machine à sous.
+2. **En tant que joueur**, je veux que les combinaisons gagnantes soient affichées clairement, afin de comprendre mes gains.
+3. **En tant que joueur**, je veux recevoir un bonus si un 7 apparaît dans une combinaison, afin d'augmenter mes chances de gagner.
+4. **En tant que joueur**, je veux récupérer une partie de ma mise si aucune combinaison n'est gagnante mais qu'un 7 est présent, afin de limiter mes pertes.
+
+---
+
+## EPIC-3 - Gestion de compte
+
+1. **En tant qu'utilisateur**, je veux pouvoir créer un compte en fournissant mes informations personnelles, afin d'accéder aux fonctionnalités de la plateforme.
+2. **En tant qu'utilisateur**, je veux pouvoir modifier mes informations personnelles, afin de garder mon compte à jour.
+3. **En tant qu'utilisateur**, je veux pouvoir ajouter ou modifier une photo de profil, afin de personnaliser mon compte.
+4. **En tant qu'utilisateur**, je veux pouvoir supprimer mon compte avec une confirmation explicite, afin de garantir la sécurité de mes données.
+
+---
+
+## EPIC-4 - Salon/Matchmaking
+
+1. **En tant que joueur**, je veux pouvoir rejoindre un salon public, afin de jouer avec d'autres joueurs.
+2. **En tant que joueur**, je veux pouvoir créer un salon privé avec un mot de passe, afin de jouer uniquement avec mes amis.
+3. **En tant que joueur**, je veux voir la liste des salons disponibles avec des informations comme le nombre de joueurs présents, afin de choisir un salon adapté.
+4. **En tant que joueur**, je veux pouvoir configurer des bots dans un salon, afin de m'entraîner ou compléter une partie.
+5. **En tant que joueur**, je veux pouvoir discuter en temps réel avec les autres joueurs dans un salon, afin de rendre l'expérience plus interactive.
+
+---
+
+## EPIC-5 - Statistiques de compte
+
+1. **En tant qu'utilisateur**, je veux pouvoir consulter le nombre total de parties que j'ai jouées, afin de suivre mon activité sur la plateforme.
+2. **En tant qu'utilisateur**, je veux pouvoir voir mes gains et pertes financiers, afin de mieux gérer mon solde.
+3. **En tant qu'utilisateur**, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
+4. **En tant qu'utilisateur**, je veux voir un graphique de mes performances au fil du temps, afin de visualiser ma progression.
+
+---
+
+## EPIC-6 - Solde
+
+1. **En tant qu'utilisateur**, je veux pouvoir ajouter de l'argent à mon solde via un moyen de paiement sécurisé, afin de participer aux jeux.
+2. **En tant qu'utilisateur**, je veux pouvoir retirer de l'argent de mon solde, afin de récupérer mes gains.
+3. **En tant qu'utilisateur**, je veux pouvoir définir une limite de solde, afin de contrôler mes dépenses.
+4. **En tant qu'utilisateur**, je veux pouvoir consulter un historique de mes transactions, afin de garder une trace de mes opérations financières.
+5. **En tant qu'utilisateur**, je veux recevoir un message d'erreur si je tente une transaction invalide, afin d'éviter les erreurs.
