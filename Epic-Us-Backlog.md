@@ -88,6 +88,36 @@ Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est a
 
 ### Description
 
+Cet EPIC regroupe toutes les fonctionnalités liées à la gestion des comptes sur la plateforme. Il permet aux utilisateurs de créer, modifier, personnaliser et supprimer leur compte. Il inclut également l'ajout/modification d'une photo de profil.
+
+### Problèmes à résoudre
+
+Les utilisateurs doivent pouvoir :
+
+- Créer et gérer leur compte de manière autonome et sécurisée.
+- Se connecter et se déconnecter rapidement.
+- Mettre à jour leurs informations personnelles et leurs préférences.
+
+L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encourage l'engagement et la fidélisation.
+
+### Objectifs
+
+- Création et suppression de compte : Permettre aux utilisateurs de s'inscrire rapidement et de supprimer leur compte si nécessaire.
+- Gestion de compte : Offrir une interface intuitive pour modifier et personnaliser les informations personnelles.
+- Photo de profil : permettre à l'utilisateur d'un peu personnalisé son compte et la manière dont les autres joueurs le voient
+
+### Critères d'acceptation
+
+- L'utilisateur peut créer son compte en fournissant les informations obligatoires.
+- La suppression du compte demande une confirmation explicite et supprime toutes les données associées.
+- L'utilisateur peut modifier ses informations personnelles et voir les changements en temps réel.
+
+### Maquette
+
+## EPIC-4 - Salon/Matchmaking
+
+### Description
+
 ### Objectifs
 
 ### Critères d'acceptation
