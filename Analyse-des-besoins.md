@@ -17,13 +17,14 @@
 
 ## 1.1 Présentation du client
 
-Notre client est Monsieur C. Lamand, il voudrait créer un site de casino en ligne. Actuellement, il n'est pas satisfait des sites, c'est pourquoi, il vient requérir nos besoins.
+Notre client est Monsieur Cyril Lamand. Il s'agit d'un étudiant à l'Ephec en Technologie de l'informatique. C'est un grand passionné de site de casino. Vu que son projet d'électronique se base sur une machine à sous et que nous sommes dans son groupe, il a demandé qu'on lui crée d'autres fonctionnalités en lien avec le casino. 
+Il voudrait créer un site de casino en ligne. Actuellement, il n'est pas satisfait des sites déjà existants et voudrait en concevoir un qui soit vraiment comme il le souhaite. Il voudrait même intégrer une mini machine à sous que l'on pourrait avoir chez soi pour plus d'immersion et qui sera connecté directement au site.
 
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
 
-Une réunion sera planifiée chaque semaine afin de s'assurer de l'évolution du projet.
+Une réunion sera planifiée chaque semaine afin de s'assurer de l'évolution du projet. Cela permettra de rester dans les envies du client tout en n'empiétant pas trop sur notre temps de travail.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
 
@@ -33,58 +34,66 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 | ---------- | ---------------------- | ------------------ |
 | 20/02/2025 | Types de jeux proposés |                    |
 | 23/02/2025 | Esthétique du site     |                    |
-|            |                        |                    |
+| 06/03/2025 | Conception circuit machine sous|                    |
 
 # 2. Description du Projet
 
 ## 2.1 Contexte
 
-Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux utilisateurs comme le blackjack, la roulette, etc. Ils pourront jouer soit contre des bots ou contre d’autres joueurs.
+L'idée de faire ce casino vient de notre projet d'électronique. Nous avons décidé de lier les 2 projets afin d'avoir des données à récupérer pour le projet d'électronique. 
+Il s'agira d'un site de casino en ligne qui permettra au joueurs de jouer à différent jeu. Le site proposera avant tout des machines à sous et un jeu du menteur (à faire valider par le prof). Pour les machines à sous, les joueurs auront la possibilité d'avoir un prototype d'une mini machine à sous qu'ils pourront avoir chez eux pour plus d'immersion. Elle sera directement connectée au site, ce qui permettra d'avoir des données en retour pour des tests et surtout permettre au joueur de pouvoir jouer aux machines à sous mais depuis chez lui.
 
 ## 2.2. Description du besoin
 
-Notre client en avait marre des autres sites de casino en ligne car ils ne cochaient pas toutes ses attentes. Etant un grand fan des casino en ligne, il voulait faire un site lui-même qui correspondrait exactement à ce qu’il voudrait.
+Notre client se lassait des sites de casino traditionnels et répétés. Il voulait quelque chose d'innovant et d'unique. C'est pourquoi il a eu l'idée de la machine à sous que l'on pourrait avoir chez soi directement. Cela permet une meilleur immersion et il voudrait par la suite étendre cette immersion à d'autre jeu.
 
 ## 2.3. Solution imaginée avec le client
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
-Le client voudrait faire un site qui regroupe des passionnés des jeux de casino en ligne et que le but premier de ce site ne soit pas que lucratif.
+
+Maquette représentant la page de base du site:
+![IMG_0113](https://github.com/user-attachments/assets/9badd6c9-a31e-4fd4-b8d4-c9e764b2ee7d)
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client
 
-Nous allons faire en sorte de suivre ses envies le plus possible, pour que son site soit le plus ressemblant à ce qu’il voudrait. On fera attention aussi à ce que ça soit possible et implémentable.
+Le but de ce projet est de permettre aux joueurs de jouer à un casino à domicile avec un matériel physique (projet électronique) pour une meilleure immersion qu'être juste dernière un écran  ou pour éviter de long trajet s'il n'y a pas de casino proche. 
 
 ## 2.5. Contraintes
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
-Les demandes du client : Certaines de ses demandes sont compliquées à mettre en place dans les délais imposées.
+Les demandes du client : Site de casino en ligne + machine à sous portable
 
-Contraintes de sécuritée: faire en sorte que les sommes déposées ne fuitent pas.
+Contraintes de sécurité: Bien protégés les données des différents utilisateurs, surtout leur données banquaires
 
-planning: voir le client trop souvent peu ralentir le projet tout comme le faire avancer plus vite.
+planning: 1 fois par semaine
 
-Budget: être payé en pâtes, merci mais non merci.
+Budget: /
 
-Performances: géré un grand flux de connexions
+Performances: Gérer de grand flux de données en direct, surtout sur les jeux multijoueur en cours afin de ne pas créer de ralentissement et donc, gêner l'expérience de l'utilisateur
 
-Langue: des utilisateurs du monde entier viendront sur le site
+Langue: Français
 
 ## 2.6. Alternatives existantes
 
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
-Ce site sera avant-tout créer et imaginer par un vrai fan des casino en ligne.
+La grande différence avec les autres sites de casino existant est la possibilité d'avoir le jeu à domicile. L'idée d'avoir la machine à sous et de pouvoir y jouer directement depuis son domicile. Cette particularité rend ce projet unique et attirera un grand nombre de joueurs.
 
 ## 2.7. Objectifs long terme de ce projet
 
-- Ajouter d'autres jeux
-- améliorer le site pour qu'il soit utilisé sur un plan international
-- importer le site en application gsm
+- Ajouter d'autres jeux + version physique si possible
+- Améliorer le site pour qu'il soit utilisé sur un plan international
+- Importer le site en application gsm
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
 _[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_
 
 - Menu home proposant les différents jeux disponibles
-- une icône de gestion de profil + depôt/retrait d'argents
+![image](https://github.com/user-attachments/assets/2bcaf7c3-e81a-4819-8c8d-2e3085b4debd)
+
+- Page concernant les machines à sous
+![image](https://github.com/user-attachments/assets/704ffba7-49fc-404e-b295-73df5bee8c7b)
+
+- Gestion de son profil + depôt/retrait d'argents
