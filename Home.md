@@ -4,7 +4,7 @@
 
 | Nom     | Pseudo Github  | US personnelle décrite |  US personelle implémentée |
 | ------- | -------------- | ---------------------- | -------------------------- |
-| Lemaire | Akanaifu       | [Lien US]              | [Lien US]                  |
+| Lemaire | Akanaifu       | MA01              | [Lien US]                  |
 | Demarcq | Saint-Patic    | [Lien US]              | [Lien US]                  |
 | Gavage  | Arthur-citizen | [Lien US]              | [Lien US]                  |
 | Arens   | Toruke         | [Lien US]              | [Lien US]                  |
