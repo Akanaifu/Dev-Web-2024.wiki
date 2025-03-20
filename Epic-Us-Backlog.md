@@ -36,6 +36,8 @@
 
 - **EPIC-6 - Solde** : Ajouter/retirer de l'argent ainsi qu'ajouter une limite pour se restreindre
 
+- **EPIC-7 - Frontend** : Naviguer au dans le site web
+
 # 3. User Stories
 
 ## EPIC-1 - Menteur
@@ -115,6 +117,12 @@ L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encou
 
 ### Maquette
 
+**Page d'inscription**
+![alt text](maquette_inscription_v1-1.png)
+
+**Page de login**
+![alt text](<page login.png>)
+
 ## EPIC-4 - Salon/Matchmaking
 
 ### Description
@@ -165,6 +173,8 @@ Cet EPIC vise à fournir aux utilisateurs un aperçu détaillé de leurs perform
 
 ### maquette
 
+![alt text](maquette_page_de_statistique_v1.png)
+
 ## EPIC-6 - Solde
 
 ### Description
@@ -196,58 +206,94 @@ Cet EPIC vise à permettre aux utilisateurs de gérer leur solde financier sur l
 
 ### Maquette
 
+## EPIC-7 - Frontend de l'application
+
+### Description
+
+Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur (frontend) de l'application. Il vise à offrir une expérience utilisateur fluide, intuitive et esthétique pour naviguer entre les différentes fonctionnalités. Cela inclut la conception des pages, la navigation, les interactions dynamiques et la compatibilité avec différents appareils (desktop, tablette, mobile).
+
+### Objectifs
+
+- **Interface intuitive :** Concevoir une interface claire et facile à utiliser pour tous les utilisateurs.
+- **Navigation fluide :** Permettre une navigation rapide et cohérente entre les différentes sections de l'application.
+- **Design attractif :** Offrir un design moderne et attrayant pour améliorer l'expérience utilisateur.
+- **Interactivité :** Intégrer des animations et des interactions dynamiques pour rendre l'application plus engageante.
+
+### Critères d'acceptation
+
+- Les utilisateurs doivent pouvoir naviguer facilement entre les différentes sections (salons, statistiques, gestion de compte, etc.).
+- Les boutons, formulaires et autres éléments interactifs doivent être fonctionnels et accessibles.
+- Les pages doivent se charger rapidement pour offrir une expérience fluide.
+- Les erreurs (par exemple, formulaire incomplet) doivent être affichées de manière claire et compréhensible.
+- Les éléments visuels doivent respecter une charte graphique cohérente.
+
+### Maquette
+
+## ![alt text](maquette_accueil_v3.png)
+
+# User Stories
+
 # 4 User Stories
 
 ## EPIC-1 - Menteur
 
-1. **En tant que joueur**, je veux pouvoir miser une somme avant le début de la partie, afin de participer au jeu.
-2. **En tant que joueur**, je veux pouvoir accuser un autre joueur de mentir sur sa carte, afin de rendre le jeu interactif et stratégique.
-3. **En tant que joueur**, je veux que le gagnant récupère les mises en fonction des niveaux des joueurs, afin de récompenser les parties équilibrées.
-4. **En tant que joueur**, je veux pouvoir jouer à une roulette russe si je suis accusé à tort, afin d'ajouter un élément de suspense au jeu.
+- **Me01 En tant que joueur**, je veux pouvoir miser une somme avant le début de la partie, afin de participer au jeu.
+- **Me02 En tant que joueur**, je veux pouvoir accuser un autre joueur de mentir sur sa carte, afin de rendre le jeu interactif et stratégique.
+- **Me03 En tant que joueur**, je veux que le gagnant récupère les mises en fonction des niveaux des joueurs, afin de récompenser les parties équilibrées.
+- **Me04 En tant que joueur**, je veux pouvoir jouer à une roulette russe si je suis accusé à tort, afin d'ajouter un élément de suspense au jeu.
 
 ---
 
 ## EPIC-2 - Machine à sous
 
-1. **En tant que joueur**, je veux pouvoir miser une somme via une interface simple, afin de lancer une partie de machine à sous.
-2. **En tant que joueur**, je veux que les combinaisons gagnantes soient affichées clairement, afin de comprendre mes gains.
-3. **En tant que joueur**, je veux recevoir un bonus si un 7 apparaît dans une combinaison, afin d'augmenter mes chances de gagner.
-4. **En tant que joueur**, je veux récupérer une partie de ma mise si aucune combinaison n'est gagnante mais qu'un 7 est présent, afin de limiter mes pertes.
+- **Ma01 En tant que joueur**, je veux pouvoir miser une somme via une interface simple, afin de lancer une partie de machine à sous.
+- **Ma02 En tant que joueur**, je veux que les combinaisons gagnantes soient affichées clairement, afin de comprendre mes gains.
+- **Ma03 En tant que joueur**, je veux recevoir un bonus si un 7 apparaît dans une combinaison, afin d'augmenter mes chances de gagner.
+- **Ma04 En tant que joueur**, je veux récupérer une partie de ma mise si aucune combinaison n'est gagnante mais qu'un 7 est présent, afin de limiter mes pertes.
 
 ---
 
 ## EPIC-3 - Gestion de compte
 
-1. **En tant qu'utilisateur**, je veux pouvoir créer un compte en fournissant mes informations personnelles, afin d'accéder aux fonctionnalités de la plateforme.
-2. **En tant qu'utilisateur**, je veux pouvoir modifier mes informations personnelles, afin de garder mon compte à jour.
-3. **En tant qu'utilisateur**, je veux pouvoir ajouter ou modifier une photo de profil, afin de personnaliser mon compte.
-4. **En tant qu'utilisateur**, je veux pouvoir supprimer mon compte avec une confirmation explicite, afin de garantir la sécurité de mes données.
+- **G01 En tant qu'utilisateur**, je veux pouvoir créer un compte en fournissant mes informations personnelles, afin d'accéder aux fonctionnalités de la plateforme.
+- **G02 En tant qu'utilisateur**, je veux pouvoir modifier mes informations personnelles, afin de garder mon compte à jour.
+- **G03 En tant qu'utilisateur**, je veux pouvoir ajouter ou modifier une photo de profil, afin de personnaliser mon compte.
+- **G04 En tant qu'utilisateur**, je veux pouvoir supprimer mon compte avec une confirmation explicite, afin de garantir la sécurité de mes données.
 
 ---
 
 ## EPIC-4 - Salon/Matchmaking
 
-1. **En tant que joueur**, je veux pouvoir rejoindre un salon public, afin de jouer avec d'autres joueurs.
-2. **En tant que joueur**, je veux pouvoir créer un salon privé avec un mot de passe, afin de jouer uniquement avec mes amis.
-3. **En tant que joueur**, je veux voir la liste des salons disponibles avec des informations comme le nombre de joueurs présents, afin de choisir un salon adapté.
-4. **En tant que joueur**, je veux pouvoir configurer des bots dans un salon, afin de m'entraîner ou compléter une partie.
-5. **En tant que joueur**, je veux pouvoir discuter en temps réel avec les autres joueurs dans un salon, afin de rendre l'expérience plus interactive.
+- **S01 En tant que joueur**, je veux pouvoir rejoindre un salon public, afin de jouer avec d'autres joueurs.
+- **S02 En tant que joueur**, je veux pouvoir créer un salon privé avec un mot de passe, afin de jouer uniquement avec mes amis.
+- **S03 En tant que joueur**, je veux voir la liste des salons disponibles avec des informations comme le nombre de joueurs présents, afin de choisir un salon adapté.
+- **S04 En tant que joueur**, je veux pouvoir configurer des bots dans un salon, afin de m'entraîner ou compléter une partie.
+- **S05 En tant que joueur**, je veux pouvoir discuter en temps réel avec les autres joueurs dans un salon, afin de rendre l'expérience plus interactive.
 
 ---
 
 ## EPIC-5 - Statistiques de compte
 
-1. **En tant qu'utilisateur**, je veux pouvoir consulter le nombre total de parties que j'ai jouées, afin de suivre mon activité sur la plateforme.
-2. **En tant qu'utilisateur**, je veux pouvoir voir mes gains et pertes financiers, afin de mieux gérer mon solde.
-3. **En tant qu'utilisateur**, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
-4. **En tant qu'utilisateur**, je veux voir un graphique de mes performances au fil du temps, afin de visualiser ma progression.
+- **En tant qu'utilisateur**, je veux pouvoir consulter le nombre total de parties que j'ai jouées, afin de suivre mon activité sur la plateforme.
+- **En tant qu'utilisateur**, je veux pouvoir voir mes gains et pertes financiers, afin de mieux gérer mon solde.
+- **En tant qu'utilisateur**, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
+- **En tant qu'utilisateur**, je veux voir un graphique de mes performances au fil du temps, afin de visualiser ma progression.
 
 ---
 
 ## EPIC-6 - Solde
 
-1. **En tant qu'utilisateur**, je veux pouvoir ajouter de l'argent à mon solde via un moyen de paiement sécurisé, afin de participer aux jeux.
-2. **En tant qu'utilisateur**, je veux pouvoir retirer de l'argent de mon solde, afin de récupérer mes gains.
-3. **En tant qu'utilisateur**, je veux pouvoir définir une limite de solde, afin de contrôler mes dépenses.
-4. **En tant qu'utilisateur**, je veux pouvoir consulter un historique de mes transactions, afin de garder une trace de mes opérations financières.
-5. **En tant qu'utilisateur**, je veux recevoir un message d'erreur si je tente une transaction invalide, afin d'éviter les erreurs.
+- **En tant qu'utilisateur**, je veux pouvoir ajouter de l'argent à mon solde via un moyen de paiement sécurisé, afin de participer aux jeux.
+- **En tant qu'utilisateur**, je veux pouvoir retirer de l'argent de mon solde, afin de récupérer mes gains.
+- **En tant qu'utilisateur**, je veux pouvoir définir une limite de solde, afin de contrôler mes dépenses.
+- **En tant qu'utilisateur**, je veux pouvoir consulter un historique de mes transactions, afin de garder une trace de mes opérations financières.
+- **En tant qu'utilisateur**, je veux recevoir un message d'erreur si je tente une transaction invalide, afin d'éviter les erreurs.
+
+## EPIC-7 - Frontend de l'application
+
+- **F01 En tant qu'utilisateur**, je veux que l'interface soit claire et intuitive, afin de naviguer facilement dans l'application.
+- **F03 En tant qu'utilisateur**, je veux que les pages se chargent rapidement, afin de ne pas perdre de temps.
+- **F04 En tant qu'utilisateur**, je veux que les erreurs soient affichées clairement, afin de comprendre ce qui ne fonctionne pas.
+- **F05 En tant qu'utilisateur**, je veux que les boutons et formulaires soient fonctionnels et accessibles, afin de pouvoir interagir facilement avec l'application.
+- **F06 En tant qu'utilisateur**, je veux que l'application ait un design moderne et attrayant, afin de rendre mon expérience agréable.
+- **F07 En tant qu'utilisateur**, je veux pouvoir accéder rapidement aux fonctionnalités principales depuis un tableau de bord, afin de gagner du temps.
