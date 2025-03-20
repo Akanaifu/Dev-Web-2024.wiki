@@ -4,8 +4,8 @@
 
 | Nom     | Pseudo Github  | US personnelle décrite |  US personelle implémentée |
 | ------- | -------------- | ---------------------- | -------------------------- |
-| Lemaire | Akanaifu       | Création de la DB      |                   |
-| Demarcq | Saint-Patic    | [Lien US]              | [Lien US]                  |
+| Lemaire | Akanaifu       | [Lien US]              | [Lien US]                  |
+| Demarcq | Saint-Patic    | Création de la DB      | [[Lien US]](https://github.com/users/Akanaifu/projects/4?pane=issue&itemId=101810380)|
 | Gavage  | Arthur-citizen | [Lien US]              | [Lien US]                  |
 | Arens   | Toruke         | [Lien US]              | [Lien US]                  |
 | Brazier | FrB-Toinou     | [Lien US]              | [Lien US]                  |
