@@ -4,7 +4,7 @@
 
 | Nom     | Pseudo Github  | US personnelle décrite |  US personelle implémentée |
 | ------- | -------------- | ---------------------- | -------------------------- |
-| Lemaire | Akanaifu       | MA02              | https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-2---machine-à-sous-1                 |
+| Lemaire | Akanaifu       | MA02              | [lien MA02](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-2---machine-à-sous-1)                 |
 | Demarcq | Saint-Patic    | [Lien US]              | [Lien US]                  |
 | Gavage  | Arthur-citizen | [Lien US]              | [Lien US]                  |
 | Arens   | Toruke         | [Lien US]              | [Lien US]                  |
