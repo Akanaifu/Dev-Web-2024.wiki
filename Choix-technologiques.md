@@ -20,9 +20,7 @@ Il sera aussi plus simple de faire évoluer le site web avec NodeJS plus tard da
 
 ## 2.1 Justification du choix
 
---A revoir--
-
-Nous avons choisis MySQL pour sa facilité d'utilisation. Au vu du projet, nous avons décidé de prendre une base de donnée rapide à comprendre. De plus, les inconvénients de ce dernier vont peu impacter notre projet car notre base de données sera peu complexe. Un autre point qui nous a fait choisir MySQL est ses bonnes performances malgré un fort trafic.
+Nous avons choisi SQLite3 en raison de sa facilité d'utilisation et de sa prise en main rapide. Étant donné la nature de notre projet, nous avons opté pour une base de données simple et rapide à comprendre. De plus, les éventuels inconvénients de SQLite3 auront un impact limité sur notre application, car notre base de données restera peu complexe. Enfin, l'intégration avec le backend sera aisée grâce aux nombreuses bibliothèques disponibles, facilitant l'interaction entre la base de données et notre application.
 
 # 3. Frontend
 
