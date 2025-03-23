@@ -20,6 +20,8 @@ Il sera aussi plus simple de faire évoluer le site web avec NodeJS plus tard da
 
 ## 2.1 Justification du choix
 
+--A revoir--
+
 Nous avons choisis MySQL pour sa facilité d'utilisation. Au vu du projet, nous avons décidé de prendre une base de donnée rapide à comprendre. De plus, les inconvénients de ce dernier vont peu impacter notre projet car notre base de données sera peu complexe. Un autre point qui nous a fait choisir MySQL est ses bonnes performances malgré un fort trafic.
 
 # 3. Frontend
