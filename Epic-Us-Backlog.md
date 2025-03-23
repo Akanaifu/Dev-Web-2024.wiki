@@ -118,10 +118,10 @@ L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encou
 ### Maquette
 
 **Page d'inscription**
-![alt text](maquette_inscription_v1-1.png)
+![alt text](IMG/maquette_inscription_v1-1.png)
 
 **Page de login**
-![alt text](<page login.png>)
+![alt text](IMG/page%20login.png)
 
 ## EPIC-4 - Salon/Matchmaking
 
@@ -173,7 +173,7 @@ Cet EPIC vise à fournir aux utilisateurs un aperçu détaillé de leurs perform
 
 ### maquette
 
-![alt text](maquette_page_de_statistique_v1.png)
+![alt text](IMG/maquette_page_de_statistique_v1.png)
 
 ## EPIC-6 - Solde
 
@@ -229,7 +229,7 @@ Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur 
 
 ### Maquette
 
-## ![alt text](maquette_accueil_v3.png)
+## ![alt text](IMG/maquette_accueil_v3.png)
 
 # User Stories
 
