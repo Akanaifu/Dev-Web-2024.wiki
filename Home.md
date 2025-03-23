@@ -7,7 +7,7 @@
 | Lemaire | Akanaifu       | MA02              | [lien MA02](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-2---machine-à-sous-1)|
 | Demarcq | Saint-Patic    | [Lien US]              | [Lien US]                  |
 | Gavage  | Arthur-citizen | [Lien US]              | [Lien US]                  |
-| Arens   | Toruke         | [Lien US]              | [Lien US]                  |
+| Arens   | Toruke         | S05              | [lien S05](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1)                  |
 | Brazier | FrB-Toinou     | [Lien US]              | [Lien US]                  |
 
 ## Description du projet
