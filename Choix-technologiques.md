@@ -16,7 +16,7 @@ Il sera aussi plus simple de faire évoluer le site web avec NodeJS plus tard da
 
 # 2. Backend : base de données
 
-**MySQL**
+**sqlite3**
 
 ## 2.1 Justification du choix
 
