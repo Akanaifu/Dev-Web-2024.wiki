@@ -274,20 +274,20 @@ Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur 
 
 ## EPIC-5 - Statistiques de compte
 
-- **En tant qu'utilisateur**, je veux pouvoir consulter le nombre total de parties que j'ai jouées, afin de suivre mon activité sur la plateforme.
-- **En tant qu'utilisateur**, je veux pouvoir voir mes gains et pertes financiers, afin de mieux gérer mon solde.
-- **En tant qu'utilisateur**, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
-- **En tant qu'utilisateur**, je veux voir un graphique de mes performances au fil du temps, afin de visualiser ma progression.
+- **SC01 En tant qu'utilisateur**, je veux pouvoir consulter le nombre total de parties que j'ai jouées, afin de suivre mon activité sur la plateforme.
+- **SC02 En tant qu'utilisateur**, je veux pouvoir voir mes gains et pertes financiers, afin de mieux gérer mon solde.
+- **SC03 En tant qu'utilisateur**, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
+- **SC04 En tant qu'utilisateur**, je veux voir un graphique de mes performances au fil du temps, afin de visualiser ma progression.
 
 ---
 
 ## EPIC-6 - Solde
 
-- **En tant qu'utilisateur**, je veux pouvoir ajouter de l'argent à mon solde via un moyen de paiement sécurisé, afin de participer aux jeux.
-- **En tant qu'utilisateur**, je veux pouvoir retirer de l'argent de mon solde, afin de récupérer mes gains.
-- **En tant qu'utilisateur**, je veux pouvoir définir une limite de solde, afin de contrôler mes dépenses.
-- **En tant qu'utilisateur**, je veux pouvoir consulter un historique de mes transactions, afin de garder une trace de mes opérations financières.
-- **En tant qu'utilisateur**, je veux recevoir un message d'erreur si je tente une transaction invalide, afin d'éviter les erreurs.
+- **SO01 En tant qu'utilisateur**, je veux pouvoir ajouter de l'argent à mon solde via un moyen de paiement sécurisé, afin de participer aux jeux.
+- **SO02 En tant qu'utilisateur**, je veux pouvoir retirer de l'argent de mon solde, afin de récupérer mes gains.
+- **SO03 En tant qu'utilisateur**, je veux pouvoir définir une limite de solde, afin de contrôler mes dépenses.
+- **SO04 En tant qu'utilisateur**, je veux pouvoir consulter un historique de mes transactions, afin de garder une trace de mes opérations financières.
+- **SO05 En tant qu'utilisateur**, je veux recevoir un message d'erreur si je tente une transaction invalide, afin d'éviter les erreurs.
 
 ## EPIC-7 - Frontend de l'application
 
