@@ -26,6 +26,14 @@ Nous avons choisi Node.js principalement pour son fonctionnement asynchrone et �
 
  ### Comparaison avec d’autres technologies
 
+| Nom     | Pseudo Github  | US personnelle décrite |
+| ------- | -------------- | ---------------------- |
+| Lemaire | Akanaifu       | MA02                   |
+| Demarcq | Saint-Patic    | [Lien US]              |
+| Gavage  | Arthur-citizen | [Lien US]              |
+| Arens   | Toruke         | [Lien US]              |
+| Brazier | FrB-Toinou     | [Lien US]              |
+
 # 2. Backend : base de données
 
 **SQLite**
