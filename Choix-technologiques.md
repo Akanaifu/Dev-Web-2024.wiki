@@ -11,16 +11,17 @@
 
 ## 1.1 Justification du choix
 
-Grâce à son fonctionnement asynchrone, les performances en temps réel seront plus efficace, ce qui sera utilie pour notre site de casino qui requiert une intéraction rapide entre les joueurs.
-Il sera aussi plus simple de faire évoluer le site web avec NodeJS plus tard dans le futur.
+Nous avons choisi Node.js pour son fonctionnement asynchrone, qui optimise les performances en temps réel. Cette caractéristique est essentielle pour notre site de casino en ligne, où une interaction rapide entre les joueurs est primordiale. De plus, Node.js offre une grande flexibilité et facilitera l'évolution future du site, en permettant d'ajouter de nouvelles fonctionnalités plus facilement.
 
 # 2. Backend : base de données
 
-**MySQL**
+**SQLite**
+
+Docs SQLite: https://www.sqlite.org/docs.html
 
 ## 2.1 Justification du choix
 
-Nous avons choisis MySQL pour sa facilité d'utilisation. Au vu du projet, nous avons décidé de prendre une base de donnée rapide à comprendre. De plus, les inconvénients de ce dernier vont peu impacter notre projet car notre base de données sera peu complexe. Un autre point qui nous a fait choisir MySQL est ses bonnes performances malgré un fort trafic.
+Nous avons choisi SQLite en raison de sa facilité d'utilisation et de sa prise en main rapide. Étant donné la nature de notre projet, nous avons opté pour une base de données simple et rapide à comprendre. De plus, les éventuels inconvénients de SQLite3 auront un impact limité sur notre application, car notre base de données restera peu complexe. Enfin, l'intégration avec le backend sera aisée grâce aux nombreuses bibliothèques disponibles, facilitant l'interaction entre la base de données et notre application.
 
 # 3. Frontend
 
@@ -28,8 +29,7 @@ Nous avons choisis MySQL pour sa facilité d'utilisation. Au vu du projet, nous 
 
 ## 3.1 Justification du choix
 
-Angular permet une bonne sécurisation intégrée. Il s'agit aussi d'un langage avec une bonne structure, ce qui facilitera la gestion du projet à plusieurs malgré le grand nombre de fichier qui peuvent être "ignorés". Nous avons décidés de se challenger pour la partie frontend contrairement à la base de données.
-De plus, en utilisant angular, il nous sera plus simple de trouver de l'aide sur des forums ou autres endroits pour se renseigner.
+Nous avons choisi Angular pour sa sécurité intégrée et sa structure bien organisée, qui facilitent la gestion du projet en équipe. Bien que l’architecture d’Angular génère un grand nombre de fichiers, cette organisation nous permettra de mieux structurer notre application. Nous avons également souhaité nous challenger sur la partie frontend, contrairement à la base de données où nous avons privilégié la simplicité. Enfin, Angular dispose d'une grande communauté, ce qui nous permettra de trouver facilement de l’aide via des forums et d'autres ressources en ligne.
 
 # 4. Autres choix
 
