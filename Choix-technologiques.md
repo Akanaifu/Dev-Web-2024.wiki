@@ -11,7 +11,20 @@
 
 ## 1.1 Justification du choix
 
-Nous avons choisi Node.js pour son fonctionnement asynchrone, qui optimise les performances en temps réel. Cette caractéristique est essentielle pour notre site de casino en ligne, où une interaction rapide entre les joueurs est primordiale. De plus, Node.js offre une grande flexibilité et facilitera l'évolution future du site, en permettant d'ajouter de nouvelles fonctionnalités plus facilement.
+Nous avons choisi Node.js principalement pour son fonctionnement asynchrone et événementiel, qui permet d'optimiser les performances en temps réel. Cette caractéristique est essentielle pour notre site de casino en ligne, où une interaction fluide et rapide entre les joueurs est indispensable. De plus, Node.js est basé sur JavaScript, un langage très populaire, ce qui facilite la maintenance et l’évolution du projet.
+
+ ### Avantages de Node.js
+*  Performances élevées grâce au modèle asynchrone et non bloquant
+*  Écosystème riche avec de nombreux modules NPM
+*  Facilité de montée en charge avec des solutions comme Cluster ou PM2
+*  Flexibilité et intégration fluide avec le frontend basé sur JavaScript (Angular)
+
+ ### Inconvénients de Node.js
+*  Faible performance pour les calculs intensifs (comparé à des langages comme C++ ou Java)
+*  Gestion des callbacks pouvant entraîner un code difficile à maintenir ("callback hell")
+*  Moins adapté aux bases relationnelles complexes en raison de son approche orientée événements
+
+ ### Comparaison avec d’autres technologies
 
 # 2. Backend : base de données
 
