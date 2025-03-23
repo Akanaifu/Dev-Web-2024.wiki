@@ -16,11 +16,13 @@ Il sera aussi plus simple de faire évoluer le site web avec NodeJS plus tard da
 
 # 2. Backend : base de données
 
-**sqlite3**
+**SQLite**
+
+Docs SQLite: https://www.sqlite.org/docs.html
 
 ## 2.1 Justification du choix
 
-Nous avons choisi SQLite3 en raison de sa facilité d'utilisation et de sa prise en main rapide. Étant donné la nature de notre projet, nous avons opté pour une base de données simple et rapide à comprendre. De plus, les éventuels inconvénients de SQLite3 auront un impact limité sur notre application, car notre base de données restera peu complexe. Enfin, l'intégration avec le backend sera aisée grâce aux nombreuses bibliothèques disponibles, facilitant l'interaction entre la base de données et notre application.
+Nous avons choisi SQLite en raison de sa facilité d'utilisation et de sa prise en main rapide. Étant donné la nature de notre projet, nous avons opté pour une base de données simple et rapide à comprendre. De plus, les éventuels inconvénients de SQLite3 auront un impact limité sur notre application, car notre base de données restera peu complexe. Enfin, l'intégration avec le backend sera aisée grâce aux nombreuses bibliothèques disponibles, facilitant l'interaction entre la base de données et notre application.
 
 # 3. Frontend
 
