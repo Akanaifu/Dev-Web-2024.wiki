@@ -26,13 +26,11 @@ Nous avons choisi Node.js principalement pour son fonctionnement asynchrone et �
 
  ### Comparaison avec d’autres technologies
 
-| Nom     | Pseudo Github  | US personnelle décrite |
+| Techno     | Avantages  | Inconvénients |
 | ------- | -------------- | ---------------------- |
-| Lemaire | Akanaifu       | MA02                   |
-| Demarcq | Saint-Patic    | [Lien US]              |
-| Gavage  | Arthur-citizen | [Lien US]              |
-| Arens   | Toruke         | [Lien US]              |
-| Brazier | FrB-Toinou     | [Lien US]              |
+| NodeJS | Asynchrone, performant pour les applications en temps réel, riche écosystème | Moins adapté aux calculs lourds, peut être difficile à structurer proprement |
+| Django | Facilité de développement rapide, sécurité renforcée, bon support SQL | Moins performant en temps réel, nécessite plus de ressources |
+| Spring Boot | Hautes performances, robuste pour des applications complexes | Plus lourd à mettre en place, courbe d’apprentissage plus élevée |
 
 # 2. Backend : base de données
 
@@ -42,7 +40,26 @@ Docs SQLite: https://www.sqlite.org/docs.html
 
 ## 2.1 Justification du choix
 
-Nous avons choisi SQLite en raison de sa facilité d'utilisation et de sa prise en main rapide. Étant donné la nature de notre projet, nous avons opté pour une base de données simple et rapide à comprendre. De plus, les éventuels inconvénients de SQLite3 auront un impact limité sur notre application, car notre base de données restera peu complexe. Enfin, l'intégration avec le backend sera aisée grâce aux nombreuses bibliothèques disponibles, facilitant l'interaction entre la base de données et notre application.
+Nous avons opté pour SQLite pour sa simplicité et sa rapidité d’installation. Étant donné que notre base de données restera relativement peu complexe, les limitations de SQLite auront un impact minimal sur notre projet. Son format fichier unique et sa légèreté en font un choix idéal pour un déploiement rapide sans nécessité d'un serveur de base de données dédié.
+
+###  Avantages de SQLite
+* Installation ultra simple (aucun serveur requis)
+*  Performant pour les bases de données de petite taille
+*  Faible empreinte mémoire
+*  Bonne compatibilité avec Node.js via des bibliothèques comme sqlite3 ou better-sqlite3
+
+### Inconvénients de SQLite
+* Moins performant pour les gros volumes de données
+*  Pas conçu pour les applications avec un grand nombre d'écritures simultanées
+*  Absence de gestion avancée des utilisateurs et des accès
+
+### Comparaison avec d’autres bases de données
+
+| Techno     | Avantages  | Inconvénients |
+| ------- | -------------- | ---------------------- |
+| SQLite | Léger, facile à mettre en place, idéal pour petites bases | Peu performant pour les grosses bases, pas conçu pour un usage multi-utilisateurs intensif |
+| MySQL | Bonne gestion des relations, optimisé pour les requêtes complexes | Nécessite un serveur, plus lourd à configurer |
+| MongoDB | Flexible (NoSQL), efficace pour stocker des documents JSON | Moins performant pour les requêtes relationnelles complexes |
 
 # 3. Frontend
 
@@ -50,8 +67,27 @@ Nous avons choisi SQLite en raison de sa facilité d'utilisation et de sa prise 
 
 ## 3.1 Justification du choix
 
-Nous avons choisi Angular pour sa sécurité intégrée et sa structure bien organisée, qui facilitent la gestion du projet en équipe. Bien que l’architecture d’Angular génère un grand nombre de fichiers, cette organisation nous permettra de mieux structurer notre application. Nous avons également souhaité nous challenger sur la partie frontend, contrairement à la base de données où nous avons privilégié la simplicité. Enfin, Angular dispose d'une grande communauté, ce qui nous permettra de trouver facilement de l’aide via des forums et d'autres ressources en ligne.
+Nous avons choisi Angular pour sa sécurité intégrée, sa structuration claire et sa bonne gestion des composants. Malgré une courbe d’apprentissage plus élevée, son architecture modulaire nous permettra de structurer notre application de manière efficace, facilitant ainsi le développement en équipe.
+
+###  Avantages d’Angular
+*  Sécurité intégrée contre les attaques XSS et CSRF
+*  Structure claire et organisée (facilite la collaboration)
+*  Typage fort avec TypeScript (réduction des erreurs)
+*  Écosystème riche avec Angular Material et autres bibliothèques
+
+###  Inconvénients d’Angular
+*  Courbe d’apprentissage plus difficile qu’un framework plus simple comme React
+*  Peut être trop structurant pour de petits projets
+*  Taille des fichiers plus importante comparée à des solutions plus légères
+
+###  Comparaison avec d’autres frameworks frontend
+
+| Techno     | Avantages  | Inconvénients |
+| ------- | -------------- | ---------------------- |
+| Angular | Sécurisé, structuré, idéal pour les gros projets | Courbe d’apprentissage élevée, fichiers volumineux |
+| React | Simplicité, performances élevées, communauté active | Moins structuré, nécessite des bibliothèques tierces pour certaines fonctionnalités |
+| Vue.js | Léger, facile à apprendre, prise en main rapide | Moins utilisé dans les grandes entreprises, support communautaire moins vaste qu’Angular ou React |
 
 # 4. Autres choix
 
-FireBase: cette base de donnée sera utilisée pour la partie en lien avec le projet d'électronique digitale.
+**Firebase :** Cette base de données sera utilisée pour la gestion des données liées à notre projet d’électronique digitale, notamment pour la communication entre la machine à sous physique et l’application web.
