@@ -4,10 +4,10 @@
 
 | Nom     | Pseudo Github  | US personnelle décrite |  US personelle implémentée |
 | ------- | -------------- | ---------------------- | -------------------------- |
-| Lemaire | Akanaifu       | MA02             | [lien MA02](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-2---machine-à-sous-1) |
-| Demarcq | Saint-Patic    | S02        | [[Lien S02]](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1) |
+| Lemaire | Akanaifu       | MA02             | [Lien MA02](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-2---machine-à-sous-1) |
+| Demarcq | Saint-Patic    | S02        | [Lien S02](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1) |
 | Gavage  | Arthur-citizen | [Lien US]              | [Lien US]                  |
-| Arens   | Toruke         | S05              | [lien S05](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1) |
+| Arens   | Toruke         | S05              | [Lien S05](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1) |
 | Brazier | FrB-Toinou     | [Lien US]              | [Lien US]                  |
 
 ## Description du projet
