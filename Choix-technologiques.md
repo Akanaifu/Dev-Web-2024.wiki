@@ -11,16 +11,55 @@
 
 ## 1.1 Justification du choix
 
-Grâce à son fonctionnement asynchrone, les performances en temps réel seront plus efficace, ce qui sera utilie pour notre site de casino qui requiert une intéraction rapide entre les joueurs.
-Il sera aussi plus simple de faire évoluer le site web avec NodeJS plus tard dans le futur.
+Nous avons choisi Node.js principalement pour son fonctionnement asynchrone et événementiel, qui permet d'optimiser les performances en temps réel. Cette caractéristique est essentielle pour notre site de casino en ligne, où une interaction fluide et rapide entre les joueurs est indispensable. De plus, Node.js est basé sur JavaScript, un langage très populaire, ce qui facilite la maintenance et l’évolution du projet.
+
+ ### Avantages de Node.js
+*  Performances élevées grâce au modèle asynchrone et non bloquant
+*  Écosystème riche avec de nombreux modules NPM
+*  Facilité de montée en charge avec des solutions comme Cluster ou PM2
+*  Flexibilité et intégration fluide avec le frontend basé sur JavaScript (Angular)
+
+ ### Inconvénients de Node.js
+*  Faible performance pour les calculs intensifs (comparé à des langages comme C++ ou Java)
+*  Gestion des callbacks pouvant entraîner un code difficile à maintenir ("callback hell")
+*  Moins adapté aux bases relationnelles complexes en raison de son approche orientée événements
+
+ ### Comparaison avec d’autres technologies
+
+| Techno     | Avantages  | Inconvénients |
+| ------- | -------------- | ---------------------- |
+| NodeJS | Asynchrone, performant pour les applications en temps réel, riche écosystème | Moins adapté aux calculs lourds, peut être difficile à structurer proprement |
+| Django | Facilité de développement rapide, sécurité renforcée, bon support SQL | Moins performant en temps réel, nécessite plus de ressources |
+| Spring Boot | Hautes performances, robuste pour des applications complexes | Plus lourd à mettre en place, courbe d’apprentissage plus élevée |
 
 # 2. Backend : base de données
 
-**MySQL**
+**SQLite**
+
+Docs SQLite: https://www.sqlite.org/docs.html
 
 ## 2.1 Justification du choix
 
-Nous avons choisis MySQL pour sa facilité d'utilisation. Au vu du projet, nous avons décidé de prendre une base de donnée rapide à comprendre. De plus, les inconvénients de ce dernier vont peu impacter notre projet car notre base de données sera peu complexe. Un autre point qui nous a fait choisir MySQL est ses bonnes performances malgré un fort trafic.
+Nous avons opté pour SQLite pour sa simplicité et sa rapidité d’installation. Étant donné que notre base de données restera relativement peu complexe, les limitations de SQLite auront un impact minimal sur notre projet. Son format fichier unique et sa légèreté en font un choix idéal pour un déploiement rapide sans nécessité d'un serveur de base de données dédié.
+
+###  Avantages de SQLite
+* Installation ultra simple (aucun serveur requis)
+*  Performant pour les bases de données de petite taille
+*  Faible empreinte mémoire
+*  Bonne compatibilité avec Node.js via des bibliothèques comme sqlite3 ou better-sqlite3
+
+### Inconvénients de SQLite
+* Moins performant pour les gros volumes de données
+*  Pas conçu pour les applications avec un grand nombre d'écritures simultanées
+*  Absence de gestion avancée des utilisateurs et des accès
+
+### Comparaison avec d’autres bases de données
+
+| Techno     | Avantages  | Inconvénients |
+| ------- | -------------- | ---------------------- |
+| SQLite | Léger, facile à mettre en place, idéal pour petites bases | Peu performant pour les grosses bases, pas conçu pour un usage multi-utilisateurs intensif |
+| MySQL | Bonne gestion des relations, optimisé pour les requêtes complexes | Nécessite un serveur, plus lourd à configurer |
+| MongoDB | Flexible (NoSQL), efficace pour stocker des documents JSON | Moins performant pour les requêtes relationnelles complexes |
 
 # 3. Frontend
 
@@ -28,9 +67,27 @@ Nous avons choisis MySQL pour sa facilité d'utilisation. Au vu du projet, nous 
 
 ## 3.1 Justification du choix
 
-Angular permet une bonne sécurisation intégrée. Il s'agit aussi d'un langage avec une bonne structure, ce qui facilitera la gestion du projet à plusieurs malgré le grand nombre de fichier qui peuvent être "ignorés". Nous avons décidés de se challenger pour la partie frontend contrairement à la base de données.
-De plus, en utilisant angular, il nous sera plus simple de trouver de l'aide sur des forums ou autres endroits pour se renseigner.
+Nous avons choisi Angular pour sa sécurité intégrée, sa structuration claire et sa bonne gestion des composants. Malgré une courbe d’apprentissage plus élevée, son architecture modulaire nous permettra de structurer notre application de manière efficace, facilitant ainsi le développement en équipe.
+
+###  Avantages d’Angular
+*  Sécurité intégrée contre les attaques XSS et CSRF
+*  Structure claire et organisée (facilite la collaboration)
+*  Typage fort avec TypeScript (réduction des erreurs)
+*  Écosystème riche avec Angular Material et autres bibliothèques
+
+###  Inconvénients d’Angular
+*  Courbe d’apprentissage plus difficile qu’un framework plus simple comme React
+*  Peut être trop structurant pour de petits projets
+*  Taille des fichiers plus importante comparée à des solutions plus légères
+
+###  Comparaison avec d’autres frameworks frontend
+
+| Techno     | Avantages  | Inconvénients |
+| ------- | -------------- | ---------------------- |
+| Angular | Sécurisé, structuré, idéal pour les gros projets | Courbe d’apprentissage élevée, fichiers volumineux |
+| React | Simplicité, performances élevées, communauté active | Moins structuré, nécessite des bibliothèques tierces pour certaines fonctionnalités |
+| Vue.js | Léger, facile à apprendre, prise en main rapide | Moins utilisé dans les grandes entreprises, support communautaire moins vaste qu’Angular ou React |
 
 # 4. Autres choix
 
-FireBase: cette base de donnée sera utilisée pour la partie en lien avec le projet d'électronique digitale.
+**Firebase :** Cette base de données sera utilisée pour la gestion des données liées à notre projet d’électronique digitale, notamment pour la communication entre la machine à sous physique et l’application web.

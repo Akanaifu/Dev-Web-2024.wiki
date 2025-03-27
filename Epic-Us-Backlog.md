@@ -66,13 +66,13 @@ Chaque joueur récupère un nombre de carte égal. Le premier joueur pose une ca
 
 Il s'agit d'un jeu solo. Le joueur indique la somme qu'il mise via un joystick puis lance la génération aléatoires des combinaisons via un bouton. Les combinaisons sont les suivantes:
 
-| titre        | combinaison | multiplicateur |
-| ------------ | ----------- | -------------- |
-| Méga jackpot | 777         | 100            |
-| Jackpot      | xxx         | 10             |
-| Suite        | xyz/zyx     | 5              |
-| Sandwich     | xyx         | 2              |
-| (Im)pair     | ace/bdf     | 2              |
+| titre        | combinaison | multiplicateur | exemple |
+| ------------ | ----------- | -------------- |--------------|
+| Méga jackpot | 777         | 100            | 777|
+| Jackpot      | xxx         | 10             | 222|
+| Suite        | xyz/zyx     | 5              | 123 / 321|
+| Sandwich     | xyx         | 2              | 121|
+| (Im)pair     | ace/bdf     | 2              | 111 / 222|
 
 Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est affiché. Pour chaque 7, c'est + 0.5 au multiplicateur. Cependant, s'il n'y aucune combinaison mais qu'il y a UN 7, le joueur récupère 50% de sa mise et s'il y a DEUX 7, il récupère sa mise.
 
@@ -118,10 +118,10 @@ L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encou
 ### Maquette
 
 **Page d'inscription**
-![alt text](maquette_inscription_v1-1.png)
+![alt text](IMG/maquette_inscription_v1-1.png)
 
 **Page de login**
-![alt text](<page login.png>)
+![alt text](IMG/page%20login.png)
 
 ## EPIC-4 - Salon/Matchmaking
 
@@ -173,7 +173,7 @@ Cet EPIC vise à fournir aux utilisateurs un aperçu détaillé de leurs perform
 
 ### maquette
 
-![alt text](maquette_page_de_statistique_v1.png)
+![alt text](IMG/maquette_page_de_statistique_v1.png)
 
 ## EPIC-6 - Solde
 
@@ -229,7 +229,7 @@ Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur 
 
 ### Maquette
 
-## ![alt text](maquette_accueil_v3.png)
+## ![alt text](IMG/maquette_accueil_v3.png)
 
 # User Stories
 
@@ -274,20 +274,20 @@ Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur 
 
 ## EPIC-5 - Statistiques de compte
 
-- **En tant qu'utilisateur**, je veux pouvoir consulter le nombre total de parties que j'ai jouées, afin de suivre mon activité sur la plateforme.
-- **En tant qu'utilisateur**, je veux pouvoir voir mes gains et pertes financiers, afin de mieux gérer mon solde.
-- **En tant qu'utilisateur**, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
-- **En tant qu'utilisateur**, je veux voir un graphique de mes performances au fil du temps, afin de visualiser ma progression.
+- **SC01 En tant qu'utilisateur**, je veux pouvoir consulter le nombre total de parties que j'ai jouées, afin de suivre mon activité sur la plateforme.
+- **SC02 En tant qu'utilisateur**, je veux pouvoir voir mes gains et pertes financiers, afin de mieux gérer mon solde.
+- **SC03 En tant qu'utilisateur**, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
+- **SC04 En tant qu'utilisateur**, je veux voir un graphique de mes performances au fil du temps, afin de visualiser ma progression.
 
 ---
 
 ## EPIC-6 - Solde
 
-- **En tant qu'utilisateur**, je veux pouvoir ajouter de l'argent à mon solde via un moyen de paiement sécurisé, afin de participer aux jeux.
-- **En tant qu'utilisateur**, je veux pouvoir retirer de l'argent de mon solde, afin de récupérer mes gains.
-- **En tant qu'utilisateur**, je veux pouvoir définir une limite de solde, afin de contrôler mes dépenses.
-- **En tant qu'utilisateur**, je veux pouvoir consulter un historique de mes transactions, afin de garder une trace de mes opérations financières.
-- **En tant qu'utilisateur**, je veux recevoir un message d'erreur si je tente une transaction invalide, afin d'éviter les erreurs.
+- **SO01 En tant qu'utilisateur**, je veux pouvoir ajouter de l'argent à mon solde via un moyen de paiement sécurisé, afin de participer aux jeux.
+- **SO02 En tant qu'utilisateur**, je veux pouvoir retirer de l'argent de mon solde, afin de récupérer mes gains.
+- **SO03 En tant qu'utilisateur**, je veux pouvoir définir une limite de solde, afin de contrôler mes dépenses.
+- **SO04 En tant qu'utilisateur**, je veux pouvoir consulter un historique de mes transactions, afin de garder une trace de mes opérations financières.
+- **SO05 En tant qu'utilisateur**, je veux recevoir un message d'erreur si je tente une transaction invalide, afin d'éviter les erreurs.
 
 ## EPIC-7 - Frontend de l'application
 
