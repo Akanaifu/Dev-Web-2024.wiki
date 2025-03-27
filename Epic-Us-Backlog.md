@@ -66,13 +66,13 @@ Chaque joueur récupère un nombre de carte égal. Le premier joueur pose une ca
 
 Il s'agit d'un jeu solo. Le joueur indique la somme qu'il mise via un joystick puis lance la génération aléatoires des combinaisons via un bouton. Les combinaisons sont les suivantes:
 
-| titre        | combinaison | multiplicateur | exemple |
-| ------------ | ----------- | -------------- |--------------|
-| Méga jackpot | 777         | 100            | 777|
-| Jackpot      | xxx         | 10             | 222|
-| Suite        | xyz/zyx     | 5              | 123 / 321|
-| Sandwich     | xyx         | 2              | 121|
-| (Im)pair     | ace/bdf     | 2              | 111 / 222|
+| titre        | combinaison | multiplicateur | exemple   |
+| ------------ | ----------- | -------------- | --------- |
+| Méga jackpot | 777         | 100            | 777       |
+| Jackpot      | xxx         | 10             | 222       |
+| Suite        | xyz/zyx     | 5              | 123 / 321 |
+| Sandwich     | xyx         | 2              | 121       |
+| (Im)pair     | ace/bdf     | 2              | 111 / 222 |
 
 Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est affiché. Pour chaque 7, c'est + 0.5 au multiplicateur. Cependant, s'il n'y aucune combinaison mais qu'il y a UN 7, le joueur récupère 50% de sa mise et s'il y a DEUX 7, il récupère sa mise.
 
@@ -86,6 +86,8 @@ Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est a
 - Avoir un compte
 
 ### Maquette
+
+![maquette afficheur](IMG/affichge_combi.png)
 
 ## EPIC-3 - Gestion de compte
 
