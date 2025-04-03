@@ -87,6 +87,12 @@ Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est a
 
 ### Maquette
 
+#### maquette electronique
+
+![maquette electronique](IMG/maquette_electro.png)
+
+#### maquette des afficheurs
+
 ![maquette afficheur](IMG/affichge_combi.png)
 
 ## EPIC-3 - Gestion de compte
