@@ -58,11 +58,11 @@ Cette fonctionnalité inclura :
 - **Ma03** : enregistrement des scores dans un tableau de classement (vient après Ma02)
 
 #### Critères d’acceptation :  
-- ✅ Le joueur voit un message de type : “Bravo ! Vous avez gagné 15 points !” à la fin de la partie.
-- ✅ Les données sont bien issues de Firebase.
-- ✅ Le calcul correspond aux règles définies.
-- ✅ Si aucune donnée n’est trouvée, un message d’erreur explicite est affiché.
-- ✅ Le tout est responsive et adapté à l’interface utilisateur.
+- Le joueur voit un message de type : “Bravo ! Vous avez gagné 15 points !” à la fin de la partie.
+- Les données sont bien issues de Firebase.
+- Le calcul correspond aux règles définies.
+- Si aucune donnée n’est trouvée, un message d’erreur explicite est affiché.
+- Le tout est responsive et adapté à l’interface utilisateur.
 
 #### Tâches techniques :  
 - Récupérer les dernières données Firebase pour le joueur
