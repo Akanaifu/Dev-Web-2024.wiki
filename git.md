@@ -12,7 +12,7 @@ Pour notre projet, nous avons choisi d’organiser notre travail avec un **Git w
 ### Pourquoi ce choix ?
 
 1. **Clarté et organisation par fonctionnalités**  
-   En créant une branche par EPIC (par exemple une branche `jeu-mémoire`, `jeu-quiz`, etc.), nous gardons une **structure claire** du projet. Chaque branche est dédiée à un objectif fonctionnel, ce qui permet de mieux suivre l’avancement du projet et de savoir rapidement où se trouve le développement de chaque partie.
+   En créant une branche par EPIC, nous gardons une **structure claire** du projet. Chaque branche est dédiée à un objectif fonctionnel, ce qui permet de mieux suivre l’avancement du projet et de savoir rapidement où se trouve le développement de chaque partie.
 
 2. **Travail collaboratif simplifié**  
    Plutôt que de créer une branche par membre du groupe, nous avons préféré que **plusieurs personnes puissent collaborer sur une même branche EPIC**. Cela permet un meilleur partage des responsabilités et facilite les échanges et les relectures de code. Par exemple, deux membres peuvent se répartir les tâches sur un même jeu, en se coordonnant via les commits et les pull requests.
