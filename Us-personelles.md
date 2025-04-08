@@ -73,3 +73,35 @@ Cette fonctionnalité inclura :
 
 #### Complexité / Durée estimée :  
 1 à 2 journées de travail, en incluant l’analyse, les tests et les éventuels ajustements frontend/backend.
+
+### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/2?pane=issue&itemId=101818444)
+
+En tant qu'utilisateur, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
+
+# User Story : SC03 - taux de victoires/défaites
+
+## Titre
+**Taux de victoires/défaites**  
+
+## Description  
+En tant que **joueur**,  
+Je veux **pouvoir voir les statistiques de mon compte**,  
+Afin de **perdre plus d'argent**.  
+
+---
+
+## Description
+Le joueur dois pouvoir voir c'est statistiques, le taux de victoire. Le rapport entre le nombre de tentative et le le nombre victoire.
+Le nombre de victoire/le nombre de partie réalisé.
+
+## Critères d'acceptation  
+
+### 1. Afficher le ratio victoire/défaite
+- Montrer la moyenne victoire/défaite
+- Obtenir l'information depuis la DB
+- un slider permettant de modifier les informations montrée
+
+### 2. Afficher le ratio victoire/défaite en fonction du temps
+- Montrer le ratio victoire/défaite en fonction de période sélectionné.
+
+![Image](https://github.com/user-attachments/assets/eff0df57-c318-4d98-a970-9c4573bbe101)
