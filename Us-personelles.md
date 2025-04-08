@@ -74,7 +74,7 @@ Cette fonctionnalité inclura :
 #### Complexité / Durée estimée :  
 1 à 2 journées de travail, en incluant l’analyse, les tests et les éventuels ajustements frontend/backend.
 
-### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/2?pane=issue&itemId=101818444)
+### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=103181643&issue=Akanaifu%7CDev-Web-2024%7C10)
 
 En tant qu'utilisateur, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
 
