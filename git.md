@@ -1,31 +1,35 @@
-# Résumé coaching 4
+# Évolution du Git Workflow dans Notre Projet
 
-```diff
-+ Le groupe peut expliquer et justifier son choix de workflow git.
-+ Le groupe peut montrer que tout est en place et que tous les membres du groupe utilisent déjà git pour le projet.
-```
+## Problématique initiale
 
-## 1. Explication et justification du Git workflow utilisé
+Au début de notre projet, nous avons adopté une approche de branches basée sur les composants techniques de l'application:
+- Une branche pour l'API
+- Une branche pour le frontend
+- Une branche pour le backend
 
-Pour notre projet, nous avons choisi d’organiser notre travail avec un **Git workflow structuré autour des EPICs**, c’est-à-dire des grandes fonctionnalités ou modules du projet. Concrètement, cela signifie que **chaque branche représente un jeu ou une fonctionnalité majeure** (EPIC). En complément, nous avons également une branche **`dev`** qui centralise l’ensemble du code validé avant son passage en production.
+Cette organisation a rapidement montré ses limites. En effet, plusieurs développeurs se retrouvaient à travailler simultanément sur les mêmes branches, ce qui a engendré:
+- De nombreux conflits lors des merges
+- Des difficultés à identifier clairement qui travaillait sur quoi
+- Une perte de temps considérable pour résoudre ces conflits
 
-### Pourquoi ce choix ?
+## Solution adoptée
 
-1. **Clarté et organisation par fonctionnalités**  
-   En créant une branche par EPIC, nous gardons une **structure claire** du projet. Chaque branche est dédiée à un objectif fonctionnel, ce qui permet de mieux suivre l’avancement du projet et de savoir rapidement où se trouve le développement de chaque partie.
+Face à ces problèmes, nous avons décidé de modifier notre stratégie de branching. Notre nouvelle approche est basée sur les fonctionnalités (features) ou "epics":
 
-2. **Travail collaboratif simplifié**  
-   Plutôt que de créer une branche par membre du groupe, nous avons préféré que **plusieurs personnes puissent collaborer sur une même branche EPIC**. Cela permet un meilleur partage des responsabilités et facilite les échanges et les relectures de code. Par exemple, deux membres peuvent se répartir les tâches sur un même jeu, en se coordonnant via les commits et les pull requests.
+- Chaque développeur se voit attribuer une fonctionnalité spécifique (epic)
+- Pour chaque fonctionnalité, une branche dédiée est créée
+- Le développeur travaille exclusivement sur sa branche de fonctionnalité
+- Une fois la fonctionnalité terminée et testée, elle est fusionnée dans la branche principale
 
-3. **Branche `dev` comme environnement de test**  
-   La branche `dev` joue un rôle crucial : **elle sert à centraliser tout le code testé et validé**, avant de le fusionner dans une branche de production (par exemple `main`). Elle agit donc comme un **environnement d’intégration continue**, où l’on peut vérifier que l’ensemble du projet fonctionne correctement et qu’il n’y a pas de conflits ou de bugs critiques.
+## Avantages constatés
 
-4. **Réduction des conflits et meilleure traçabilité**  
-   Ce système permet également de **réduire les conflits lors des fusions**, car les modifications sont regroupées par EPIC plutôt que dispersées entre branches personnelles. De plus, l’historique Git reste clair et lisible, ce qui facilite le suivi de l’évolution du projet.
+Cette nouvelle approche a permis:
+- D'éliminer presque totalement les conflits entre développeurs
+- De clarifier les responsabilités de chacun
+- D'améliorer la traçabilité des modifications
+- De faciliter la gestion des revues de code
+- D'augmenter la productivité de l'équipe
 
-5. **Bonne pratique de développement professionnel**  
-   Ce type d’organisation est **recommandé dans les projets d’équipe professionnels**, car il favorise la **collaboration**, la **revue de code** via des pull requests, et une **meilleure qualité de production** grâce à la validation en amont dans la branche `dev`.
+## Conclusion
 
-### Conclusion
-
-Ce workflow Git nous permet donc de **travailler efficacement en équipe**, tout en maintenant une **structure cohérente et fiable** pour le développement du projet. Il facilite également la **gestion des versions**, la **revue du code**, et la **mise en production** en limitant les risques d’erreur.
+L'adoption d'un workflow Git basé sur les fonctionnalités plutôt que sur les composants techniques s'est avérée être une décision judicieuse pour notre équipe. Cette organisation nous permet de travailler de manière plus efficace et collaborative, en réduisant considérablement les frictions techniques liées à la gestion des versions.
