@@ -31,6 +31,12 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 ## 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
+### US personnelle d'Alexis : [SC02](https://github.com/Akanaifu/Dev-Web-2024/issues/16)
+
+US SC02 - Consultation des bénéfices et pertes
+
+#### Titre :  
+**En tant que joueur, Je veux pouvoir consulter un récapitulatif de mes gains et pertes, Afin de suivre mon historique financier et gérer mon budget de jeu.**
 
 
 ### US personnelle de Nathan : [Ma02](https://github.com/users/Akanaifu/projects/4/views/2?pane=issue&itemId=101818444)
