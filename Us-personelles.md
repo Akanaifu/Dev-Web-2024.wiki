@@ -44,6 +44,10 @@ US SC02 - Consultation des bénéfices et pertes
 #### Titre :  
 **En tant que joueur, je souhaite voir mon gain s’afficher à la fin de la partie afin de savoir combien j’ai gagné.**
 
+### US personnelle de Benjamin: [S05](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1)
+
+#### Titre :  
+**En tant que joueur, je veux pouvoir discuter en temps réel avec les autres joueurs dans un salon, afin de rendre l'expérience plus interactive.**
 
 ### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=103181643&issue=Akanaifu%7CDev-Web-2024%7C10)
 
