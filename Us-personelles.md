@@ -49,6 +49,8 @@ US SC02 - Consultation des bénéfices et pertes
 #### Titre :  
 **En tant que joueur, je veux pouvoir discuter en temps réel avec les autres joueurs dans un salon, afin de rendre l'expérience plus interactive.**
 
+#### Description : pour se faire je vais utiliser un logiciel déjà pré crée: [lien vers le github comet-server](https://github.com/CppComet/comet-server)
+
 ### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=103181643&issue=Akanaifu%7CDev-Web-2024%7C10)
 
 En tant qu'utilisateur, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
