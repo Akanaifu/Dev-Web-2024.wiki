@@ -38,43 +38,6 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 #### Titre :  
 **En tant que joueur, je souhaite voir mon gain s’afficher à la fin de la partie afin de savoir combien j’ai gagné.**
 
-#### Code unique :  
-**Ma02**
-
-#### Valeur pour le client :  
-Permet au joueur d’obtenir un **retour immédiat sur ses performances**, ce qui renforce l’engagement et la satisfaction dans le jeu. C’est un élément central de la gamification.
-
-#### Description :  
-À la fin d’une partie jouée sur le système électronique, le joueur doit voir s’afficher le **gain total qu’il a obtenu**. Ce gain est calculé à partir des **valeurs aléatoires générées** et affichées sur les afficheurs 7 segments par le Raspberry Pi Pico W.
-
-Le backend enregistre ces données dans **Firebase**, et l’interface frontend doit les **récupérer**, les interpréter et afficher un **message clair** avec le montant du gain.
-
-Cette fonctionnalité inclura :
-- la récupération des données pertinentes de Firebase,
-- le calcul du gain basé sur des règles définies,
-- l’affichage d’une interface utilisateur claire et stylée,
-- une gestion des cas d’erreur (pas de données, données corrompues, etc.)
-
-#### Références aux US liées :  
-- **Ma01** : génération et affichage des chiffres (doit être terminée avant Ma02)
-- **Ma03** : enregistrement des scores dans un tableau de classement (vient après Ma02)
-
-#### Critères d’acceptation :  
-- Le joueur voit un message de type : “Bravo ! Vous avez gagné 15 points !” à la fin de la partie.
-- Les données sont bien issues de Firebase.
-- Le calcul correspond aux règles définies.
-- Si aucune donnée n’est trouvée, un message d’erreur explicite est affiché.
-- Le tout est responsive et adapté à l’interface utilisateur.
-
-#### Tâches techniques :  
-- Récupérer les dernières données Firebase pour le joueur
-- Implémenter la logique de calcul du gain
-- Afficher dynamiquement le gain sur le frontend
-- Gérer les erreurs possibles
-- Tester l’ensemble du processus
-
-#### Complexité / Durée estimée :  
-1 à 2 journées de travail, en incluant l’analyse, les tests et les éventuels ajustements frontend/backend.
 
 ### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=103181643&issue=Akanaifu%7CDev-Web-2024%7C10)
 
