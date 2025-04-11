@@ -36,6 +36,7 @@ Un pari peut se trouver dans 1 et un seul jeu/partie.
 Un jeu/partie peut avoir 0 ou n paris.
 
 ![image](https://github.com/user-attachments/assets/e7f03045-aad2-4575-96ad-37c9d6b1e905)
+
 11/04/2025
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
