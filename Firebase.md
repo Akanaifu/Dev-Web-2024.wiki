@@ -28,7 +28,7 @@ Exemple de structure :
 
 ## 2. Enregistrement de données
 
-L’enregistrement des données se fait **automatiquement via le Raspberry Pi Pico W**. Dès qu’une combinaison est générée et affiché par le système électronique, celle-ci est **envoyé directement à Firebase** via une requête HTTP.
+L’enregistrement des données se fait **automatiquement via le Raspberry Pi Pico W**. Le projet électronique génère les chiffres aléatoires et quand ils sont tous générés, les envoie sur firebase.
 
 Cela signifie qu' **aucune saisie manuelle n’est nécessaire**,
 
@@ -38,4 +38,9 @@ Les données stockées dans Firebase sont récupérées par le **projet Dev 3**.
 - **afficher le gain du joueur** en fonction des valeurs affichées précédemment par l’électronique,
 - synchroniser l’interface logicielle avec les résultats matériels du jeu.
 
-La récupération se fait via l’API Firebase, en interrogeant la base de données en temps réel. 
+La récupération se fait via l’API Firebase, en interrogeant la base de données en temps réel. Le site web est a l'écoute constante de la DB pour détecter un changement dans les données. Tant qu'il n'y a pas de changement, le site web affiche la dernière combinaison enregistrée dans Firebase. 
+
+
+## 4. Potentielles améliorations
+Le site web pourrait aussi injecter des données à la DB pour indiquer qu'il est prêt à récupérer des données du projet électronique via un bouton qui au début sera désactiver pour éviter de lancer plusieurs parties en parallèle. 
+Par la suite, il pourrait être possible d'appuyer plusieurs fois sur le bouton. Les parties seront mises dans une file d'attente et se joueront `First In - First out`. La gestion de partie simultanée n'est pas possible due au fait que le projet d'électronique ne simule qu'une machine à sous.
