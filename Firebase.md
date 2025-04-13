@@ -3,7 +3,7 @@
 ```diff
 + Qu'avez vous comme données dans Firebase ? Quel est le format ?
 + Comment enregistrez-vous les données ? A la main ? Avec l'application ? Avec le projet d'électronique ?
-+ Comment récupérez-vous les données 
++ Comment récupérez-vous les données
 ```
 
 ## 1. Les données dans Firebase
@@ -11,26 +11,29 @@
 Les données enregistrées dans Firebase proviennent du **Raspberry Pi Pico W** connecté à notre projet électronique. Ces données correspondent aux **chiffres aléatoires affichés sur les afficheurs 7 segments** utilisés dans le cadre du projet électronique.
 
 Le format des données dans Firebase est structuré en **objets JSON**, chaque enregistrement comportant :
+
 - un timestamp,
-- toutes les combinaisons générées,
 - le gain obtenue par la combinaison
 - l'id du joueur
+- toutes les combinaisons générées,
 
 Exemple de structure :
+
 ```json
-{"partie1":{
-  "timestamp": "2025-04-06T12:34:56Z",
-  "gain": 50,
-  "joueurId": "player1"
-  "combinaison" : [[1, 2, 3], [4, 5, 6]]
-  }, 
-"partie2":{ 
-"timestamp": "2025-04-07T12:09:56Z",
-  "gain": 0,
-  "joueurId": "player1"
-  "combinaison" : [[1, 2, 3], [4, 5, 8]]
-  }, 
-}
+[
+  {
+    "timestamp": "2025-04-06T12:34:56Z",
+    "gain": 50,
+    "joueurId": "player1"
+    "combinaison" : [[1, 2, 3], [4, 5, 6]]
+  },
+  {
+    "timestamp": "2025-04-07T12:09:56Z",
+    "gain": 0,
+    "joueurId": "player1"
+    "combinaison" : [[1, 2, 3], [4, 5, 8]]
+  },
+]
 ```
 
 ## 2. Enregistrement de données
@@ -42,12 +45,14 @@ Cela signifie qu' **aucune saisie manuelle n’est nécessaire**,
 ## 3. Récupération de données
 
 Les données stockées dans Firebase sont récupérées par le **projet Dev 3**. Elles sont utilisées pour :
+
 - **afficher le gain du joueur** en fonction des valeurs affichées précédemment par l’électronique,
 - synchroniser l’interface logicielle avec les résultats matériels du jeu.
 
-La récupération se fait via l’API Firebase, en interrogeant la base de données en temps réel. Le site web est a l'écoute constante de la DB pour détecter un changement dans les données. Tant qu'il n'y a pas de changement, le site web affiche la dernière combinaison enregistrée dans Firebase. 
-
+La récupération se fait via l’API Firebase, en interrogeant la base de données en temps réel. Le site web est a l'écoute constante de la DB pour détecter un changement dans les données. Tant qu'il n'y a pas de changement, le site web affiche la dernière combinaison enregistrée dans Firebase.
 
 ## 4. Potentielles améliorations
-Le site web pourrait aussi injecter des données à la DB pour indiquer qu'il est prêt à récupérer des données du projet électronique via un bouton qui au début sera désactiver pour éviter de lancer plusieurs parties en parallèle. 
-Par la suite, il pourrait être possible d'appuyer plusieurs fois sur le bouton. Les parties seront mises dans une file d'attente et se joueront `First In - First out`. La gestion de partie simultanée n'est pas possible due au fait que le projet d'électronique ne simule qu'une machine à sous.
+
+Le site web pourrait aussi injecter des données à la DB pour indiquer qu'il est prêt à récupérer des données du projet électronique via un bouton qui au début sera désactiver pour éviter de lancer plusieurs parties en parallèle.
+
+Par la suite, il pourra être possible d'appuyer plusieurs fois sur le bouton. Les parties seront mises dans une file d'attente et se joueront `First In - First out`. La gestion de parties simultanées n'est pas possible due au fait que le projet d'électronique ne simule qu'une machine à sous.
