@@ -20,20 +20,20 @@ Le format des données dans Firebase est structuré en **objets JSON**, chaque e
 Exemple de structure :
 
 ```json
-[
-  {
+{
+  partie1 : {
     "timestamp": "2025-04-06T12:34:56Z",
     "gain": 50,
     "joueurId": "player1"
     "combinaison" : [[1, 2, 3], [4, 5, 6]]
   },
-  {
+  partie2 : {
     "timestamp": "2025-04-07T12:09:56Z",
     "gain": 0,
     "joueurId": "player1"
     "combinaison" : [[1, 2, 3], [4, 5, 8]]
   },
-]
+}
 ```
 
 ## 2. Enregistrement de données
