@@ -21,13 +21,13 @@ Exemple de structure :
 
 ```json
 {
-  partie1 : {
+  "partie1": {
     "timestamp": "2025-04-06T12:34:56Z",
     "gain": 50,
     "joueurId": "player1"
     "combinaison" : [[1, 2, 3], [4, 5, 6]]
   },
-  partie2 : {
+  "partie2": {
     "timestamp": "2025-04-07T12:09:56Z",
     "gain": 0,
     "joueurId": "player1"
