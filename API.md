@@ -44,24 +44,19 @@ GET /games
 ```
 **Description** : Renvoie la liste des jeux disponibles.
 
-**Exemple de requête :**
-```sh
-curl -X GET http://localhost:3000/games
-```
-
 **Exemple de réponse :**
 ```json
 [
   {
     "id": 1,
-    "name": "Machine à sous classique",
+    "name": "Machine à sous",
     "type": "slots",
     "minBet": 0.5,
     "maxBet": 100
   },
   {
     "id": 2,
-    "name": "Blackjack",
+    "name": "Menteur",
     "type": "card",
     "minBet": 1,
     "maxBet": 500
@@ -77,16 +72,11 @@ GET /games/:id
 ```
 **Description** : Renvoie les détails d’un jeu spécifique en fonction de son `id`.
 
-**Exemple de requête** :
-```sh
-curl -X GET http://localhost:3000/games/1
-```
-
 **Exemple de réponse :**
 ```json
 {
   "id": 1,
-  "name": "Machine à sous classique",
+  "name": "Machine à sous",
   "type": "slots",
   "minBet": 0.5,
   "maxBet": 100
@@ -105,11 +95,9 @@ curl -X GET http://localhost:3000/games/1
 ## 3. Outils utilisés pour développer et tester l'API
 
 - **Développement** : Node.js avec Express.js
-- **Base de données** : SQLite3 (bientôt intégré avec Sequelize ou Prisma)
+- **Base de données** : MariaDB
 - **Tests API** :
   - **Postman** : Interface pour tester les requêtes HTTP
   - **cURL** : Test des endpoints en ligne de commande
   - **Thunder Client (VS Code)** : Alternative légère à Postman
-
-**Prochaine étape** : Intégrer la base de données SQLite3 et ajouter des fonctionnalités CRUD aux jeux 🎲.
 
