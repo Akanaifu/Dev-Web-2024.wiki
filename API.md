@@ -18,10 +18,8 @@
 L'API a été conçue en respectant les principes REST, avec des ressources bien définies et des conventions de nommage cohérentes. 
 
 - **Technologie utilisée** : Node.js avec Express.js
-- **Base de données** : SQLite3 (intégration à venir)
+- **Base de données** : MariaDB
 - **Format des données** : JSON
-- **Sécurité** : Prévue avec JWT pour l'authentification (à venir)
-- **Tests** : Postman et cURL sont utilisés pour tester l'API pendant le développement
 
 La documentation complète est disponible sur le Wiki du projet.
 
@@ -88,6 +86,96 @@ GET /games/:id
 {
   "error": "Jeu non trouvé"
 }
+```
+
+---
+
+### **Authentification (`/auth`)**
+
+**Endpoints associés**
+
+**Inscription d’un utilisateur**
+
+```http
+POST /auth/register
+```
+
+**Description :** Inscrit un nouvel utilisateur.
+
+**Connexion et obtention d’un token JWT**
+
+```http
+POST /auth/login
+```
+
+**Description :** Authentifie un utilisateur et renvoie un token JWT.
+
+**Déconnexion**
+
+```http
+POST /auth/logout
+```
+
+**Description :** Déconnecte un utilisateur (si gestion côté serveur).
+
+---
+
+### **Utilisateurs (`/users`)**
+
+**Récupérer les infos d’un utilisateur**
+
+```http
+GET /users/:id
+```
+
+**Mettre à jour le profil utilisateur**
+
+```http
+PUT /users/:id
+```
+
+**Supprimer un compte utilisateur**
+
+```http
+DELETE /users/:id
+```
+
+---
+
+### **Machine à sous (`/slots`)**
+
+**Lancer un spin et obtenir le résultat**
+
+```http
+POST /slots/play
+```
+
+**Historique des parties d’un utilisateur**
+
+```http
+GET /slots/history/:userId
+```
+
+---
+
+### **Transactions (`/transactions`)**
+
+**Dépôt d’argent sur le compte**
+
+```http
+POST /transactions/deposit
+```
+
+**Retrait d’argent du compte**
+
+```http
+POST /transactions/withdraw
+```
+
+**Historique des transactions d’un utilisateur**
+
+```http
+GET /transactions/:userId
 ```
 
 ---
