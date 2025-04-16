@@ -19,7 +19,7 @@ Face à ces problèmes, nous avons décidé de modifier notre stratégie de bran
 - Chaque développeur se voit attribuer une fonctionnalité spécifique (epic)
 - Pour chaque fonctionnalité, une branche dédiée est créée
 - Le développeur travaille exclusivement sur sa branche de fonctionnalité
-- Une fois la fonctionnalité terminée et testée, elle est fusionnée dans la branche principale
+- Une fois la fonctionnalité terminée et testée, elle est fusionnée dans la branche principale et supprimée
 
 ## Avantages constatés
 
