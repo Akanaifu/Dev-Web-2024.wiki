@@ -82,3 +82,31 @@ Le nombre de victoire/le nombre de partie réalisé.
 - Montrer le ratio victoire/défaite en fonction de période sélectionné.
 
 ![Image](https://github.com/user-attachments/assets/eff0df57-c318-4d98-a970-9c4573bbe101)
+
+# User Story : SC02 - gains/pertes financiers
+
+## Titre
+**Taux de victoires/défaites**  
+
+## Description  
+En tant que joueur,
+Je veux pouvoir consulter un récapitulatif de mes gains et pertes,
+Afin de suivre mon historique financier et gérer mon budget de jeu.
+
+---
+
+## Description
+Le joueur doit avoir accès à une interface qui affiche un résumé clair de ses bénéfices et pertes sur une période donnée (jour, semaine, mois). Ce bilan doit inclure le total des mises, des gains, et le solde final.
+
+Si le joueur n’est pas connecté, cette fonctionnalité ne doit pas être accessible.
+
+## Critères de validation 
+
+* Le joueur connecté peut voir son historique de gains et pertes.
+* Les données sont affichées sous forme de tableau et/ou de graphique.
+* Le joueur peut filtrer les résultats par période (jour, semaine, mois, année).
+* Les montants affichés sont précis et correspondent aux transactions réelles.
+* Si aucun historique n’est disponible, un message explicatif est affiché.
+* Un joueur non connecté ne peut pas accéder à cette fonctionnalité.
+
+![Image](https://github.com/user-attachments/assets/eff0df57-c318-4d98-a970-9c4573bbe101)
