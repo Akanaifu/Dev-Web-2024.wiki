@@ -8,7 +8,7 @@
 | Demarcq | Saint-Patic    | SC02        | [Lien SC02](https://github.com/Akanaifu/Dev-Web-2024/issues/16)|
 | Gavage  | Arthur-citizen | [Lien US]              | [Lien US]                  |
 | Arens   | Toruke         | S05              | [Lien S05](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1) |
-| Brazier | FrB-Toinou     | [Lien US]              | [Lien ME05](https://github.com/Akanaifu/DEV2-ADMIN1/issues/26)                 |
+| Brazier | FrB-Toinou     | MEO5             | [Lien ME05](https://github.com/Akanaifu/Dev-Web-2024/issues/21)                 |
 
 ## Description du projet
 
