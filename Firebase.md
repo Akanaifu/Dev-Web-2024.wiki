@@ -25,13 +25,13 @@ Exemple de structure :
     "timestamp": "2025-04-06T12:34:56Z",
     "gain": 50,
     "joueurId": "player1"
-    "combinaison" : {0:{0:1, 1:2, 2:3}, 1:{0:4, 1:5, 2:6}}
+    "combinaison" : {"0":{"0":1, "1":2, "2":3}, "1":{"0":4, "1":5, "2":6}}
   },
   "partie2": {
     "timestamp": "2025-04-07T12:09:56Z",
     "gain": 0,
     "joueurId": "player1"
-    "combinaison" : {0:{0:3, 1:2, 2:3}, 1:{0:6, 1:5, 2:6}}
+    "combinaison" : {"0":{"0":3, "1":2, "2":3}, "1":{"0":6, "1":5, "2":6}}
   },
 }
 ```
