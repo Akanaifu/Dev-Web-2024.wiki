@@ -22,6 +22,8 @@ Exemple de structure :
 ```json
 {
   "partie1": {
+    "partieJouee": true,
+    "solde": 850, 
     "combinaison": [
       [1,2,3],
       [4,5,6]
@@ -31,6 +33,8 @@ Exemple de structure :
     "timestamp": "2025-04-06T12:34:56Z"
   },
   "partie2": {
+    "partieJouee": true, 
+    "solde": 900, 
     "combinaison": [
       [0,1,2],
       [3,9,3]
