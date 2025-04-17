@@ -39,6 +39,12 @@ Un jeu/partie peut avoir 0 ou n paris.
 
 11/04/2025
 
+![image](https://github.com/user-attachments/assets/1575cb06-68fb-43ff-9f9e-d442d420adc1)
+
+17/04/2025
+
+
+
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
 ## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
