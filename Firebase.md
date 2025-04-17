@@ -22,17 +22,23 @@ Exemple de structure :
 ```json
 {
   "partie1": {
-    "timestamp": "2025-04-06T12:34:56Z",
+    "combinaison": [
+      [1,2,3],
+      [4,5,6]
+    ],
     "gain": 50,
-    "joueurId": "player1"
-    "combinaison" : {"0":{"0":1, "1":2, "2":3}, "1":{"0":4, "1":5, "2":6}}
+    "joueurId": "player1",
+    "timestamp": "2025-04-06T12:34:56Z"
   },
   "partie2": {
-    "timestamp": "2025-04-07T12:09:56Z",
-    "gain": 0,
-    "joueurId": "player1"
-    "combinaison" : {"0":{"0":3, "1":2, "2":3}, "1":{"0":6, "1":5, "2":6}}
-  },
+    "combinaison": [
+      [0,1,2],
+      [3,9,3]
+    ],
+    "gain": 100,
+    "joueurId": "player1",
+    "timestamp": "2025-04-14T08:29:16Z"
+  }
 }
 ```
 
@@ -54,5 +60,13 @@ La récupération se fait via l’API Firebase, en interrogeant la base de donn�
 ## 4. Potentielles améliorations
 
 Le site web pourrait aussi injecter des données à la DB pour indiquer qu'il est prêt à récupérer des données du projet électronique via un bouton qui au début sera désactiver pour éviter de lancer plusieurs parties en parallèle. Les données injectées seraient le solde du joueur, l'id de ce dernier et un flag pour indiquer si le dernier élément de la db est une partie jouée ou une partie en attente
-
+```ts
+const partieData = {
+  solde: solde,
+  joueurId: joueurId,
+  partieJouee: false,
+  combinaisons: [],
+  gain: 0,
+};
+```
 Par la suite, il pourra être possible d'appuyer plusieurs fois sur le bouton. Les parties seront mises dans une file d'attente et se joueront `First In - First out`. La gestion de parties simultanées n'est pas possible due au fait que le projet d'électronique ne simule qu'une machine à sous.
