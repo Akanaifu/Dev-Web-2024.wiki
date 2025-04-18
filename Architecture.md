@@ -1,4 +1,5 @@
-# Résumé coaching 3 
+# Résumé coaching 3
+
 ```diff
 + Le groupe montre en démo que backend et frontend choisis sont installés et fonctionnent (au moins les bases).
 + Idéalement le groupe peut également faire le lien pour accéder à la base de données choisie.
@@ -16,9 +17,8 @@
 
 ## 1.2 Diagramme de classes UML
 
-[Diagramme de classes] 
+[Diagramme de classes]
 [Explication textuelle du diagramme de classes]
-
 
 # 2. Schémas, diagrammes et infos
 
@@ -43,7 +43,12 @@ Un jeu/partie peut avoir 0 ou n paris.
 
 17/04/2025
 
+![alt text](image.png)
+(schéma entité - association)
+![alt text](image-1.png)
+(schéma normalisé)
 
+19/04/2025
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
@@ -58,4 +63,3 @@ Un jeu/partie peut avoir 0 ou n paris.
 ## 3.2 Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
-
