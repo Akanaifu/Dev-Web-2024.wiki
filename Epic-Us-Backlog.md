@@ -78,7 +78,7 @@ Il y a un bonus si parmi ces combinaisons, sauf pour (méga) jackpot, un 7 est a
 
 ### Objectifs
 
-- pouvoir gagner de l'argent
+- pouvoir gagner de l'argent en générant une suite de 3 chiffres (combinaison) => en jouant une partie
 
 ### Critères d'acceptation
 
@@ -258,6 +258,9 @@ Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur 
 - **Ma02 En tant que joueur**, je veux que les combinaisons gagnantes soient affichées clairement, afin de comprendre mes gains.
 - **Ma03 En tant que joueur**, je veux recevoir un bonus si un 7 apparaît dans une combinaison, afin d'augmenter mes chances de gagner.
 - **Ma04 En tant que joueur**, je veux récupérer une partie de ma mise si aucune combinaison n'est gagnante mais qu'un 7 est présent, afin de limiter mes pertes.
+- **Ma05 En tant que développeur**, je veux envoyer les données des parties jouées vers Firebase, afin de les stocker pour une analyse future.
+- **Ma06 En tant que développeur**, je veux récupérer les données des parties depuis Firebase, afin de les afficher dans l'application.
+- **Ma07 En tant que développeur**, je veux envoyer les données des parties jouées vers MariaDB, afin de les sauvegarder dans une base de données relationnelle.
 
 ---
 
