@@ -55,6 +55,10 @@ US SC02 - Consultation des bénéfices et pertes
 
 En tant qu'utilisateur, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.
 
+### US personnelle d'Antoine : [Me05](https://github.com/Akanaifu/Dev-Web-2024/issues/20)
+#### Titre : 
+**En tant que utilisateur il faut jouer afin de pouvoir s'amuser/gagner de l'argent.**
+
 # User Story : SC03 - taux de victoires/défaites
 
 ## Titre
