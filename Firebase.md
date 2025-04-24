@@ -48,11 +48,28 @@ Exemple de structure :
 
 ## 2. Enregistrement de données
 
+### Projet électronique
+
 L’enregistrement des données se fait **automatiquement via le Raspberry Pi Pico W**. Le projet électronique génère une quinzaine de combinaisons de chiffres aléatoires et quand ils sont tous générés, les envoie sur firebase. Seul la dernière combinaison est prise en compte pour le calcul du gain. Les données sont envoyés dans la db firebase via une fonction micropython `update_first_unplayed_game` qui récupère toutes les données de la db, récupère la première partie non jouée et modifie/ajoute les infos de la partie.
+Ci-dessous se trouve la ligne de code qui permet de récupérer les données:
 
-Cela signifie qu' **aucune saisie manuelle n’est nécessaire**,
+```python
+response = urequests.get(f"{URL_FIREBASE}/.json", headers=headers, timeout=5)
+```
 
-Le site web envoie aussi des données dans la db Firebase via un bouton d'envoie qui indique qu'une nouvelle partie est prête à être jouée. Les données que le site web envoie sont du format suivant:
+et pour envoyer les données:
+
+```python
+firebase_url = f"{URL_FIREBASE}/{key}.json"
+# Envoyer les données mises à jour
+response = urequests.patch(firebase_url, json=updated_data)
+```
+
+Cela signifie qu'**aucune saisie manuelle n’est nécessaire**.
+
+### Projet dev3
+
+Le site web envoie aussi des données dans la db Firebase via un bouton d'envoie qui indique qu'une nouvelle partie est prête à être jouée. Les données que le site web envoie ont le format suivant:
 
 ```ts
 const partieData = {
@@ -73,5 +90,6 @@ Les données stockées dans Firebase sont récupérées par le **projet Dev 3**.
 - **afficher le gain du joueur** en fonction des valeurs affichées précédemment par l’électronique,
 - synchroniser l’interface logicielle avec les résultats matériels du jeu.
 
-Actuellement, l'affichage des combinaisons se fait via un refresh de la page mais par la suite, le changement de combinaison se fera lors de nouvelles injections de données dans la db. Le site web lirera les nouvelles données pour répérer si la nouvelle donnée est une partie jouée anciennemnent en file d'attente. Si c'est le cas, il l'affichera. Dans le cas contraire, l'affichage ne change pas.
+Actuellement, l'affichage des combinaisons se fait via un refresh de la page mais par la suite, le changement de combinaison se fera lors de nouvelles injections de données dans la db. En d'autres termes, le site web interrogera périodiquement la db. Le site web lirera les données pour répérer si une partie jouée anciennemnent en file d'attente a été jouée. Si c'est le cas, il l'affichera. Dans le cas contraire, l'affichage ne change pas.
+
 Dans le cas où plusieurs parties sont jouées et envoyés dans un bref délai dans la db Firebase, le site web les jouera à la suite mais en laissant le temps à l'utilisateur de voir les combinaisons et le gain obtenu. Unn bouton pour afficher une partie à la fois pourrait être mis en place.
