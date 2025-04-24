@@ -23,21 +23,21 @@ Exemple de structure :
 {
   "partie1": {
     "partieJouee": true,
-    "solde": 850, 
+    "solde": 850,
     "combinaison": [
-      [1,2,3],
-      [4,5,6]
+      [1, 2, 3],
+      [4, 5, 6]
     ],
     "gain": 50,
     "joueurId": "player1",
     "timestamp": "2025-04-06T12:34:56Z"
   },
   "partie2": {
-    "partieJouee": true, 
-    "solde": 900, 
+    "partieJouee": true,
+    "solde": 900,
     "combinaison": [
-      [0,1,2],
-      [3,9,3]
+      [0, 1, 2],
+      [3, 9, 3]
     ],
     "gain": 100,
     "joueurId": "player1",
@@ -48,22 +48,12 @@ Exemple de structure :
 
 ## 2. Enregistrement de données
 
-L’enregistrement des données se fait **automatiquement via le Raspberry Pi Pico W**. Le projet électronique génère les chiffres aléatoires et quand ils sont tous générés, les envoie sur firebase.
+L’enregistrement des données se fait **automatiquement via le Raspberry Pi Pico W**. Le projet électronique génère une quinzaine de combinaisons de chiffres aléatoires et quand ils sont tous générés, les envoie sur firebase. Seul la dernière combinaison est prise en compte pour le calcul du gain. Les données sont envoyés dans la db firebase via une fonction micropython `update_first_unplayed_game` qui récupère toutes les données de la db, récupère la première partie non jouée et modifie/ajoute les infos de la partie.
 
 Cela signifie qu' **aucune saisie manuelle n’est nécessaire**,
 
-## 3. Récupération de données
+Le site web envoie aussi des données dans la db Firebase via un bouton d'envoie qui indique qu'une nouvelle partie est prête à être jouée. Les données que le site web envoie sont du format suivant:
 
-Les données stockées dans Firebase sont récupérées par le **projet Dev 3**. Elles sont utilisées pour :
-
-- **afficher le gain du joueur** en fonction des valeurs affichées précédemment par l’électronique,
-- synchroniser l’interface logicielle avec les résultats matériels du jeu.
-
-La récupération se fait via l’API Firebase, en interrogeant la base de données en temps réel. Le site web est a l'écoute constante de la DB pour détecter un changement dans les données. Tant qu'il n'y a pas de changement, le site web affiche la dernière combinaison enregistrée dans Firebase.
-
-## 4. Potentielles améliorations
-
-Le site web pourrait aussi injecter des données à la DB pour indiquer qu'il est prêt à récupérer des données du projet électronique via un bouton qui au début sera désactiver pour éviter de lancer plusieurs parties en parallèle. Les données injectées seraient le solde du joueur, l'id de ce dernier et un flag pour indiquer si le dernier élément de la db est une partie jouée ou une partie en attente
 ```ts
 const partieData = {
   solde: solde,
@@ -73,4 +63,15 @@ const partieData = {
   gain: 0,
 };
 ```
-Par la suite, il pourra être possible d'appuyer plusieurs fois sur le bouton. Les parties seront mises dans une file d'attente et se joueront `First In - First out`. La gestion de parties simultanées n'est pas possible due au fait que le projet d'électronique ne simule qu'une machine à sous.
+
+Les données injectées sont le solde du joueur, l'id de ce dernier et un flag pour indiquer s'il faut jouer la partie ou si elle l'a déjà été. Il est possible d'appuyer plusieurs fois sur le bouton pour mettre en file d'attente plusieurs parties. Ces denières seront jouées en _FIFO_ par le projet électronique.
+
+## 3. Récupération de données
+
+Les données stockées dans Firebase sont récupérées par le **projet Dev 3**. Elles sont utilisées pour :
+
+- **afficher le gain du joueur** en fonction des valeurs affichées précédemment par l’électronique,
+- synchroniser l’interface logicielle avec les résultats matériels du jeu.
+
+Actuellement, l'affichage des combinaisons se fait via un refresh de la page mais par la suite, le changement de combinaison se fera lors de nouvelles injections de données dans la db. Le site web lirera les nouvelles données pour répérer si la nouvelle donnée est une partie jouée anciennemnent en file d'attente. Si c'est le cas, il l'affichera. Dans le cas contraire, l'affichage ne change pas.
+Dans le cas où plusieurs parties sont jouées et envoyés dans un bref délai dans la db Firebase, le site web les jouera à la suite mais en laissant le temps à l'utilisateur de voir les combinaisons et le gain obtenu. Unn bouton pour afficher une partie à la fois pourrait être mis en place.
