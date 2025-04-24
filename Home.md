@@ -18,7 +18,7 @@ Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux util
 
 - Backend : Express
 - Frontend : Angular
-- DB : sqlite
+- DB : mariadb
 
 ## Site du projet
 
