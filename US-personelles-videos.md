@@ -22,3 +22,5 @@ Elle doit contenir dans cet ordre :
 Benjamin Arens : https://github.com/Akanaifu/Dev-Web-2024/issues/6
 
 Nathan Lemaire : https://youtu.be/S6KuKxe6Fjg
+
+Alexis Demarcq : 
