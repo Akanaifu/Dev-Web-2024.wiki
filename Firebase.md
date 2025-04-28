@@ -10,12 +10,15 @@
 
 Les données enregistrées dans Firebase proviennent du **Raspberry Pi Pico W** connecté à notre projet électronique. Ces données correspondent aux **chiffres aléatoires affichés sur les afficheurs 7 segments** utilisés dans le cadre du projet électronique.
 
-Le format des données dans Firebase est structuré en **objets JSON**, chaque enregistrement comportant :
+Le format des données dans Firebase est structuré en **objets JSON**, chaque enregistrement comporte :
 
 - un timestamp,
 - le gain obtenue par la combinaison
 - l'id du joueur
 - toutes les combinaisons générées,
+- un flag qui indique si la partie doit être jouée en électronique
+- un flag qui indique si la partie doit être affichée en dev3
+
 
 Exemple de structure :
 
@@ -30,7 +33,9 @@ Exemple de structure :
     ],
     "gain": 50,
     "joueurId": "player1",
-    "timestamp": "2025-04-06T12:34:56Z"
+    "timestamp": "2025-04-06T12:34:56Z", 
+    "partieJouee": True, 
+    "partieAffichee": True,
   },
   "partie2": {
     "partieJouee": true,
@@ -41,7 +46,9 @@ Exemple de structure :
     ],
     "gain": 100,
     "joueurId": "player1",
-    "timestamp": "2025-04-14T08:29:16Z"
+    "timestamp": "2025-04-14T08:29:16Z", 
+    "partieJouee": True, 
+    "partieAffichee": False,
   }
 }
 ```
