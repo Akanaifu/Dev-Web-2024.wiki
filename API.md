@@ -1,191 +1,174 @@
 # Résumé coaching 5.a
+
 ```diff
 + Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées, choix de nommage, technologie utilisée… Les noms et conventions utilisés sont cohérents.
-+ La documentation de l'API est accessible depuis le Wiki.  Elle est claire et bien organisée. 
-"Pour chaque ressource, une section détaille au moins : 
++ La documentation de l'API est accessible depuis le Wiki.  Elle est claire et bien organisée.
+"Pour chaque ressource, une section détaille au moins :
 * la description de la ressource
 * les endpoints associés et les méthodes pour y accéder
 * les éventuels paramètres disponibles
 * un exemple de requête
 * un exemple de réponse"
 + L'API respecte globalement les principes REST
-+ Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl).  Tous les étudiants peuvent en expliquer le fonctionnement.  
++ Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl).  Tous les étudiants peuvent en expliquer le fonctionnement.
 + Le groupe utilise un outil adéquat dédié pour tester son API lors du développement
 
 ```
 
-## 1. Choix de conception pour l'API
-L'API a été conçue en respectant les principes REST, avec des ressources bien définies et des conventions de nommage cohérentes. 
+## 1. Introduction
+
+L'API du projet a été conçue en respectant les principes REST pour garantir une structure claire et cohérente. Elle permet d'interagir avec les différentes fonctionnalités du site de casino en ligne, telles que la gestion des utilisateurs, des jeux, des transactions, et bien plus encore.
 
 - **Technologie utilisée** : Node.js avec Express.js
 - **Base de données** : MariaDB
 - **Format des données** : JSON
 
-La documentation complète est disponible sur le Wiki du projet.
-
 ---
 
-## 2. Documentation de l'API
+## 2. Endpoints de l'API
 
-### **Gestion des Jeux (`/games`)**
+### **1. Gestion des Jeux (`/games`)**
 
-#### **Description de la ressource**
-Cette ressource représente les jeux disponibles dans le casino en ligne.
+#### **Récupérer la liste des jeux**
 
----
+- **Méthode** : `GET`
+- **Endpoint** : `/games`
+- **Description** : Renvoie la liste des jeux disponibles.
+- **Exemple de réponse** :
+  ```json
+  [
+    {
+      "id": 1,
+      "name": "Machine à sous",
+      "type": "slots",
+      "minBet": 0.5,
+      "maxBet": 100
+    },
+    {
+      "id": 2,
+      "name": "Menteur",
+      "type": "card",
+      "minBet": 1,
+      "maxBet": 500
+    }
+  ]
+  ```
 
-#### **Endpoints associés**
+#### **Récupérer un jeu spécifique**
 
-##### **Récupérer la liste des jeux**
-```http
-GET /games
-```
-**Description** : Renvoie la liste des jeux disponibles.
-
-**Exemple de réponse :**
-```json
-[
+- **Méthode** : `GET`
+- **Endpoint** : `/games/:id`
+- **Description** : Renvoie les détails d’un jeu spécifique en fonction de son `id`.
+- **Exemple de réponse** :
+  ```json
   {
     "id": 1,
     "name": "Machine à sous",
     "type": "slots",
     "minBet": 0.5,
     "maxBet": 100
-  },
-  {
-    "id": 2,
-    "name": "Menteur",
-    "type": "card",
-    "minBet": 1,
-    "maxBet": 500
   }
-]
-```
+  ```
+- **Erreurs possibles** :
+  ```json
+  {
+    "error": "Jeu non trouvé"
+  }
+  ```
 
 ---
 
-##### **Récupérer un jeu spécifique**
-```http
-GET /games/:id
-```
-**Description** : Renvoie les détails d’un jeu spécifique en fonction de son `id`.
+### **2. Authentification (`/auth`)**
 
-**Exemple de réponse :**
-```json
-{
-  "id": 1,
-  "name": "Machine à sous",
-  "type": "slots",
-  "minBet": 0.5,
-  "maxBet": 100
-}
-```
+#### **Inscription d’un utilisateur**
 
-**Erreurs possibles :**
-```json
-{
-  "error": "Jeu non trouvé"
-}
-```
+- **Méthode** : `POST`
+- **Endpoint** : `/auth/register`
+- **Description** : Inscrit un nouvel utilisateur.
+- **Paramètres requis** :
+  - `username` : Nom d'utilisateur
+  - `password` : Mot de passe
+  - `email` : Adresse e-mail
 
----
+#### **Connexion et obtention d’un token JWT**
 
-### **Authentification (`/auth`)**
+- **Méthode** : `POST`
+- **Endpoint** : `/auth/login`
+- **Description** : Authentifie un utilisateur et renvoie un token JWT.
+- **Paramètres requis** :
+  - `username` : Nom d'utilisateur
+  - `password` : Mot de passe
 
-**Endpoints associés**
+#### **Déconnexion**
 
-**Inscription d’un utilisateur**
-
-```http
-POST /auth/register
-```
-
-**Description :** Inscrit un nouvel utilisateur.
-
-**Connexion et obtention d’un token JWT**
-
-```http
-POST /auth/login
-```
-
-**Description :** Authentifie un utilisateur et renvoie un token JWT.
-
-**Déconnexion**
-
-```http
-POST /auth/logout
-```
-
-**Description :** Déconnecte un utilisateur (si gestion côté serveur).
+- **Méthode** : `POST`
+- **Endpoint** : `/auth/logout`
+- **Description** : Déconnecte un utilisateur.
 
 ---
 
-### **Utilisateurs (`/users`)**
+### **3. Gestion des Utilisateurs (`/users`)**
 
-**Récupérer les infos d’un utilisateur**
+#### **Récupérer les infos d’un utilisateur**
 
-```http
-GET /users/:id
-```
+- **Méthode** : `GET`
+- **Endpoint** : `/users/:id`
+- **Description** : Renvoie les informations d’un utilisateur spécifique.
 
-**Mettre à jour le profil utilisateur**
+#### **Mettre à jour le profil utilisateur**
 
-```http
-PUT /users/:id
-```
+- **Méthode** : `PUT`
+- **Endpoint** : `/users/:id`
+- **Description** : Met à jour les informations d’un utilisateur.
 
-**Supprimer un compte utilisateur**
+#### **Supprimer un compte utilisateur**
 
-```http
-DELETE /users/:id
-```
-
----
-
-### **Machine à sous (`/slots`)**
-
-**Lancer un spin et obtenir le résultat**
-
-```http
-POST /slots/play
-```
-
-**Historique des parties d’un utilisateur**
-
-```http
-GET /slots/history/:userId
-```
+- **Méthode** : `DELETE`
+- **Endpoint** : `/users/:id`
+- **Description** : Supprime un compte utilisateur.
 
 ---
 
-### **Transactions (`/transactions`)**
+### **4. Machine à sous (`/slots`)**
 
-**Dépôt d’argent sur le compte**
+#### **Lancer un spin et obtenir le résultat**
 
-```http
-POST /transactions/deposit
-```
+- **Méthode** : `POST`
+- **Endpoint** : `/slots/play`
+- **Description** : Lance une partie de machine à sous et renvoie le résultat.
 
-**Retrait d’argent du compte**
+#### **Historique des parties d’un utilisateur**
 
-```http
-POST /transactions/withdraw
-```
-
-**Historique des transactions d’un utilisateur**
-
-```http
-GET /transactions/:userId
-```
+- **Méthode** : `GET`
+- **Endpoint** : `/slots/history/:userId`
+- **Description** : Renvoie l’historique des parties d’un utilisateur.
 
 ---
 
-## 3. Outils utilisés pour développer et tester l'API
+### **5. Transactions (`/transactions`)**
 
-- **Développement** : Node.js avec Express.js
-- **Base de données** : MariaDB
-- **Tests API** :
-  - **Postman** : Interface pour tester les requêtes HTTP
-  - **cURL** : Test des endpoints en ligne de commande
-  - **Thunder Client (VS Code)** : Alternative légère à Postman
+#### **Dépôt d’argent sur le compte**
 
+- **Méthode** : `POST`
+- **Endpoint** : `/transactions/deposit`
+- **Description** : Permet à un utilisateur de déposer de l’argent sur son compte.
+
+#### **Retrait d’argent du compte**
+
+- **Méthode** : `POST`
+- **Endpoint** : `/transactions/withdraw`
+- **Description** : Permet à un utilisateur de retirer de l’argent de son compte.
+
+#### **Historique des transactions d’un utilisateur**
+
+- **Méthode** : `GET`
+- **Endpoint** : `/transactions/:userId`
+- **Description** : Renvoie l’historique des transactions d’un utilisateur.
+
+---
+
+## 3. Outils pour le développement et les tests
+
+- **Postman** : Interface graphique pour tester les requêtes HTTP.
+- **cURL** : Outil en ligne de commande pour tester les endpoints.
+- **Thunder Client** : Extension légère pour Visual Studio Code.
