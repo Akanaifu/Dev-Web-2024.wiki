@@ -38,6 +38,8 @@
 
 - **EPIC-7 - Frontend** : Naviguer au dans le site web
 
+- **EPIC-8 - Chat** : Créer un système de communication en temps réel qui améliore l'expérience sociale des joueurs en leur permettant d'interagir dans des salons dédiés à chaque jeu, partager leurs expériences et créer une communauté vivante autour de la plateforme de casino.
+
 # 3. User Stories
 
 ## EPIC-1 - Menteur
