@@ -241,6 +241,26 @@ Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur 
 
 ## ![alt text](IMG/maquette_accueil_v3.png)
 
+## EPIC-8 - chat
+
+### Description
+
+Cet EPIC regroupe toutes les fonctionnalités liées au système de communication en temps réel entre les joueurs. Il vise à créer une expérience sociale engageante sur la plateforme de casino en permettant aux utilisateurs d'interagir dans des salons dédiés à chaque jeu. Cette composante sociale transforme l'expérience de jeu individuelle en une activité communautaire, favorisant la rétention et l'engagement des utilisateurs.
+
+### Objectifs
+
+* **Communication en temps réel** : Permettre aux joueurs d'échanger instantanément via un système de messagerie fluide.
+* **Salons spécialisés** : Offrir des espaces de discussion dédiés à chaque jeu (machine à sous, poker, roulette) ainsi qu'un salon général.
+* **Intégration avec les jeux** : Assurer une transition fluide entre l'expérience de jeu et la communication sociale.
+* **Notifications intelligentes** : Informer les utilisateurs des activités pertinentes sans surcharger leur expérience.
+* **Engagement communautaire** : Favoriser les interactions entre joueurs pour créer un sentiment d'appartenance.
+
+### Critères d'acceptation
+
+* Les messages doivent être transmis instantanément entre les utilisateurs connectés au même salon.
+* Le système doit afficher clairement le nombre d'utilisateurs présents dans chaque salon.
+* L'interface de chat doit s'intégrer harmonieusement avec le design global de l'application.
+
 # User Stories
 
 # 4 User Stories
@@ -310,3 +330,11 @@ Cet EPIC regroupe toutes les fonctionnalités liées à l'interface utilisateur 
 - **F05 En tant qu'utilisateur**, je veux que les boutons et formulaires soient fonctionnels et accessibles, afin de pouvoir interagir facilement avec l'application.
 - **F06 En tant qu'utilisateur**, je veux que l'application ait un design moderne et attrayant, afin de rendre mon expérience agréable.
 - **F07 En tant qu'utilisateur**, je veux pouvoir accéder rapidement aux fonctionnalités principales depuis un tableau de bord, afin de gagner du temps.
+
+## EPIC-8 - Chat
+
+- **CHAT-1 En tant qu'utilisateur**, je veux pouvoir envoyer et recevoir des messages dans un salon général.
+- **CHAT-2: En tant qu'utilisateur**, je veux pouvoir accéder à un salon de jeux.
+- **CHAT-3: En tant qu'utilisateur**, je veux voir le nombre de personnes présentes dans chaque salon.
+- **CHAT-4: En tant qu'utilisateur**, je veux pouvoir facilement naviguer entre les différents salons de discussion.
+- **CHAT-5: En tant qu'utilisateur**, je veux recevoir des notifications sonores et visuelles pour les nouveaux messages.
