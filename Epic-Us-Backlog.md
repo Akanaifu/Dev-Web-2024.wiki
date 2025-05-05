@@ -337,4 +337,3 @@ Cet EPIC regroupe toutes les fonctionnalités liées au système de communicatio
 - **CHAT-2: En tant qu'utilisateur**, je veux pouvoir accéder à un salon de jeux.
 - **CHAT-3: En tant qu'utilisateur**, je veux voir le nombre de personnes présentes dans chaque salon.
 - **CHAT-4: En tant qu'utilisateur**, je veux pouvoir facilement naviguer entre les différents salons de discussion.
-- **CHAT-5: En tant qu'utilisateur**, je veux recevoir des notifications sonores et visuelles pour les nouveaux messages.
