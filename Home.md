@@ -7,7 +7,7 @@
 | Lemaire | Akanaifu       | MA02             | [Lien MA02](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=101818444) |
 | Demarcq | Saint-Patic    | SC02        | [Lien SC02](https://github.com/Akanaifu/Dev-Web-2024/issues/16)|
 | Gavage  | Arthur-citizen | [Lien US]              | [Lien US]                  |
-| Arens   | Toruke         | S05              | [Lien S05](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-4---salonmatchmaking-1) |
+| Arens   | Toruke         | CH1              | [Lien CH1](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-8---chat-1) |
 | Brazier | FrB-Toinou     | MEO5             | [Lien ME05](https://github.com/Akanaifu/Dev-Web-2024/issues/21)                 |
 
 ## Description du projet
