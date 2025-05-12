@@ -26,7 +26,7 @@ Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux util
 
 ## Liens vers les outils
 
-- [Gestionnaire de tâches] https://github.com/users/Akanaifu/projects/3
+- [Gestionnaire de tâches](https://github.com/users/Akanaifu/projects/3)
 - [Gestionnaire de temps](https://url_to_fill)
 - [Fichier de suivi](https://url_to_fill)
 - [Documentation de l'API](https://url_to_fill)
