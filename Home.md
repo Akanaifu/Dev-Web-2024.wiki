@@ -27,8 +27,8 @@ Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux util
 ## Liens vers les outils
 
 - [Gestionnaire de tâches](https://github.com/users/Akanaifu/projects/3)
-- [Gestionnaire de temps](https://url_to_fill)
-- [Fichier de suivi](https://url_to_fill)
-- [Documentation de l'API](https://url_to_fill)
+- [Gestionnaire de temps](https://app.clockify.me/projects/67d2cc1759d2703f9ed36b8e/edit#tasks)
+- [Fichier de suivi](https://ephec.sharepoint.com/:x:/r/sites/DevIII-Etudiants2025-L06-Casino/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7Bdbcd69a9-71d4-4247-9776-630c346dbc57%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1740050532781&web=1)
+- [Documentation de l'API](https://github.com/Akanaifu/Dev-Web-2024/wiki/API)
 - [Vidéo de présentation du projet final](https://url_to_fill)
 - ...
