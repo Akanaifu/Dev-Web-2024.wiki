@@ -16,7 +16,7 @@ Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux util
 
 ## Technologies choisies
 
-- Backend : Express
+- Backend : NodeJS
 - Frontend : Angular
 - DB : mariadb
 
