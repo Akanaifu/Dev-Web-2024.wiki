@@ -32,7 +32,7 @@ Exemple de structure :
       [4, 5, 6]
     ],
     "gain": 50,
-    "joueurId": "player1",
+    "joueurId": "1",
     "timestamp": "2025-04-06T12:34:56Z", 
     "partieJouee": True, 
     "partieAffichee": True,
@@ -45,7 +45,7 @@ Exemple de structure :
       [3, 9, 3]
     ],
     "gain": 100,
-    "joueurId": "player1",
+    "joueurId": "2",
     "timestamp": "2025-04-14T08:29:16Z", 
     "partieJouee": True, 
     "partieAffichee": False,
@@ -88,7 +88,7 @@ const partieData = {
 };
 ```
 
-Les données injectées sont le solde du joueur, l'id de ce dernier et un flag pour indiquer s'il faut jouer la partie ou si elle l'a déjà été. Il est possible d'appuyer plusieurs fois sur le bouton pour mettre en file d'attente plusieurs parties. Ces denières seront jouées en _FIFO_ par le projet électronique.
+Les données injectées sont le solde du joueur, l'id de ce dernier et un flag pour indiquer s'il faut jouer la partie ou si elle l'a déjà été. Il n'est pas possible d'appuyer plusieurs fois sur le bouton. Lorsque la page est chargée, le site web vérifie si une partie avec l'id du joueur connecté est en attente. S'il y en a une, le bouton est grisé empêchant l'envoie d'une partie.
 
 ## 3. Récupération de données
 
