@@ -34,15 +34,16 @@ Nous avons choisi Node.js principalement pour son fonctionnement asynchrone et �
 
 # 2. Backend : base de données
 
-**SQLite**
+**MariaDB**
 
-Docs SQLite: https://www.sqlite.org/docs.html
+Changement de SQLite3 vers MariaDB
 
 ## 2.1 Justification du choix
 
-Nous avons opté pour SQLite pour sa simplicité et sa rapidité d’installation. Étant donné que notre base de données restera relativement peu complexe, les limitations de SQLite auront un impact minimal sur notre projet. Son format fichier unique et sa légèreté en font un choix idéal pour un déploiement rapide sans nécessité d'un serveur de base de données dédié.
+Nous avons initialement utilisé SQLite3 pour démarrer rapidement le développement de notre projet. Cette solution légère convenait parfaitement à la phase de prototypage de notre casino en ligne. Cependant, au fur et à mesure que le projet évoluait, notamment avec l’ajout de fonctionnalités multi-utilisateurs, la gestion d’historiques de parties et l’intégration dans un environnement Docker, SQLite a révélé ses limites.
+Nous avons donc migré vers **MariaDB**, une base de données relationnelle robuste, compatible avec MySQL, qui répond aux exigences d’un environnement de production.
 
-###  Avantages de SQLite
+###  Avantages de MariaDB
 * Installation ultra simple (aucun serveur requis)
 *  Performant pour les bases de données de petite taille
 *  Faible empreinte mémoire
