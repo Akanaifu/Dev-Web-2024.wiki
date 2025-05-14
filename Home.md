@@ -8,7 +8,7 @@
 | Demarcq | Saint-Patic    | SC02                   | [Lien SC02](https://github.com/Akanaifu/Dev-Web-2024/issues/16)                                                                  |
 | Gavage  | Arthur-citizen | SC03                   | [Lien SC03](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=103181643&issue=Akanaifu%7CDev-Web-2024%7C10) |
 | Arens   | Toruke         | CH1                    | [Lien CH1](https://github.com/Akanaifu/Dev-Web-2024/wiki/Epic-Us-Backlog#epic-8---chat-1)                                        |
-| Brazier | FrB-Toinou     | MEO5                   | [Lien ME05](https://github.com/Akanaifu/Dev-Web-2024/issues/21)                                                                  |
+| Brazier | FrB-Toinou     | RO                   | [Lien RO](https://github.com/Akanaifu/Dev-Web-2024/issues/80)                                                                  |
 
 ## Description du projet
 
