@@ -17,7 +17,7 @@
 
 ## 1. Introduction
 
-L'API du projet a été conçue en respectant les principes REST pour garantir une structure claire et cohérente. Elle permet d'interagir avec les différentes fonctionnalités du site de casino en ligne, telles que la gestion des utilisateurs, des jeux, des transactions, et bien plus encore.
+L'API du projet a été conçue en respectant les principes REST pour garantir une structure claire et cohérente. Elle permet d'interagir avec les différentes fonctionnalités du site de casino en ligne, telles que la gestion des utilisateurs, des jeux, des transactions.
 
 - **Technologie utilisée** : Node.js avec Express.js
 - **Base de données** : MariaDB
@@ -33,23 +33,21 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 
 - **Méthode** : `GET`
 - **Endpoint** : `/games`
-- **Description** : Renvoie la liste des jeux disponibles.
+- **Description** : Renvoie la liste des sessions de jeux disponibles.
 - **Exemple de réponse** :
   ```json
   [
     {
       "id": 1,
-      "name": "Machine à sous",
-      "type": "slots",
-      "minBet": 0.5,
-      "maxBet": 100
+      "name": "Game for User1",
+      "bet_min": 0.5,
+      "bet_max": 100
     },
     {
       "id": 2,
-      "name": "Menteur",
-      "type": "card",
-      "minBet": 1,
-      "maxBet": 500
+      "name": "Game for User2",
+      "bet_min": 1,
+      "bet_max": 500
     }
   ]
   ```
@@ -58,15 +56,14 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 
 - **Méthode** : `GET`
 - **Endpoint** : `/games/:id`
-- **Description** : Renvoie les détails d’un jeu spécifique en fonction de son `id`.
+- **Description** : Renvoie les détails d’une session de jeu spécifique en fonction de son `id`.
 - **Exemple de réponse** :
   ```json
   {
     "id": 1,
-    "name": "Machine à sous",
-    "type": "slots",
-    "minBet": 0.5,
-    "maxBet": 100
+    "name": "Game for User1",
+    "bet_min": 0.5,
+    "bet_max": 100
   }
   ```
 - **Erreurs possibles** :
@@ -87,8 +84,10 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 - **Description** : Inscrit un nouvel utilisateur.
 - **Paramètres requis** :
   - `username` : Nom d'utilisateur
-  - `password` : Mot de passe
+  - `firstName` : Prénom
+  - `lastName` : Nom
   - `email` : Adresse e-mail
+  - `password` : Mot de passe
 
 #### **Connexion et obtention d’un token JWT**
 
@@ -96,18 +95,30 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 - **Endpoint** : `/auth/login`
 - **Description** : Authentifie un utilisateur et renvoie un token JWT.
 - **Paramètres requis** :
-  - `username` : Nom d'utilisateur
+  - `username` : Nom d'utilisateur ou adresse e-mail
   - `password` : Mot de passe
 
 #### **Déconnexion**
 
-- **Méthode** : `POST`
+- **Méthode** : `GET`
 - **Endpoint** : `/auth/logout`
-- **Description** : Déconnecte un utilisateur.
+- **Description** : Déconnecte un utilisateur en invalidant son token.
+
+#### **Récupérer les informations de l'utilisateur connecté**
+
+- **Méthode** : `GET`
+- **Endpoint** : `/auth/me`
+- **Description** : Renvoie les informations de l'utilisateur connecté.
 
 ---
 
 ### **3. Gestion des Utilisateurs (`/users`)**
+
+#### **Récupérer la liste des utilisateurs**
+
+- **Méthode** : `GET`
+- **Endpoint** : `/users`
+- **Description** : Renvoie la liste de tous les utilisateurs.
 
 #### **Récupérer les infos d’un utilisateur**
 
@@ -120,6 +131,10 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 - **Méthode** : `PUT`
 - **Endpoint** : `/users/:id`
 - **Description** : Met à jour les informations d’un utilisateur.
+- **Paramètres requis** :
+  - `username` : Nom d'utilisateur
+  - `email` : Adresse e-mail
+  - `password` (optionnel) : Nouveau mot de passe
 
 #### **Supprimer un compte utilisateur**
 
