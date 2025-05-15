@@ -30,11 +30,11 @@ Une réunion sera planifiée chaque semaine afin de s'assurer de l'évolution du
 
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
-| Date       | Eléments discutés      | Feedback du client |
-| ---------- | ---------------------- | ------------------ |
-| 20/02/2025 | Types de jeux proposés |                    |
-| 23/02/2025 | Esthétique du site     |                    |
-| 06/03/2025 | Conception circuit machine sous|                    |
+| Date       | Eléments discutés      |
+| ---------- | ---------------------- |
+| 20/02/2025 | Types de jeux proposés |
+| 23/02/2025 | Esthétique du site     |
+| 06/03/2025 | Conception circuit machine sous|
 
 # 2. Description du Projet
 
