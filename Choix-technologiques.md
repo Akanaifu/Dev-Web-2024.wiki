@@ -40,27 +40,28 @@ Changement de SQLite3 vers MariaDB
 
 ## 2.1 Justification du choix
 
-Nous avons initialement utilisé SQLite3 pour démarrer rapidement le développement de notre projet. Cette solution légère convenait parfaitement à la phase de prototypage de notre casino en ligne. Cependant, au fur et à mesure que le projet évoluait, notamment avec l’ajout de fonctionnalités multi-utilisateurs, la gestion d’historiques de parties et l’intégration dans un environnement Docker, SQLite a révélé ses limites.
+Nous avons initialement utilisé **SQLite3** pour démarrer rapidement le développement de notre projet. Cette solution légère convenait parfaitement à la phase de prototypage de notre casino en ligne. Cependant, au fur et à mesure que le projet évoluait, notamment avec l’ajout de fonctionnalités multi-utilisateurs, la gestion d’historiques de parties et l’intégration dans un environnement Docker, SQLite a révélé ses limites.  
 Nous avons donc migré vers **MariaDB**, une base de données relationnelle robuste, compatible avec MySQL, qui répond aux exigences d’un environnement de production.
 
-###  Avantages de MariaDB
-* Installation ultra simple (aucun serveur requis)
-*  Performant pour les bases de données de petite taille
-*  Faible empreinte mémoire
-*  Bonne compatibilité avec Node.js via des bibliothèques comme sqlite3 ou better-sqlite3
+### Avantages de MariaDB
+* Bonne gestion des connexions concurrentes et des utilisateurs  
+* Excellentes performances pour les applications multi-clients  
+* Support des transactions, procédures stockées, vues, triggers  
+* Open source, maintenue activement par la communauté  
+* Intégration fluide avec Node.js via des modules comme `mysql2`  
 
-### Inconvénients de SQLite
-* Moins performant pour les gros volumes de données
-*  Pas conçu pour les applications avec un grand nombre d'écritures simultanées
-*  Absence de gestion avancée des utilisateurs et des accès
+### Inconvénients de MariaDB
+* Nécessite une configuration et un serveur dédié  
+* Moins pratique pour les très petits projets ou scripts rapides  
+* Demande un peu plus de ressources que SQLite  
 
-### Comparaison avec d’autres bases de données
+### Comparaison avec d’autres SGBD
 
-| Techno     | Avantages  | Inconvénients |
-| ------- | -------------- | ---------------------- |
-| SQLite | Léger, facile à mettre en place, idéal pour petites bases | Peu performant pour les grosses bases, pas conçu pour un usage multi-utilisateurs intensif |
-| MySQL | Bonne gestion des relations, optimisé pour les requêtes complexes | Nécessite un serveur, plus lourd à configurer |
-| MongoDB | Flexible (NoSQL), efficace pour stocker des documents JSON | Moins performant pour les requêtes relationnelles complexes |
+| SGBD        | Avantages                                                                 | Inconvénients                                                              |
+|-------------|---------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| **SQLite3** | Simple à configurer, léger, parfait pour un prototype ou une application monoposte | Mauvaise gestion des écritures concurrentes, peu adapté à la production    |
+| **MariaDB** | Performant, multi-utilisateurs, adapté aux environnements distribués       | Demande une configuration serveur, plus lourd pour les petits projets      |
+| **PostgreSQL** | Très riche en fonctionnalités, performances élevées, excellent support des standards SQL | Plus complexe à administrer, un peu plus lourd que MariaDB pour les besoins basiques |
 
 # 3. Frontend
 
