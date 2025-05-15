@@ -40,7 +40,7 @@ Changement de SQLite3 vers MariaDB
 
 ## 2.1 Justification du choix
 
-Nous avons initialement utilisé **SQLite3** pour démarrer rapidement le développement de notre projet. Cette solution légère convenait parfaitement à la phase de prototypage de notre casino en ligne. Cependant, au fur et à mesure que le projet évoluait, notamment avec l’ajout de fonctionnalités multi-utilisateurs, la gestion d’historiques de parties et l’intégration dans un environnement Docker, SQLite a révélé ses limites.  
+Nous avons initialement utilisé **SQLite3** pour démarrer rapidement le développement de notre projet. Cette solution légère convenait parfaitement pour les première phase du projet. Cependant, on a remarqué après réflexion que ce n'était pas la meilleure solution définitive. Notamment avec l’ajout de fonctionnalités multi-utilisateurs (chats ou jeux multi) ou encore l’intégration dans un environnement Docker, SQLite aurait fini par révéler ses limites.  
 Nous avons donc migré vers **MariaDB**, une base de données relationnelle robuste, compatible avec MySQL, qui répond aux exigences d’un environnement de production.
 
 ### Avantages de MariaDB
