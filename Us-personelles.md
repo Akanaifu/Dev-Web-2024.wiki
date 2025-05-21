@@ -61,8 +61,8 @@ US SC02 - Consultation des bénéfices et pertes
 
 **En tant qu'utilisateur, je veux pouvoir consulter mes victoires et défaites, afin de suivre ma progression.**
 
-### US personnelle d'Antoine : [Me05](https://github.com/Akanaifu/Dev-Web-2024/issues/20)
+### US personnelle d'Antoine : [R001](https://github.com/Akanaifu/Dev-Web-2024/issues/81)
 
 #### Titre :
 
-**En tant que utilisateur il faut jouer afin de pouvoir s'amuser/gagner de l'argent.**
+**En tant que joueur il faut que la roue tourne afin de connaître le numéro gagnant.**
