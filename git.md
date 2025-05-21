@@ -3,11 +3,13 @@
 ## Problématique initiale
 
 Au début de notre projet, nous avons adopté une approche de branches basée sur les composants techniques de l'application:
+
 - Une branche pour l'API
 - Une branche pour le frontend
 - Une branche pour le backend
 
 Cette organisation a rapidement montré ses limites. En effet, plusieurs développeurs se retrouvaient à travailler simultanément sur les mêmes branches, ce qui a engendré:
+
 - De nombreux conflits lors des merges
 - Des difficultés à identifier clairement qui travaillait sur quoi
 - Une perte de temps considérable pour résoudre ces conflits
@@ -19,11 +21,12 @@ Face à ces problèmes, nous avons décidé de modifier notre stratégie de bran
 - Chaque développeur se voit attribuer une fonctionnalité spécifique (epic/US)
 - Pour chaque fonctionnalité, une branche dédiée est créée
 - Le développeur travaille exclusivement sur sa branche de fonctionnalité
-- Une fois la fonctionnalité terminée et testée, elle est fusionnée dans la branche principale et supprimée
+- Une fois la fonctionnalité terminée et testée, elle est fusionnée dans la branche principale et supprimée. Certaines branches ne sont pas supprimées dû à leur taille conséquente dans le projet. Dans ce cas-ci, elles sont régulièrement mises à jour en fusionnant la branche main dans la branche concernée.
 
 ## Avantages constatés
 
 Cette nouvelle approche a permis:
+
 - D'éliminer presque totalement les conflits entre développeurs
 - De clarifier les responsabilités de chacun
 - D'améliorer la traçabilité des modifications
