@@ -19,7 +19,6 @@ Le format des données dans Firebase est structuré en **objets JSON**, chaque e
 - un flag qui indique si la partie doit être jouée en électronique
 - un flag qui indique si la partie doit être affichée en dev3
 
-
 Exemple de structure :
 
 ```json
@@ -33,9 +32,9 @@ Exemple de structure :
     ],
     "gain": 50,
     "joueurId": "1",
-    "timestamp": "2025-04-06T12:34:56Z", 
-    "partieJouee": True, 
-    "partieAffichee": True,
+    "timestamp": "2025-04-06T12:34:56Z",
+    "partieJouee": true,
+    "partieAffichee": true
   },
   "partie2": {
     "partieJouee": true,
@@ -46,9 +45,9 @@ Exemple de structure :
     ],
     "gain": 100,
     "joueurId": "2",
-    "timestamp": "2025-04-14T08:29:16Z", 
-    "partieJouee": True, 
-    "partieAffichee": False,
+    "timestamp": "2025-04-14T08:29:16Z",
+    "partieJouee": true,
+    "partieAffichee": false
   }
 }
 ```
@@ -99,4 +98,4 @@ Les données stockées dans Firebase sont récupérées par le **projet Dev 3**.
 
 Actuellement, l'affichage des combinaisons se fait via un refresh de la page mais par la suite, le changement de combinaison se fera lors de nouvelles injections de données dans la db. En d'autres termes, le site web interrogera périodiquement la db. Le site web lirera les données pour répérer si une partie jouée anciennemnent en file d'attente a été jouée. Si c'est le cas, il l'affichera. Dans le cas contraire, l'affichage ne change pas.
 
-Dans le cas où plusieurs parties sont jouées et envoyés dans un bref délai dans la db Firebase, le site web les jouera à la suite mais en laissant le temps à l'utilisateur de voir les combinaisons et le gain obtenu. Unn bouton pour afficher une partie à la fois pourrait être mis en place.
+Le projet d'électronique, vu qu'il ne possède qu'**une machine à sous** simule les parties par ordre d'arrivée.
