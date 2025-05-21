@@ -27,55 +27,7 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 
 ## 2. Endpoints de l'API
 
-### **1. Gestion des Jeux (`/games`)**
-
-#### **Récupérer la liste des jeux**
-
-- **Méthode** : `GET`
-- **Endpoint** : `/games`
-- **Description** : Renvoie la liste des sessions de jeux disponibles.
-- **Exemple de réponse** :
-  ```json
-  [
-    {
-      "id": 1,
-      "name": "Game for User1",
-      "bet_min": 0.5,
-      "bet_max": 100
-    },
-    {
-      "id": 2,
-      "name": "Game for User2",
-      "bet_min": 1,
-      "bet_max": 500
-    }
-  ]
-  ```
-
-#### **Récupérer un jeu spécifique**
-
-- **Méthode** : `GET`
-- **Endpoint** : `/games/:id`
-- **Description** : Renvoie les détails d’une session de jeu spécifique en fonction de son `id`.
-- **Exemple de réponse** :
-  ```json
-  {
-    "id": 1,
-    "name": "Game for User1",
-    "bet_min": 0.5,
-    "bet_max": 100
-  }
-  ```
-- **Erreurs possibles** :
-  ```json
-  {
-    "error": "Jeu non trouvé"
-  }
-  ```
-
----
-
-### **2. Authentification (`/auth`)**
+### **1. Authentification et gestion de session (`/auth` et `/auth/register`)**
 
 #### **Inscription d’un utilisateur**
 
@@ -103,35 +55,78 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 - **Méthode** : `GET`
 - **Endpoint** : `/auth/logout`
 - **Description** : Déconnecte un utilisateur en invalidant son token.
+- **Exemple de réponse** : cookie supprimé
 
 #### **Récupérer les informations de l'utilisateur connecté**
 
 - **Méthode** : `GET`
 - **Endpoint** : `/auth/me`
 - **Description** : Renvoie les informations de l'utilisateur connecté.
+- **Exemple de réponse** :
+  ```json
+  {
+    "username": "user1",
+    "id": 1
+  }
+  ```
+
+#### **Récupérer les informations détaillées de l'utilisateur connecté**
+
+- **Méthode** : `GET`
+- **Endpoint** : `/users/info`
+- **Description** : Renvoie les informations détaillées de l'utilisateur connecté (nécessite un token).
+- **Exemple de réponse** :
+  ```json
+  {
+    "user_id": 1,
+    "username": "user1",
+    "email": "user1@email.com",
+    "solde": 100
+  }
+  ```
 
 ---
 
-### **3. Gestion des Utilisateurs (`/users`)**
+### **2. Gestion des Utilisateurs (`/users`)**
 
 #### **Récupérer la liste des utilisateurs**
 
 - **Méthode** : `GET`
 - **Endpoint** : `/users`
 - **Description** : Renvoie la liste de tous les utilisateurs.
+- **Exemple de réponse** :
+  ```json
+  [
+    {
+      "user_id": 1,
+      "username": "user1",
+      "email": "user1@email.com"
+    }
+    // ...
+  ]
+  ```
 
 #### **Récupérer les infos d’un utilisateur**
 
 - **Méthode** : `GET`
 - **Endpoint** : `/users/:id`
 - **Description** : Renvoie les informations d’un utilisateur spécifique.
+- **Exemple de réponse** :
+  ```json
+  {
+    "user_id": 1,
+    "username": "user1",
+    "email": "user1@email.com"
+  }
+  ```
 
 #### **Mettre à jour le profil utilisateur**
 
 - **Méthode** : `PUT`
-- **Endpoint** : `/users/:id`
+- **Endpoint** : `/edit-compte`
 - **Description** : Met à jour les informations d’un utilisateur.
 - **Paramètres requis** :
+  - `userId` : ID utilisateur
   - `username` : Nom d'utilisateur
   - `email` : Adresse e-mail
   - `password` (optionnel) : Nouveau mot de passe
@@ -144,46 +139,105 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 
 ---
 
-### **4. Machine à sous (`/slots`)**
+### **3. Statistiques (`/stats`)**
 
-#### **Lancer un spin et obtenir le résultat**
-
-- **Méthode** : `POST`
-- **Endpoint** : `/slots/play`
-- **Description** : Lance une partie de machine à sous et renvoie le résultat.
-
-#### **Historique des parties d’un utilisateur**
+#### **Récupérer toutes les statistiques**
 
 - **Méthode** : `GET`
-- **Endpoint** : `/slots/history/:userId`
-- **Description** : Renvoie l’historique des parties d’un utilisateur.
+- **Endpoint** : `/stats`
+- **Description** : Renvoie toutes les statistiques.
+- **Exemple de réponse** :
+  ```json
+  [
+    {
+      "stat_id": 1,
+      "user_id": 1,
+      "num_games": 10,
+      "num_wins": 3,
+      "total_bet": 100,
+      "total_win": 50
+    },
+    {
+      "stat_id": 2,
+      "user_id": 2,
+      "num_games": 5,
+      "num_wins": 2,
+      "total_bet": 40,
+      "total_win": 20
+    }
+  ]
+  ```
+
+#### **Récupérer les statistiques d'un utilisateur**
+
+- **Méthode** : `GET`
+- **Endpoint** : `/stats/:id`
+- **Description** : Renvoie les statistiques d'un utilisateur.
+- **Exemple de réponse** :
+  ```json
+  [
+    {
+      "stat_id": 1,
+      "user_id": 1,
+      "num_games": 10,
+      "num_wins": 3,
+      "total_bet": 100,
+      "total_win": 50
+    }
+  ]
+  ```
+
+#### **Récupérer le winrate par jeu pour un utilisateur**
+
+- **Méthode** : `GET`
+- **Endpoint** : `/stats/:id/winrate`
+- **Description** : Renvoie le winrate par jeu pour un utilisateur.
+- **Exemple de réponse** :
+  ```json
+  [
+    {
+      "game_name": "Slot Machine",
+      "total_wins": 3,
+      "total_games": 10,
+      "win_rate": 30
+    },
+    {
+      "game_name": "Roulette",
+      "total_wins": 2,
+      "total_games": 5,
+      "win_rate": 40
+    }
+  ]
+  ```
 
 ---
 
-### **5. Transactions (`/transactions`)**
+### **4. Machine à sous et parties (`/new_game`)**
 
-#### **Dépôt d’argent sur le compte**
-
-- **Méthode** : `POST`
-- **Endpoint** : `/transactions/deposit`
-- **Description** : Permet à un utilisateur de déposer de l’argent sur son compte.
-
-#### **Retrait d’argent du compte**
+#### **Ajouter une nouvelle partie (slot)**
 
 - **Méthode** : `POST`
-- **Endpoint** : `/transactions/withdraw`
-- **Description** : Permet à un utilisateur de retirer de l’argent de son compte.
-
-#### **Historique des transactions d’un utilisateur**
-
-- **Méthode** : `GET`
-- **Endpoint** : `/transactions/:userId`
-- **Description** : Renvoie l’historique des transactions d’un utilisateur.
+- **Endpoint** : `/new_game/add`
+- **Description** : Ajoute une nouvelle partie de machine à sous.
+- **Paramètres requis** :
+  - `partieId` : ID de la partie
+  - `partieJouee` : Booléen indiquant si la partie a été jouée
+  - `solde` : Montant misé
+  - `combinaison` : Tableau des valeurs des rouleaux (ex: `[1,7,3]`)
+  - `joueurId` : ID de l'utilisateur
+  - `timestamp` : Date/heure de la partie
+  - `partieAffichee` : Booléen indiquant si la partie est affichée
 
 ---
 
-## 3. Outils pour le développement et les tests
+### **5. Gestion des mises (`/users/add`)**
 
-- **Postman** : Interface graphique pour tester les requêtes HTTP.
-- **cURL** : Outil en ligne de commande pour tester les endpoints.
-- **Thunder Client** : Extension légère pour Visual Studio Code.
+#### **Ajouter une mise**
+
+- **Méthode** : `POST`
+- **Endpoint** : `/users/add`
+- **Description** : Ajoute une mise pour un utilisateur.
+- **Paramètres requis** :
+  - `joueurId` : ID utilisateur
+  - `solde` : Montant misé
+  - `gain` : Gain
