@@ -199,13 +199,13 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
       "game_name": "Slot Machine",
       "total_wins": 3,
       "total_games": 10,
-      "win_rate": 30
+      "win_rate": 30.00
     },
     {
       "game_name": "Roulette",
       "total_wins": 2,
       "total_games": 5,
-      "win_rate": 40
+      "win_rate": 40.00
     }
   ]
   ```
