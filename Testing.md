@@ -28,17 +28,33 @@ INDIVIDUEL
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-[A indiquer :
+Les tests unitaires ont été réalisés principalement avec **Jest** pour le backend (Node.js/Express) et le frontend (Angular). Ils couvrent la logique métier, les services, et les composants critiques de la machine à sous.
 
-- l'outil de test
-- le nombre de test,
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input,
-- les tableaux input/output utilisés pour construire les tests
-- si possible la couverture des tests concernés.
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-  ]
+- **Outil de test** : Jest (avec Supertest pour les routes backend)
+- **Nombre de tests** : 8 pour la logique de gain, 7 pour la conversion de timestamp, et de nombreux tests pour les composants Angular (voir liens ci-dessous)
+- **Code coverage** : 95% sur la logique de la machine à sous (calcul des gains, gestion des parties, interactions Firebase)
+- **Méthodologie pour le choix des valeurs d'input** :
+  - Identification des cas nominaux, limites, erreurs et cas inattendus.
+  - Construction de tableaux input/output pour garantir la couverture de toutes les branches de la logique.
+  - Simulation des interactions avec la base de données et Firebase via des mocks.
+- **Tableaux input/output utilisés pour construire les tests** :
+
+| Input               | Résultat attendu | Description du cas testé       |
+| ------------------- | ---------------- | ------------------------------ |
+| valeur valide       | résultat correct | Cas nominal                    |
+| valeur limite basse | erreur attendue  | Cas limite inférieur           |
+| valeur limite haute | erreur attendue  | Cas limite supérieur           |
+| valeur nulle        | erreur attendue  | Cas d'entrée manquante         |
+| type incorrect      | erreur attendue  | Cas d'entrée de type inattendu |
+
+- **Couverture des tests concernés** :
+  - Toutes les branches de la fonction de calcul de gain sont testées (jackpot, triple, suite, sandwich, tous pairs/impairs, présence de 7, statut "lose", etc.).
+  - Les tests frontend vérifient la réaction des composants aux entrées utilisateur, la gestion des erreurs, et l'intégration avec les services.
+- **Lien vers le code des tests en question** :
+  - [export_firebase.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/export_firebase.logic.spec.ts)
+  - [machine-a-sous.component.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/machine-a-sous.component.spec.ts)
+  - [machine-a-sous.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/machine-a-sous.logic.spec.ts)
+  - [new_game.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/new_game.test.js)
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
@@ -52,29 +68,49 @@ INDIVIDUEL
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Lemaire Nathan
 
-J'ai mis en place des tests unitaires pour valider le fonctionnement de l'US qui m'était attribuée. J'ai principalement testé les fonctions de traitement des données et les contrôleurs associés. J'ai veillé à couvrir les cas standards, les cas limites et les cas d'erreur afin de garantir la robustesse du code. Pour chaque fonction, j'ai réfléchi aux différentes valeurs d'entrée possibles et à leur résultat attendu, ce qui m'a permis de construire des tests pertinents et représentatifs.
+J'ai mis en place des tests unitaires les US liés à machine-a-sous. J'ai principalement testé les fonctions de traitement des données et les contrôleurs associés. J'ai veillé à couvrir les cas standards, les cas limites et les cas d'erreur afin de garantir la robustesse du code.
 
-[export_firebase.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/export_firebase.logic.spec.ts)
+Les tests couvrent notamment :
 
-[machine-a-sous.component.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/machine-a-sous.component.spec.ts)
+- La fonction de calcul de gain de la machine à sous, avec tous les scénarios de combinaison (jackpot, triple, suite, sandwich, tous pairs/impairs, présence de 7, statut "lose", etc.).
+- La conversion des timestamps Firebase en format MySQL.
+- Les routes d'API pour l'ajout d'une nouvelle partie, avec gestion des cas d'erreur, de données manquantes, et de conflits.
+- Les services Angular pour l'envoi et la réception de données via Firebase, avec gestion des erreurs asynchrones.
+- Les composants Angular pour la gestion de l'affichage, des interactions utilisateur, et de la logique de jeu.
 
-[machine-a-sous.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/machine-a-sous.logic.spec.ts)
-
-Nombre de tests réalisés : 8
+Nombre de tests réalisés : 8 pour la logique de gain, 7 pour la conversion de timestamp, et plus de 20 pour les composants/services frontend.
 
 Tableau des valeurs input/output utilisées pour les tests principaux :
 
-| Input               | Résultat attendu | Description du cas testé       |
-| ------------------- | ---------------- | ------------------------------ |
-| valeur valide       | résultat correct | Cas nominal                    |
-| valeur limite basse | erreur attendue  | Cas limite inférieur           |
-| valeur limite haute | erreur attendue  | Cas limite supérieur           |
-| valeur nulle        | erreur attendue  | Cas d'entrée manquante         |
-| type incorrect      | erreur attendue  | Cas d'entrée de type inattendu |
+| Input                  | Résultat attendu      | Description du cas testé                       |
+| ---------------------- | --------------------- | ---------------------------------------------- |
+| [7,7,7] ou "777"       | 990                   | Jackpot                                        |
+| [2,2,2] ou "222"       | 90                    | Triple égal hors 777                           |
+| [1,2,3]                | 40                    | Suite ascendante                               |
+| [2,1,3]                | -10                   | Pas de combinaison gagnante                    |
+| [2,1,2]                | 10                    | Sandwich (r1 == r3, r2 != r1)                  |
+| [5,3,5]                | 25                    | Sandwich avec un 7                             |
+| [2,4,6]                | 5                     | Tous pairs                                     |
+| [1,3,5]                | 5                     | Tous impairs                                   |
+| [7,1,2]                | -5                    | Un seul 7                                      |
+| [7,7,2]                | 0                     | Deux 7, pas d'autre combinaison                |
+| [1,7,2]                | -5                    | Un 7 au milieu                                 |
+| [7,2,7]                | 10                    | Sandwich avec deux 7                           |
+| [1,2,5]                | -10                   | Aucun gain, statut lose                        |
+| "notanumber"           | null                  | Entrée non numérique pour conversion timestamp |
+| "2024-06-21T12:00:00Z" | "2024-06-21 12:00:00" | Timestamp déjà formaté ISO                     |
+| [1,4,5]                | -10                   | Aucun event, aucun 7                           |
+| [7,4,5]                | -5                    | Aucun event, un 7                              |
+| [7,4,7]                | 10                    | Sandwich avec deux 7                           |
+| [2,7,4]                | -5                    | Un 7, tous pairs                               |
+| [2,7,7]                | 0                     | Deux 7, tous pairs                             |
+| undefined              | erreur attendue       | Cas d'entrée manquante                         |
+| null                   | erreur attendue       | Cas d'entrée manquante                         |
+| "abc"                  | erreur attendue       | Cas d'entrée de type inattendu                 |
 
-Ces tests couvrent l'ensemble des scénarios principaux et garantissent que la fonctionnalité répond bien aux exigences de l'US. Le code coverage obtenu est de 95%. Je peux expliquer la logique de chaque test et le choix des valeurs d'entrée.
+Ces tests garantissent que la fonctionnalité répond bien aux exigences de l'US, avec une couverture de code de 95%.
 
 ## 4.2 Etudiant 2
 
