@@ -51,9 +51,9 @@ Les tests unitaires ont été réalisés principalement avec **Jest** pour le ba
   - Toutes les branches de la fonction de calcul de gain sont testées (jackpot, triple, suite, sandwich, tous pairs/impairs, présence de 7, statut "lose", etc.).
   - Les tests frontend vérifient la réaction des composants aux entrées utilisateur, la gestion des erreurs, et l'intégration avec les services.
 - **Lien vers le code des tests en question** :
-  - [export_firebase.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/export_firebase.logic.spec.ts)
-  - [machine-a-sous.component.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/machine-a-sous.component.spec.ts)
-  - [machine-a-sous.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/machine-a-sous.logic.spec.ts)
+  - [export_firebase.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/export_firebase.logic.spec.ts)
+  - [machine-a-sous.component.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/machine-a-sous.component.spec.ts)
+  - [machine-a-sous.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/machine-a-sous.logic.spec.ts)
   - [new_game.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/new_game.test.js)
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
