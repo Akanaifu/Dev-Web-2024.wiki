@@ -19,8 +19,4 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 
-Benjamin Arens : https://github.com/Akanaifu/Dev-Web-2024/issues/6
-
-Nathan Lemaire : https://youtu.be/S6KuKxe6Fjg
-
-Alexis Demarcq : https://youtu.be/NMLrlxGCg70
+voir dossier vidéo perso sur teams
