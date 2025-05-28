@@ -28,28 +28,7 @@ INDIVIDUEL
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-Les tests unitaires ont été réalisés principalement avec **Jest** pour le backend (Node.js/Express) et le frontend (Angular). Ils couvrent la logique métier, les services, et les composants critiques de la machine à sous.
 
-- **Outil de test** : Jest (avec Supertest pour les routes backend)
-- **Nombre de tests** : 8 pour la logique de gain, 7 pour la conversion de timestamp, et de nombreux tests pour les composants Angular (voir liens ci-dessous)
-- **Code coverage** : 95% sur la logique de la machine à sous (calcul des gains, gestion des parties, interactions Firebase)
-- **Méthodologie pour le choix des valeurs d'input** :
-  - Identification des cas nominaux, limites, erreurs et cas inattendus.
-  - Construction de tableaux input/output pour garantir la couverture de toutes les branches de la logique.
-  - Simulation des interactions avec la base de données et Firebase via des mocks.
-- **Tableaux input/output utilisés pour construire les tests** :
-
-| Input               | Résultat attendu | Description du cas testé       |
-| ------------------- | ---------------- | ------------------------------ |
-| valeur valide       | résultat correct | Cas nominal                    |
-| valeur limite basse | erreur attendue  | Cas limite inférieur           |
-| valeur limite haute | erreur attendue  | Cas limite supérieur           |
-| valeur nulle        | erreur attendue  | Cas d'entrée manquante         |
-| type incorrect      | erreur attendue  | Cas d'entrée de type inattendu |
-
-- **Couverture des tests concernés** :
-  - Toutes les branches de la fonction de calcul de gain sont testées (jackpot, triple, suite, sandwich, tous pairs/impairs, présence de 7, statut "lose", etc.).
-  - Les tests frontend vérifient la réaction des composants aux entrées utilisateur, la gestion des erreurs, et l'intégration avec les services.
 - **Lien vers le code des tests en question** :
   - [export_firebase.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/export_firebase.logic.spec.ts)
   - [machine-a-sous.component.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/app/pages/machine-a-sous/machine-a-sous.component.spec.ts)
