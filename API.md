@@ -496,3 +496,44 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
     "message": "Solde mis à jour avec succès"
   }
   ```
+
+### 8. Gestion des avatars (`/avatar`)
+
+#### Uploader ou mettre à jour l’avatar d’un utilisateur
+
+- **Méthode** : `POST`
+- **Endpoint** : `/avatar/upload-avatar`
+- **Description** : Permet à un utilisateur d’uploader ou de mettre à jour son avatar. L’image est redimensionnée (128x128), scannée (antivirus) et enregistrée côté serveur.
+- **Paramètres requis (form-data)** :
+  - `avatar` : Fichier image (PNG/JPG)
+  - `userId` : ID de l’utilisateur
+
+- **Exemple de requête (avec curl)** :
+  ```bash
+  curl -X POST http://localhost:3000/avatar/upload-avatar \
+    -F "avatar=@/chemin/vers/mon-avatar.png" \
+    -F "userId=1"
+
+
+- **Exemple de réponse** : 
+
+  ```json
+  {
+    "message": "Avatar uploaded and updated successfully"
+  }
+  ```
+
+#### Récupérer l’avatar d’un utilisateur
+
+- **Méthode** : `GET`
+- **Endpoint** : `/avatar/:id`
+- **Description** : Récupère l’avatar de l’utilisateur correspondant à l’ID. Si aucun avatar n’existe, retourne un avatar par défaut.
+
+- **Exemple de requête** :
+  ```bash
+  curl -X GET http://localhost:3000/avatar/1 --output avatar.png
+
+- **Exemple de réponse** : 
+  
+  image par défaut :   
+  ![default](https://github.com/user-attachments/assets/b95ccab7-d1f9-4121-af1f-595d8436b338)
