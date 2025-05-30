@@ -241,3 +241,258 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
   - `joueurId` : ID utilisateur
   - `solde` : Montant misé
   - `gain` : Gain
+---
+
+### **6. Jeu de Roulette (`/roulette-net`)**
+
+#### **Récupérer la configuration du plateau de roulette**
+
+- **Méthode** : `GET`
+- **Endpoint** : `/roulette-net-prepareBettingBoard/betting-board`
+- **Description** : Retourne la configuration complète du plateau de roulette avec tous les types de mises possibles et leurs cotes respectives.
+- **Paramètres requis** : Aucun
+- **Exemple de requête** :
+  ```bash
+  curl -X GET http://localhost:3000/roulette-net-prepareBettingBoard/betting-board \
+    -H "Content-Type: application/json"
+  ```
+- **Exemple de réponse** :
+  ```json
+  {
+    "outsideBets": [
+      {
+        "label": "1 à 18",
+        "numbers": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+        "type": "outside_low",
+        "odds": 2
+      },
+      {
+        "label": "19 à 36",
+        "numbers": [19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36],
+        "type": "outside_high",
+        "odds": 2
+      }
+    ],
+    "numberBoardRows": [
+      [
+        {"label": "1", "numbers": [1], "type": "inside_whole", "odds": 36},
+        {"label": "2", "numbers": [2], "type": "inside_whole", "odds": 36},
+        {"label": "3", "numbers": [3], "type": "inside_whole", "odds": 36}
+      ]
+      // ... autres lignes
+    ],
+    "zeroCell": {"label": "0", "numbers": [0], "type": "zero", "odds": 36},
+    "columnBets": [
+      {
+        "label": "2 à 1",
+        "numbers": [3,6,9,12,15,18,21,24,27,30,33,36],
+        "type": "outside_column",
+        "odds": 3
+      }
+      // ... autres colonnes
+    ],
+    "dozenBets": [
+      {
+        "label": "1 à 12",
+        "numbers": [1,2,3,4,5,6,7,8,9,10,11,12],
+        "type": "outside_dozen",
+        "odds": 3
+      }
+      // ... autres douzaines
+    ],
+    "evenOddRedBlack": [
+      {
+        "label": "EVEN",
+        "numbers": [2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36],
+        "type": "outside_oerb",
+        "odds": 2
+      },
+      {
+        "label": "RED",
+        "numbers": [1,3,5,7,9,12,14,16,18,19,21,23,25,27,30,32,34,36],
+        "type": "outside_oerb",
+        "odds": 2
+      }
+      // ... autres chances simples
+    ],
+    "splitBets": [
+      {
+        "label": "1-2",
+        "numbers": [1,2],
+        "type": "split",
+        "odds": 18
+      }
+      // ... autres splits
+    ],
+    "cornerBets": [
+      {
+        "label": "1,2,4,5",
+        "numbers": [1,2,4,5],
+        "type": "corner",
+        "odds": 9
+      }
+      // ... autres carrés
+    ],
+    "streetBets": [
+      {
+        "label": "1,2,3",
+        "numbers": [1,2,3],
+        "type": "street",
+        "odds": 12
+      }
+      // ... autres transversales
+    ],
+    "doubleStreetBets": [
+      {
+        "label": "1,2,3,4,5,6",
+        "numbers": [1,2,3,4,5,6],
+        "type": "double_street",
+        "odds": 6
+      }
+      // ... autres sixains
+    ]
+  }
+  ```
+
+#### **Lancer la roulette**
+
+- **Méthode** : `POST`
+- **Endpoint** : `/roulette-net/spin`
+- **Description** : Génère un numéro aléatoire de roulette (0-36) et détermine sa couleur selon les règles de la roulette européenne.
+- **Paramètres requis** : Aucun
+- **Exemple de requête** :
+  ```bash
+  curl -X POST http://localhost:3000/roulette-net/spin \
+    -H "Content-Type: application/json"
+  ```
+- **Exemple de réponse** :
+  ```json
+  {
+    "number": 17,
+    "color": "black"
+  }
+  ```
+
+#### **Calculer les gains d'un spin**
+
+- **Méthode** : `POST`
+- **Endpoint** : `/roulette-net/win`
+- **Description** : Calcule les gains ou pertes basés sur le numéro gagnant et les mises placées. Met à jour automatiquement le solde en base de données et les statistiques.
+- **Paramètres requis** :
+  - `winningSpin` : Numéro gagnant (0-36)
+  - `bets` : Tableau des mises placées
+  - `solde` : Solde actuel du frontend (utilisé pour vérification)
+  - `userId` : ID de l'utilisateur
+
+#### **Structure d'une mise (bet object)** :
+```json
+{
+  "numbers": "17,18,20,21", // Numéros couverts par la mise
+  "amt": 10,                // Montant misé
+  "odds": 8.5,             // Cote de la mise
+  "label": "Carré",        // Label optionnel pour les mises spéciales
+  "type": "inside_corner"  // Type de mise
+}
+```
+
+#### **Types de mises supportées** :
+- **Mises intérieures** : Plein (36:1), Cheval (17:1), Transversale (11:1), Carré (8:1), Sizain (5:1)
+- **Mises extérieures** : Rouge/Noir (1:1), Pair/Impair (1:1), 1-18/19-36 (1:1), Douzaines (2:1), Colonnes (2:1)
+
+- **Exemple de requête** :
+  ```bash
+  curl -X POST http://localhost:3000/roulette-net/win \
+    -H "Content-Type: application/json" \
+    -d '{
+      "winningSpin": 17,
+      "userId": 1,
+      "solde": 100,
+      "bets": [
+        {
+          "numbers": "17",
+          "amt": 10,
+          "odds": 36,
+          "label": "Plein 17",
+          "type": "inside_straight"
+        },
+        {
+          "numbers": "1,3,5,7,9,12,14,16,18,19,21,23,25,27,30,32,34,36",
+          "amt": 5,
+          "odds": 2,
+          "label": "RED",
+          "type": "outside_color"
+        }
+      ]
+    }'
+  ```
+
+- **Exemple de réponse** :
+  ```json
+  {
+    "winValue": 355,     // Total des gains bruts
+    "payout": 340,       // Gain net (gains - pertes)
+    "newsolde": 440,     // Nouveau solde après application
+    "betTotal": 15       // Total des mises placées
+  }
+  ```
+
+#### **Test de mise à jour du solde**
+
+- **Méthode** : `POST`
+- **Endpoint** : `/roulette-net/test-update`
+- **Description** : Endpoint de diagnostic pour tester directement les mises à jour de solde sans la complexité du jeu de roulette.
+- **Paramètres requis** :
+  - `userId` : ID de l'utilisateur
+  - `newSolde` : Nouveau montant du solde
+
+- **Exemple de requête** :
+  ```bash
+  curl -X POST http://localhost:3000/roulette-net/test-update \
+    -H "Content-Type: application/json" \
+    -d '{
+      "userId": 1,
+      "newSolde": 200
+    }'
+  ```
+
+- **Exemple de réponse** :
+  ```json
+  {
+    "success": true,
+    "soldeBefore": 150,
+    "soldeExpected": 200,
+    "soldeFinal": 200,
+    "status": "OK"
+  }
+  ```
+
+---
+
+### **7. Mise à jour du solde (`/update_solde`)**
+
+#### **Mettre à jour le solde utilisateur**
+
+- **Méthode** : `POST`
+- **Endpoint** : `/update_solde/update`
+- **Description** : Met à jour le solde d'un utilisateur de manière sécurisée avec authentification par token.
+- **Authentification** : Token JWT requis
+- **Paramètres requis** :
+  - `newSolde` : Nouveau montant du solde
+
+- **Exemple de requête** :
+  ```bash
+  curl -X POST http://localhost:3000/update_solde/update \
+    -H "Content-Type: application/json" \
+    -H "Authorization: Bearer YOUR_JWT_TOKEN" \
+    -d '{
+      "newSolde": 150.50
+    }'
+  ```
+
+- **Exemple de réponse** :
+  ```json
+  {
+    "success": true,
+    "message": "Solde mis à jour avec succès"
+  }
+  ```
