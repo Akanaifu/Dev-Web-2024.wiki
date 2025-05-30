@@ -11,16 +11,16 @@
 
 ## 1. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
-
-## 2. Choix du serveur d'hébergement
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
-## 3. Technique de déploiement
+nous avons utiliser le vps de ovh d'un membre du groupe qui est payer par l'ecole  . nous avons utiliser un domain sur ovh ephec-casino.cloud pour accéder au site . 
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
-
-## 4. Automatisation (CI/CD)
+## 2. Technique de déploiement
 
 
+[Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
+
+![[Pasted image 20250531001007.png]]
+voici un schéma de notre projet qui représente les containers de notre projet nous avons donc un fichier docker compose qui va utiliser un fichier configuartion nginx des fichier dockerfile dans frontend & backend et le certificat let's encrypt.
+## 3. Automatisation (CI/CD)
