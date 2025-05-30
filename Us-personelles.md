@@ -55,7 +55,7 @@ US SC02 - Consultation des bénéfices et pertes
 
 #### Description : pour se faire je vais utiliser un logiciel déjà pré crée: [lien vers le github comet-server](https://github.com/CppComet/comet-server)
 
-### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=103181643&issue=Akanaifu%7CDev-Web-2024%7C10)
+### US personnelle d'Arthur : [SC03](https://github.com/users/Akanaifu/projects/4/views/1?pane=issue&itemId=103181643&issue=Akanaifu%7CDev-Web-2024%7C10) plus [G03](https://github.com/Akanaifu/Dev-Web-2024/issues/27)
 
 #### Titre :
 
