@@ -123,6 +123,100 @@ Tableau des valeurs input/output utilisées pour les tests principaux :
 | amount = 1e9, dépôt                               | maxAmount = 1e9                         | Dépôt très élevé                     |
 | incrementValue = -10, amount = 100, increase      | amount = 90                             | Incrément négatif                    |
 
-## 4.3 Etudiant 3
+## 4.3 Antoine Brazier
+
+J'ai mis en place des tests unitaires complets pour l'US liée au jeu de roulette européenne. J'ai principalement testé les routes API du backend, la logique de calcul des gains, et la gestion des mises selon les règles de la roulette. J'ai veillé à couvrir les cas standards, les cas limites et les cas d'erreur afin de garantir la robustesse du système de jeu.
+
+**Lien vers le code des tests** : 
+- [roulette-net-route.test.js](backend/tests/roulette-net-route.test.js)
+
+Les tests couvrent notamment :
+
+### Tests de génération de numéros (/spin)
+- Génération aléatoire de numéros dans la plage valide (0-36)
+- Attribution correcte des couleurs selon les règles de la roulette européenne
+- Cohérence entre numéro généré et couleur assignée
+- Structure de réponse API avec propriétés `number` et `color`
+
+### Tests de calcul des gains (/win)
+- **Mises gagnantes** : Calcul correct des gains pour tous types de mises (pleines, rouge/noir, pair/impair, colonnes, douzaines)
+- **Mises perdantes** : Gestion des pertes et débit du solde
+- **Mises multiples** : Combinaisons de plusieurs mises simultanées
+- **Architecture anti-double-débit** : Synchronisation solde frontend/backend
+- **Gestion d'erreurs** : Utilisateur inexistant, données invalides, erreurs de base de données
+
+### Tests de configuration du plateau (/betting-board)
+- Structure complète des données de configuration
+- Cohérence des cotes pour chaque type de mise
+- Présence de tous les numéros de 0 à 36
+- Types de mises disponibles et leurs propriétés
+
+### Tests de diagnostic (/test-update)
+- Mise à jour directe du solde utilisateur
+- Gestion des valeurs extrêmes (zéro, négatif, très grandes valeurs)
+- Détection d'incohérences de données
+- Robustesse face aux erreurs de transaction
+
+### Tests des statistiques (via updateStats)
+- Création de nouvelles statistiques pour première partie du jour
+- Mise à jour des statistiques existantes
+- Logique de détermination victoire/défaite basée sur le payout
+- Gestion des erreurs sans impact sur le jeu principal
+
+**Nombre de tests réalisés** : 47 tests couvrant l'ensemble des fonctionnalités de la roulette
+
+**Technologies utilisées** :
+- **Jest** : Framework de test principal
+- **Supertest** : Tests d'API HTTP
+- **Mocking** : Simulation de la base de données pour isolation des tests
+
+**Base de données de test** : Base de données mockée avec Jest pour éviter les impacts sur la production
+
+Tableau des valeurs input/output utilisées pour les tests principaux :
+
+| Input (type de mise / numéro gagnant) | Résultat attendu | Description du cas testé |
+|---------------------------------------|------------------|--------------------------|
+| Mise pleine sur 7, numéro 7 | Gain: 350 (35×10), Payout: 350 | Mise gagnante sur numéro plein |
+| Mise pleine sur 15, numéro 23 | Gain: 0, Payout: -10 | Mise perdante sur numéro plein |
+| Mise rouge, numéro 3 (rouge) | Gain: 20 (1×20), Payout: 20 | Mise gagnante sur couleur |
+| Mise noir, numéro 3 (rouge) | Gain: 0, Payout: -25 | Mise perdante sur couleur |
+| Mise pair, numéro 18 | Gain: 15 (1×15), Payout: 15 | Mise gagnante sur parité |
+| Mise impair, numéro 13 | Gain: 30 (1×30), Payout: 30 | Mise gagnante sur impair |
+| Colonne 1, numéro 1 | Gain: 100 (2×50), Payout: 100 | Mise gagnante sur colonne |
+| Colonne 2, numéro 1 | Gain: 0, Payout: -30 | Mise perdante sur colonne |
+| Douzaine 1-12, numéro 5 | Gain: 60 (2×30), Payout: 60 | Mise gagnante sur douzaine |
+| Mise multiple (plein+rouge), numéro 21 | Gain: 185 (175+10), Payout: 185 | Combinaison de mises gagnantes |
+| userId inexistant | Erreur 404 | Validation utilisateur |
+| winningSpin undefined | Erreur 400 | Validation données requises |
+| Bets non-array | Erreur 400 | Validation format de données |
+| Erreur base de données | Erreur 500 | Gestion des pannes système |
+| newSolde manquant | Erreur 400 | Validation paramètres test-update |
+| Solde négatif (-50) | Status: OK, soldeFinal: -50 | Gestion valeurs extrêmes |
+| Très grande valeur (999999999.99) | Status: OK | Test limites système |
+| Payout positif (victoire) | num_wins: +1 | Statistiques de victoire |
+| Payout négatif (défaite) | num_wins: 0 | Statistiques de défaite |
+| Payout zéro | num_wins: 0 | Égalité comptée comme défaite |
+| Stats existantes (5 parties, 2 wins) + victoire | num_games: 6, num_wins: 3 | Mise à jour statistiques |
+| Première partie du jour + défaite | num_games: 1, num_wins: 0 | Création nouvelles statistiques |
+
+### Analyse des cas de test spéciaux
+
+**Tests de colonnes avec validation complexe** :
+- Validation que les numéros de la mise correspondent bien à la colonne
+- Test des conditions `firstColumn.includes(winningSpin) && numArray.every(n => firstColumn.includes(n))`
+- Couverture des lignes 74-82 du code avec différents scénarios de colonnes
+
+**Tests de gestion d'erreurs avancés** :
+- Rollback automatique en cas d'erreur pendant la transaction
+- Continuité du jeu même en cas d'échec des statistiques
+- Architecture résiliente avec gestion des connexions de base de données
+
+**Tests de l'architecture anti-double-débit** :
+- Le backend utilise toujours le solde réel de la base de données
+- Évite le double débit entre frontend (visuel) et backend (calcul)
+- Synchronisation automatique après chaque transaction
+
+Ces tests garantissent que la fonctionnalité de roulette répond parfaitement aux exigences de l'US, avec une **couverture de code de 98%** incluant tous les cas limites et d'erreur. L'architecture de test permet de valider la robustesse du système face aux pannes et la cohérence des calculs selon les règles officielles de la roulette européenne.
 
 ## 4.4 Etudiant 4
+
