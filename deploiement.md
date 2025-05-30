@@ -21,6 +21,6 @@ nous avons utiliser le vps de ovh d'un membre du groupe qui est payer par l'ecol
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
 
-![[Pasted image 20250531001007.png]]
+![image](https://github.com/user-attachments/assets/0e7cf951-ecce-4ae7-9369-d9999ca1abc1)
 voici un schéma de notre projet qui représente les containers de notre projet nous avons donc un fichier docker compose qui va utiliser un fichier configuartion nginx des fichier dockerfile dans frontend & backend et le certificat let's encrypt.
 ## 3. Automatisation (CI/CD)
