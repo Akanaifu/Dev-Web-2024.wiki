@@ -91,7 +91,36 @@ Tableau des valeurs input/output utilisées pour les tests principaux :
 
 Ces tests garantissent que la fonctionnalité répond bien aux exigences de l'US, avec une couverture de code de 95%.
 
-## 4.2 Etudiant 2
+## 4.2 Demarcq Alexis
+
+J'ai mis en place des tests unitaires pour l'US liée à la gestion du solde utilisateur (balance). J'ai principalement testé les méthodes du composant Angular `BalanceComponent`, qui gère les dépôts, retraits, incréments, décréments et la validation des montants. Les tests couvrent les cas standards, limites et d'erreur pour garantir la fiabilité des opérations sur le solde :
+
+- L'initialisation du composant et la récupération des informations utilisateur via le service.
+- Les méthodes d'incrémentation et de décrémentation du montant, avec gestion des bornes (pas de montant négatif).
+- Les dépôts et retraits, avec vérification des conditions (montant positif, utilisateur défini, dépassement du solde maximal).
+- L'affichage du modal en cas de tentative de retrait supérieur au solde disponible.
+- La gestion des erreurs provenant du service (ex : échec de la mise à jour du solde).
+- La mise à jour du montant via une saisie utilisateur, avec gestion des entrées invalides.
+- Les cas particuliers comme les dépôts très élevés ou les incréments négatifs.
+
+Nombre de tests réalisés : plus de 20 couvrant l'ensemble des méthodes publiques du composant et les scénarios principaux.
+
+Tableau des valeurs input/output utilisées pour les tests principaux :
+
+| Input (état initial / action)                     | Résultat attendu                        | Description du cas testé             |
+| ------------------------------------------------- | --------------------------------------- | ------------------------------------ |
+| amount = 20, increment = 10, increase             | amount = 30                             | Incrémentation standard              |
+| amount = 5, increment = 10, decrease              | amount = 0                              | Décrémentation sans passer sous zéro |
+| userId = null, dépôt                              | Avertissement console                   | Dépôt sans utilisateur               |
+| amount = 0, dépôt                                 | Avertissement console                   | Dépôt avec montant nul               |
+| userId = 1, amount = 100, dépôt                   | updateUserBalance appelé, maxAmount maj | Dépôt standard                       |
+| userId = 1, amount = 100, retrait, maxAmount = 50 | Modal overdraft affiché, amount ajusté  | Retrait supérieur au solde           |
+| userId = 1, amount = 50, retrait, maxAmount = 100 | Retrait effectué, solde mis à jour      | Retrait standard                     |
+| updateUserBalance échoue                          | Erreur console                          | Gestion d'une erreur du service      |
+| updateAmount('123.45')                            | amount = 123.45                         | Saisie utilisateur valide            |
+| updateAmount('abc')                               | amount = 0                              | Saisie utilisateur invalide          |
+| amount = 1e9, dépôt                               | maxAmount = 1e9                         | Dépôt très élevé                     |
+| incrementValue = -10, amount = 100, increase      | amount = 90                             | Incrément négatif                    |
 
 ## 4.3 Etudiant 3
 
