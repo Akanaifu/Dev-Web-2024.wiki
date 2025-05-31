@@ -22,7 +22,7 @@ Il s'agit d'un site de casino en ligne. Plusieurs jeux seront proposés aux util
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://ephec-casino.cloud/)
 
 ## Liens vers les outils
 
