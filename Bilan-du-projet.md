@@ -54,27 +54,27 @@ Il peut manquer des heures car nous n'avons pas tout de suite utiliser un gestio
 | Type de tâche  | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Brazier Antoine |
 | -------------- | -------------- | -------------- | ------------- | --------------- |
 | Formation      | xxh            |                |               | 5h04            |
-| Frontend       | 8h56           |                |               | 3h14            |
-| **Backend total** | **22h45**    |                |               | **36h08**       |
-| - Backend        | 2h49           |                |               | 19h32           |
-| - Backend DB     | 2h40           |                |               | 13h42           |
-| - Backend API    | xxh            |                |               | 2h54            |
+| Frontend       | 14h11          |                |               | 3h14            |
+| **Backend total** | **31h28**    |                |               | **36h08**       |
+| - Backend        | 4h45           |                |               | 19h32           |
+| - Backend DB     | 4h45           |                |               | 13h42           |
+| - Backend API    | 4h42           |                |               | 2h54            |
 | - Firebase       | 17h16          |                |               | 0h              |
-| Testing        | xxh            |                |               | 6h18            |
+| Testing        | 16h13          |                |               | 6h18            |
 | Gestion Git    | xxh            |                |               | 4h29            |
 | Problèmes      | xxh            |                |               | 13h30           |
 | Documentation  | xxh            |                |               | 5h24            |
-| **Sous-total US Perso** | **xxh** | **xxh**   |               | **74h07**       |
+| **Sous-total US Perso** | **61h52** | **xxh**   |               | **74h07**       |
 
 ### Hors US Perso
 
 | Type de tâche  | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Brazier Antoine |
 | -------------- | -------------- | -------------- | ------------- | --------------- |
 | Formation      | xxh            |                |               | 6h26            |
-| Frontend       | xxh            |                |               | 0h73            |
-| **Backend total** | **xxh**      | **xxh**        |               | **0h30**        |
-| - Backend        |  xxh             |                |               | xxh              |
-| - Backend DB     |  xxh             |                |               | 0h30            |
+| Frontend       | 8h56           |                |               | 1h13            |
+| **Backend total** | **5h29**     | **xxh**        |               | **0h30**        |
+| - Backend        | 2h49           |                |               | xxh              |
+| - Backend DB     | 2h40           |                |               | 0h30            |
 | - Backend API    | xxh            | xxh            |               | xxh              |
 | - Firebase       | xxh            | xxh            |               | 0h              |
 | Testing        | xxh            |                |               | 0h              |
@@ -85,11 +85,12 @@ Il peut manquer des heures car nous n'avons pas tout de suite utiliser un gestio
 | Maquette       | 1h20           |                |               | 2h              |
 | Autre implémentation | xxh      |                |               | 2h55            |
 | Documentation  | 14h01          |                |               | 0h56            |
-| **Sous-total Hors US Perso** | **xxh** | **xxh** |               | **29h20**       |
+| Aide  | 1h41          |                |               |xxh           |
+| **Sous-total Hors US Perso** | **43h27** | **xxh** |               | **30h07**       |
 
 ### Total Général
 
-| **Total**      | **92:21:44**   | **xxxh**       |               | **103h27**      |
+| **Total**      | **105h19**     | **xxxh**       |               | **104h14**      |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous? ]_
 
