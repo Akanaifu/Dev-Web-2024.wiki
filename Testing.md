@@ -35,6 +35,7 @@ INDIVIDUEL
   - [machine-a-sous.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/machine-a-sous.logic.spec.ts)
   - [new_game.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/new_game.test.js)
   - [balance.component.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/balance.component.spec.ts)
+  - [gain.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/gain.test.js)
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
@@ -122,6 +123,8 @@ Tableau des valeurs input/output utilisées pour les tests principaux :
 | updateAmount('abc')                               | amount = 0                              | Saisie utilisateur invalide          |
 | amount = 1e9, dépôt                               | maxAmount = 1e9                         | Dépôt très élevé                     |
 | incrementValue = -10, amount = 100, increase      | amount = 90                             | Incrément négatif                    |
+
+
 
 ## 4.3 Antoine Brazier
 
@@ -219,4 +222,22 @@ Tableau des valeurs input/output utilisées pour les tests principaux :
 Ces tests garantissent que la fonctionnalité de roulette répond parfaitement aux exigences de l'US, avec une **couverture de code de 98%** incluant tous les cas limites et d'erreur. L'architecture de test permet de valider la robustesse du système face aux pannes et la cohérence des calculs selon les règles officielles de la roulette européenne.
 
 ## 4.4 Etudiant 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
