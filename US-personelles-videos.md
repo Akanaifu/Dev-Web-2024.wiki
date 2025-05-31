@@ -19,5 +19,4 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 
-voir dossier vidéo perso sur teams
-https://teams.microsoft.com/l/channel/19%3A67b47abec03b40f19f03a31fffd2b4f0%40thread.tacv2/L06-Casino?groupId=2b28ae99-ba36-47de-8b44-8af308a53abf&tenantId=21936fc0-be19-4e1b-ad89-4def5c23b4cb&ngc=true
+[voir dossier vidéo perso sur teams](https://teams.microsoft.com/l/channel/19%3A67b47abec03b40f19f03a31fffd2b4f0%40thread.tacv2/L06-Casino?groupId=2b28ae99-ba36-47de-8b44-8af308a53abf&tenantId=21936fc0-be19-4e1b-ad89-4def5c23b4cb&ngc=true)
