@@ -35,7 +35,7 @@ INDIVIDUEL
   - [machine-a-sous.logic.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/machine-a-sous.logic.spec.ts)
   - [new_game.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/new_game.test.js)
   - [balance.component.spec.ts](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/balance.component.spec.ts)
-  - [gain.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/frontend/src/test/gain.test.js)
+  - [gain.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/gain.test.js)
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
