@@ -212,6 +212,63 @@ L'API du projet a été conçue en respectant les principes REST pour garantir u
 
 ---
 
+### **Récupérer les paris d’un utilisateur avec les gains calculés**
+- **Méthode** : GET
+- **Endpoint** : /stats/bets/:userId
+- **Description** : Renvoie la liste des paris effectués par un utilisateur, avec calcul des gains pour chaque pari. La date de création du compte utilisateur est incluse séparément.
+
+**Exemple de réponse** :
+
+```json
+[
+  {
+    "bets": [
+      {
+        "amount": 10,
+        "bet_status": "win",
+        "combinaison": "[7,7,7]",
+        "timestamp": "2025-05-30T10:00:00.000Z",
+        "gain": 990
+      },
+      {
+        "amount": 5,
+        "bet_status": "lose",
+        "combinaison": "[2,3,4]",
+        "timestamp": "2025-05-30T10:05:00.000Z",
+        "gain": -5
+      }
+    ],
+    "created_at": "2025-05-25T14:22:16.000Z"
+  }
+]
+```
+### **Mettre à jour les statistiques roulette d’un utilisateur**
+- **Méthode** : POST
+- **Endpoint** : /stats/update-roulette-stats
+- **Description** : Met à jour les statistiques de roulette pour l’utilisateur du jour en cours (si une ligne existe, elle est mise à jour ; sinon, elle est créée). Le résultat dépend du payout.
+
+**Exemple de requête** :
+
+```json
+
+{
+  "userId": 1,
+  "payout": 100,
+  "betTotal": 20
+}
+```
+**Exemple de réponse** :
+
+```json
+
+{
+  "success": true,
+  "message": "Statistiques mises à jour avec succès",
+  "game_played": 1,
+  "game_won": 1,
+  "payout": 100
+}
+```
 ### **4. Machine à sous et parties (`/new_game`)**
 
 #### **Ajouter une nouvelle partie (slot)**
