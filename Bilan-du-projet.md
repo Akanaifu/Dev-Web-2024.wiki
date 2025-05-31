@@ -49,22 +49,47 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 Il peut manquer des heures car nous n'avons pas tout de suite utiliser un gestionnaire de temps.
 
+### US Perso
+
 | Type de tâche  | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Brazier Antoine |
 | -------------- | -------------- | -------------- | ------------- | --------------- |
-| Formation      | xxh            |                |               |                 |
-| Analyse US     | xxh            |                |               |                 |
-| Réunion        | xxh            |                |               |                 |
-| Backend        | 2h49           |                |               |                 |
-| Backend DB     | 2h40           |                |               |                 |
-| Backend API    | ...            | ...            |               |                 |
-| Firebase       | 17h16          | ...            |               |                 |
-| Frontend       | 8h56           |                |               |                 |
-| US Perso       | 28h23          |                |               |                 |
-| Rédaction wiki | 14h01          |                |               |                 |
-| maquette       | 1h20           |                |               |                 |
-| aide           | 1h41           |                |               |                 |
-| testing        | 16h13          |                |               |                 |
-| **Total**      | **92:21:44**   | **xxxh**       |               |                 |
+| Formation      | xxh            |                |               | 5h04            |
+| Frontend       | 8h56           |                |               | 3h14            |
+| **Backend total** | **22h45**    |                |               | **36h08**       |
+| - Backend        | 2h49           |                |               | 19h32           |
+| - Backend DB     | 2h40           |                |               | 13h42           |
+| - Backend API    | xxh            |                |               | 2h54            |
+| - Firebase       | 17h16          |                |               | 0h              |
+| Testing        | xxh            |                |               | 6h18            |
+| Gestion Git    | xxh            |                |               | 4h29            |
+| Problèmes      | xxh            |                |               | 13h30           |
+| Documentation  | xxh            |                |               | 5h24            |
+| **Sous-total US Perso** | **xxh** | **xxh**   |               | **74h07**       |
+
+### Hors US Perso
+
+| Type de tâche  | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Brazier Antoine |
+| -------------- | -------------- | -------------- | ------------- | --------------- |
+| Formation      | xxh            |                |               | 6h26            |
+| Frontend       | xxh            |                |               | 0h73            |
+| **Backend total** | **xxh**      | **xxh**        |               | **0h30**        |
+| - Backend        |  xxh             |                |               | xxh              |
+| - Backend DB     |  xxh             |                |               | 0h30            |
+| - Backend API    | xxh            | xxh            |               | xxh              |
+| - Firebase       | xxh            | xxh            |               | 0h              |
+| Testing        | xxh            |                |               | 0h              |
+| Gestion Git    | xxh            |                |               | 3h27            |
+| Problèmes      | xxh            |                |               | 2h00            |
+| Analyse US     | xxh            |                |               | 0h              |
+| Réunion        | 12h            | 12h            | 12h           | 12h             |
+| Maquette       | 1h20           |                |               | 2h              |
+| Autre implémentation | xxh      |                |               | 2h55            |
+| Documentation  | 14h01          |                |               | 0h56            |
+| **Sous-total Hors US Perso** | **xxh** | **xxh** |               | **29h20**       |
+
+### Total Général
+
+| **Total**      | **92:21:44**   | **xxxh**       |               | **103h27**      |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous? ]_
 
