@@ -56,25 +56,25 @@ Il peut manquer des heures car nous n'avons pas tout de suite utiliser un gestio
 | Type de tâche  | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Arens Benjamin | Brazier Antoine |
 | -------------- | -------------- | -------------- | ------------- | -------------- | --------------- |
 | Formation      | xxh            | xxh            | xxh           | xxh            | 0h              |
-| Frontend       | 14h11          | xxh            | xxh           | xxh            | 30h09           |
-| **Backend total** | **31h28**    | **xxh**        | **xxh**       | **xxh**        | **31h58**       |
-| - Backend        | 4h45           | xxh            | xxh           | xxh            | 26h52           |
-| - Backend DB     | 4h45           | xxh            | xxh           | xxh            | 2h12            |
-| - Backend API    | 4h42           | xxh            | xxh           | xxh            | 2h53            |
-| - Firebase       | 17h16          | xxh            | xxh           | xxh            | 0h              |
-| Testing        | 16h13          | xxh            | xxh           | xxh            | 7h18            |
+| Frontend       | 14h11          | 14h            | xxh           | xxh            | 30h09           |
+| **Backend total** | **31h28**    | **8h**        | **xxh**       | **xxh**        | **31h58**       |
+| - Backend        | 4h45           | 2h            | xxh           | xxh            | 26h52           |
+| - Backend DB     | 4h45           | 2h            | xxh           | xxh            | 2h12            |
+| - Backend API    | 4h42           | 4h            | xxh           | xxh            | 2h53            |
+| - Firebase       | 17h16          | 0h            | xxh           | xxh            | 0h              |
+| Testing        | 16h13          | 2h            | xxh           | xxh            | 7h18            |
 | Gestion Git    | xxh            | xxh            | xxh           | xxh            | 1h40            |
 | Problèmes      | xxh            | xxh            | xxh           | xxh            | 24h31           |
 | Documentation  | xxh            | xxh            | xxh           | xxh            | 6h29            |
-| **Sous-total US Perso** | **61h52** | **xxh**   | **xxh**       | **xxh**        | **103h18**      |
+| **Sous-total US Perso** | **61h52** | **23h59**   | **xxh**       | **xxh**        | **103h18**      |
 
 ### Hors US Perso
 
 | Type de tâche  | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Arens Benjamin | Brazier Antoine |
 | -------------- | -------------- | -------------- | ------------- | -------------- | --------------- |
 | Formation      | xxh            | xxh            | xxh           | xxh            | 10h08           |
-| Frontend       | 8h56           | xxh            | xxh           | xxh            | 1h10            |
-| **Backend total** | **5h29**     | **xxh**        | **xxh**       | **xxh**        | **1h10**        |
+| Frontend       | 8h56           | 30h            | xxh           | xxh            | 1h10            |
+| **Backend total** | **5h29**     | **24h**        | **xxh**       | **xxh**        | **1h10**        |
 | - Backend        | 2h49           | xxh            | xxh           | xxh            | 1h10            |
 | - Backend DB     | 2h40           | xxh            | xxh           | xxh            | 0h              |
 | - Backend API    | xxh            | xxh            | xxh           | xxh            | 0h              |
@@ -82,17 +82,17 @@ Il peut manquer des heures car nous n'avons pas tout de suite utiliser un gestio
 | Testing        | xxh            | xxh            | xxh           | xxh            | 0h              |
 | Gestion Git    | xxh            | xxh            | xxh           | xxh            | 4h21            |
 | Problèmes      | xxh            | xxh            | xxh           | xxh            | 2h00            |
-| Analyse US     | xxh            | xxh            | xxh           | xxh            | 0h              |
+| Analyse US     | xxh            | 1h            | xxh           | xxh            | 0h              |
 | Réunion        | 12h            | 12h             | 12h           | 12h            | 12h             |
-| Maquette       | 1h20           | xxh            | xxh           | xxh            | 0h              |
+| Maquette       | 1h20           | 0h30            | xxh           | xxh            | 0h              |
 | Autre implémentation | xxh      | xxh            | xxh           | xxh            | 0h              |
-| Documentation  | 14h01          | xxh            | xxh           | xxh            | 1h23            |
+| Documentation  | 14h01          | 1h51            | xxh           | xxh            | 1h23            |
 | Aide  | 1h41          | xxh            | xxh           | xxh            | 0h              |
-| **Sous-total Hors US Perso** | **43h27** | **xxh** | **xxh**       | **xxh**        | **32h14**       |
+| **Sous-total Hors US Perso** | **43h27** | **54h12** | **xxh**       | **xxh**        | **32h14**       |
 
 ### Total Général
 
-| **Total**      | **105h19**     | **xxxh**       | **xxxh**      | **xxxh**       | **135h32**      |
+| **Total**      | **105h19**     | **78h11**       | **xxxh**      | **xxxh**       | **135h32**      |
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous? ]_
 
 # Bilans individuels
