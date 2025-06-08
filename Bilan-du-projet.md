@@ -103,8 +103,8 @@ Notre coach nous a proposé d'utiliser _Clockify_ après 2/3 semaines. Il peut m
 | **Sous-total Hors US Perso** | **43h27**      | **54h12**      | **xxh**       | **xxh**        | **32h14**       |
 
 ### Total Général
-| Nom  | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Arens Benjamin | Brazier Antoine |
-
+| Nom       | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Arens Benjamin | Brazier Antoine |
+| ----------------------- | -------------- | -------------- | ------------- | -------------- | --------------- |
 | **Total** | **105h19** | **78h11** | **xxxh** | **xxxh** | **135h32** |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous? ]_
