@@ -22,7 +22,7 @@
 
 - **EPIC-1 - Menteur** : Faire une partie de menteur à 2 ou plus
 
-- **EPIC-2 - Machine à sous** : Lancer une partie et récupér sa mise \* un multiplicateur dépendant de la combinaison obtenue
+- **EPIC-2 - Machine à sous** : Lancer une partie et récupérer sa mise \* un multiplicateur dépendant de la combinaison obtenue
 
 - **EPIC-3 - Gestion de compte** : Permet la gestion de compte utilisateur:
 
@@ -39,6 +39,8 @@
 - **EPIC-7 - Frontend** : Naviguer au dans le site web
 
 - **EPIC-8 - Chat** : systeme de communication en temps réel
+
+- **EPIC-9 - Roulette** : Lancer une partie et récupérer sa mise selon le résultat
 
 # 3. User Stories
 
