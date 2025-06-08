@@ -131,7 +131,9 @@ Tableau des valeurs input/output utilisées pour les tests principaux :
 J'ai mis en place des tests unitaires complets pour l'US liée au jeu de roulette européenne. J'ai principalement testé les routes API du backend, la logique de calcul des gains, et la gestion des mises selon les règles de la roulette. J'ai veillé à couvrir les cas standards, les cas limites et les cas d'erreur afin de garantir la robustesse du système de jeu.
 
 **Lien vers le code des tests** : 
-- [roulette-net-route.test.js](backend/tests/roulette-net-route.test.js)
+- [roulette-net-prepareBettingBoard.test.js] (https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/roulette-net-prepareBettingBoard.test.js)
+- [roulette-net-route.test.js] (https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/roulette-net-route.test.js)
+- [update_solde.test.js] (https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/update_solde.test.js)
 
 Les tests couvrent notamment :
 
