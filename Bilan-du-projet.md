@@ -42,6 +42,7 @@ Dans la machine a sous, il y a un petit détail qui peut être négligeable mais
 ## Arens Benjamin
 
 ## Brazier Antoine
+Rien en particulier
 
 # 3. Bilan de la Collaboration
 
