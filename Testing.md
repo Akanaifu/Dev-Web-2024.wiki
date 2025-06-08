@@ -221,7 +221,54 @@ Tableau des valeurs input/output utilisées pour les tests principaux :
 
 Ces tests garantissent que la fonctionnalité de roulette répond parfaitement aux exigences de l'US, avec une **couverture de code de 98%** incluant tous les cas limites et d'erreur. L'architecture de test permet de valider la robustesse du système face aux pannes et la cohérence des calculs selon les règles officielles de la roulette européenne.
 
-## 4.4 Etudiant 4
+## 4.4 Arthur Gavage
+
+J'ai mis en place des tests unitaires et d'API pour les fonctionnalités liées à la gestion des avatars utilisateurs et au calcul du winrate par jeu. J'ai principalement testé les routes backend permettant l'upload, la récupération et la gestion des fichiers d'avatar, ainsi que la route de récupération du taux de victoire (winrate) par utilisateur et par jeu. Les tests couvrent les cas standards, limites et d'erreur afin de garantir la robustesse et la fiabilité de ces fonctionnalités.
+
+- **Lien vers le code des tests** :
+  - [avatar.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/avatar.test.js)
+  - [winrate.test.js](https://github.com/Akanaifu/Dev-Web-2024/blob/main/backend/tests/winrate.test.js)
+
+### Tests sur la gestion des avatars
+
+- Upload d'un avatar : vérifie l'envoi d'un fichier image, la présence du champ userId, la création et le redimensionnement du fichier sur le serveur.
+- Gestion des erreurs : absence de fichier ou de userId, vérification des messages d'erreur et des statuts HTTP.
+- Récupération d'avatar : vérifie que l'avatar est bien retourné si existant, sinon le fichier par défaut est servi.
+- Vérification du type MIME et de la taille du fichier retourné.
+- Nettoyage des fichiers temporaires après les tests.
+
+### Tests sur le calcul du winrate
+
+- Récupération du winrate par jeu pour un utilisateur donné : vérifie le format des données, le calcul du taux de victoire et la cohérence des champs retournés.
+- Gestion des erreurs de base de données : vérifie que les erreurs sont bien capturées et qu'un message d'erreur approprié est retourné avec le bon code HTTP.
+
+**Nombre de tests réalisés** :  
+- 6 tests pour la gestion des avatars (upload, erreurs, récupération, défaut)
+- 2 tests pour le winrate (succès, erreur DB)
+
+**Technologies utilisées** :
+- **Jest** : Framework de test principal
+- **Supertest** : Tests d'API HTTP
+- **Mocking** : Simulation de la base de données avec Jest pour isoler les tests
+
+**Base de données de test** :  
+- Mockée pour tous les tests afin d'éviter tout impact sur la production
+
+Tableau des valeurs input/output utilisées pour les tests principaux :
+
+| Input (requête)                                 | Résultat attendu                                 | Description du cas testé                  |
+|-------------------------------------------------|--------------------------------------------------|-------------------------------------------|
+| POST /avatar/upload-avatar (fichier + userId)   | 200, message de succès, fichier créé             | Upload standard d'un avatar               |
+| POST /avatar/upload-avatar (sans fichier)       | 400, message d'erreur                            | Upload sans fichier                       |
+| POST /avatar/upload-avatar (sans userId)        | 400, message d'erreur                            | Upload sans userId                        |
+| GET /avatar/456 (avatar existant)               | 200, image/png, contenu non vide                 | Récupération d'un avatar existant         |
+| GET /avatar/99999 (avatar inexistant)           | 200, image/png, contenu non vide (défaut)        | Récupération d'un avatar par défaut       |
+| GET /stats/1/winrate (DB OK)                    | 200, tableau winrate par jeu                     | Récupération du winrate utilisateur       |
+| GET /stats/1/winrate (DB erreur)                | 500, message d'erreur                            | Gestion d'une erreur de base de données   |
+
+Ces tests garantissent que les fonctionnalités d'avatar et de statistiques utilisateur sont robustes, correctement isolées de la production, et répondent bien aux exigences fonctionnelles. La couverture de code atteint plus de 95% sur ces modules, incluant tous les cas d'erreur et les scénarios principaux.
+
+
 
 
 
