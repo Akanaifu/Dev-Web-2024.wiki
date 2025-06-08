@@ -1,39 +1,43 @@
-[Liste des ressources consultées/utilisées dans le cadre de ce projet.
+# Liste des ressources consultées/utilisées dans le cadre de ce projet
 
-#Bibliographie
+## Bibliographie
 
-Mettez au fur et à mesure tout ce qui vous est utile, en le classant au mieux : site, livre, vidéos, formations, forum, repo github, ...]
+Mettez au fur et à mesure tout ce qui vous est utile, en le classant au mieux : site, livre, vidéos, formations, forum, repo GitHub, ...
 
-- Chatgpt
+### Outils d'assistance
+- ChatGPT
 - Copilot
 - Gemini
 
-Si URL :
+---
 
-##Angular : 
+## Vidéos / Formations
 
-Auteur : SimpleTech par Sergio
+### Angular
 
-Titre = Angular 18 - Cours complet pour débutants 
+- **Auteur** : SimpleTech par Sergio  
+- **Titre** : *Angular 18 - Cours complet pour débutants*  
+- **Date de publication** : 19/08/2024  
+- **URL** : [https://www.youtube.com/watch?v=U71TQN68QGU](https://www.youtube.com/watch?v=U71TQN68QGU)  
+- **Date de consultation** : 18/02/2025  
 
-Date = 19/08/2024
+---
 
-URL=https://www.youtube.com/watch?v=U71TQN68QGU 
+## Repositories / Démonstrations en ligne
 
-Date de consultation = 18/02/2025
+### JavaScript (Roulette)
 
-##Javascript (roulette) : 
+- **Auteur** : ozboware  
+- **Titre** : *roulette*  
+- **Date de publication** : ?  
+- **URL** : [https://codepen.io/ozboware/pen/QWqEmgE](https://codepen.io/ozboware/pen/QWqEmgE)  
+- **Date de consultation** : 05/05/2025  
 
-Auteur : ozboware, titre = roulette 
+---
 
-date = ?
+## À compléter pour les documents publiés
 
-URL=https://codepen.io/ozboware/pen/QWqEmgE 
+> Format attendu :
+> - **Auteur**, *Titre*, **Date de publication**, Éditeur, Collection, #page
 
-Date de consultation = 05/05/2025
-
-- Auteur, titre, date de publication, URL, date de consultation
-
-Si document publié :
-
-- Auteur, titre, date de publication, éditeur, collection, #page
+*(Ajouter ici selon les futures ressources utilisées)*
