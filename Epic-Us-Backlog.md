@@ -339,3 +339,11 @@ Cet EPIC regroupe toutes les fonctionnalités liées au système de communicatio
 - **CHAT-2: En tant qu'utilisateur**, je veux pouvoir accéder à un salon de jeux.
 - **CHAT-3: En tant qu'utilisateur**, je veux voir le nombre de personnes présentes dans chaque salon.
 - **CHAT-4: En tant qu'utilisateur**, je veux pouvoir facilement naviguer entre les différents salons de discussion.
+
+## EPIC-9 - Roulette
+
+
+- **RO-01 En tant que** joueur, **il faut** que la balle tourne sur la roulette **afin de** connaître le numéro gagnant.
+- **RO-02 En tant que** joueur, **il faut** miser de l'argent **afin de** connaître le résultat.
+- **RO-03 En tant que** joueur, **il faut** le résultat soit mis à jour **afin de** connaitre son profit ou sa perte.
+- **RO-04 En tant que** joueur, **il faut** que la roulette et les différents emplacement soit disponible **afin de** miser.
