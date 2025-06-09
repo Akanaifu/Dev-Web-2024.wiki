@@ -29,7 +29,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global
 
-Comme éléments à mettre en avant, nous trouvons que le _Chat multy_ et la _machine à sous_ sont les deux points les plus complets.
+Comme éléments à mettre en avant, nous trouvons que le _Chat multi_ et la _machine à sous_ sont les deux points les plus complets.
 
 ## Lemaire Nathan
 
@@ -114,4 +114,4 @@ _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comm
 
 _[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
 
-Feedback fait dans le formulaire envoyé par Mr. Vondermael.
+Feedback fait dans le formulaire envoyé par Mr. Van Dormael.
