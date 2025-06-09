@@ -37,6 +37,8 @@ Dans la machine a sous, il y a un petit détail qui peut être négligeable mais
 
 ## Demarcq Alexis
 
+L'expérience dynamique est un bon point pour l'utilisateur, l’affichage des résultats et des gains est interactif et réactif, avec une gestion visuelle des combinaisons gagnantes et des animations. Je trouve que ça fait un petit plus sympa à dire.
+
 ## Gavage Arthur
 
 ## Arens Benjamin
