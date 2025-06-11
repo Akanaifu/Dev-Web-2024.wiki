@@ -41,9 +41,12 @@ L'expérience dynamique est un bon point pour l'utilisateur, l’affichage des r
 
 ## Gavage Arthur
 
+La partie reliant le projet d'électronique et celui-ci.
+
 ## Arens Benjamin
 
 ## Brazier Antoine
+
 Rien en particulier
 
 # 3. Bilan de la Collaboration
@@ -71,24 +74,24 @@ Notre coach nous a proposé d'utiliser _Clockify_ après 2/3 semaines. Il peut m
 | Type de tâche           | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Arens Benjamin | Brazier Antoine |
 | ----------------------- | -------------- | -------------- | ------------- | -------------- | --------------- |
 | Formation               | xxh            | xxh            | xxh           | xxh            | 0h              |
-| Frontend                | 14h11          | 14h            | xxh           | xxh            | 30h09           |
-| **Backend total**       | **31h28**      | **8h**         | **xxh**       | **xxh**        | **31h58**       |
-| - Backend               | 4h45           | 2h             | xxh           | xxh            | 26h52           |
-| - Backend DB            | 4h45           | 2h             | xxh           | xxh            | 2h12            |
-| - Backend API           | 4h42           | 4h             | xxh           | xxh            | 2h53            |
-| - Firebase              | 17h16          | 0h             | xxh           | xxh            | 0h              |
-| Testing                 | 16h13          | 2h             | xxh           | xxh            | 7h18            |
-| Gestion Git             | xxh            | xxh            | xxh           | xxh            | 1h40            |
-| Problèmes               | xxh            | xxh            | xxh           | xxh            | 24h31           |
-| Documentation           | xxh            | xxh            | xxh           | xxh            | 6h29            |
-| **Sous-total US Perso** | **61h52**      | **23h59**      | **xxh**       | **xxh**        | **103h18**      |
+| Frontend                | 14h11          | 14h            | 8h            | xxh            | 30h09           |
+| **Backend total**       | **31h28**      | **8h**         | **15h**       | **xxh**        | **31h58**       |
+| - Backend               | 4h45           | 2h             | 5h            | xxh            | 26h52           |
+| - Backend DB            | 4h45           | 2h             | 2h            | xxh            | 2h12            |
+| - Backend API           | 4h42           | 4h             | 8h            | xxh            | 2h53            |
+| - Firebase              | 17h16          | 0h             | 0h            | xxh            | 0h              |
+| Testing                 | 16h13          | 2h             | 2h            | xxh            | 7h18            |
+| Gestion Git             | xxh            | xxh            | 0h30          | xxh            | 1h40            |
+| Problèmes               | xxh            | xxh            | 4h            | xxh            | 24h31           |
+| Documentation           | xxh            | xxh            | 0h30          | xxh            | 6h29            |
+| **Sous-total US Perso** | **61h52**      | **23h59**      | **30h**       | **xxh**        | **103h18**      |
 
 ### Hors US Perso
 
 | Type de tâche                | Lemaire Nathan | Demarcq Alexis | Gavage Arthur | Arens Benjamin | Brazier Antoine |
 | ---------------------------- | -------------- | -------------- | ------------- | -------------- | --------------- |
 | Formation                    | xxh            | xxh            | xxh           | xxh            | 10h08           |
-| Frontend                     | 8h56           | 30h            | xxh           | xxh            | 1h10            |
+| Frontend                     | 8h56           | 30h            | 2h            | xxh            | 1h10            |
 | **Backend total**            | **5h29**       | **24h**        | **xxh**       | **xxh**        | **1h10**        |
 | - Backend                    | 2h49           | xxh            | xxh           | xxh            | 1h10            |
 | - Backend DB                 | 2h40           | xxh            | xxh           | xxh            | 0h              |
@@ -99,7 +102,7 @@ Notre coach nous a proposé d'utiliser _Clockify_ après 2/3 semaines. Il peut m
 | Problèmes                    | xxh            | xxh            | xxh           | xxh            | 2h00            |
 | Analyse US                   | xxh            | 1h             | xxh           | xxh            | 0h              |
 | Réunion                      | 12h            | 12h            | 12h           | 12h            | 12h             |
-| Maquette                     | 1h20           | 0h30           | xxh           | xxh            | 0h              |
+| Maquette                     | 1h20           | 0h30           | 1h            | xxh            | 0h              |
 | Autre implémentation         | xxh            | xxh            | xxh           | xxh            | 0h              |
 | Documentation                | 14h01          | 1h51           | xxh           | xxh            | 1h23            |
 | Aide                         | 1h41           | xxh            | xxh           | xxh            | 0h              |
